@@ -26,8 +26,8 @@ Este registro guarda los informes reales de `?debug=1`. No se marca un resultado
 npm run qa:playwright          # todos los proyectos por defecto (incluye 1080p emulado)
 npm run qa:playwright:review   # Chromium desktop + Firefox + Chromium mobile (nightly)
 npm run qa:playwright:chromium # solo Chromium desktop 1600×900
-npm run qa:playwright:pr       # gate de PR: 23 pruebas rápidas
-npm run qa:playwright:smoke    # gate de main/Pages: 46 pruebas en Chromium desktop
+npm run qa:playwright:pr       # gate de PR: 24 pruebas rápidas
+npm run qa:playwright:smoke    # gate de main/Pages: 47 pruebas en Chromium desktop
 npm run qa:playwright:webkit   # opcional; requiere dependencias del host
 npm run qa:playwright:desktop-review:1600
 npm run qa:playwright:desktop-review:1080
@@ -39,9 +39,9 @@ Playwright arranca su propio servidor en `4175` y no reutiliza servidores existe
 
 La suite incluye `lazy-viewer.spec.js`: verifica que el catálogo no descarga el visor, que una ciudad sí lo carga y que un fallo del chunk muestra el estado recuperable. Los tests acceden a `window.__ciudadesSagradas` con `?qa=1`; sin `?debug` ni `?qa` la API no se expone en producción.
 
-CI ejecuta `qa:playwright:pr` en cada PR: 23 pruebas rápidas (atlas, LOD1, lazy-viewer, QA API, service worker, render bajo demanda, offline, carga cancelada y fallback). El workflow de Pages ejecuta `validate` + smoke completo en `main` antes de desplegar: 46 pruebas, incluidas accesibilidad, cámara, ciclo de vida y fallback del visor. La suite completa de Chromium desktop (86 pruebas, incluida `desktop-review.spec.js`) y la revisión multi-navegador quedan en el workflow manual y en el nightly.
+CI ejecuta `qa:playwright:pr` en cada PR: 24 pruebas rápidas (atlas, LOD1, lazy-viewer, QA API, service worker, render bajo demanda, offline, carga cancelada, fallback y navegador sin WebGL). El workflow de Pages ejecuta `validate` + smoke completo en `main` antes de desplegar: 47 pruebas, incluidas accesibilidad, cámara, ciclo de vida y fallback del visor. La suite completa de Chromium desktop (87 pruebas, incluida `desktop-review.spec.js`) y la revisión multi-navegador quedan en el workflow manual y en el nightly.
 
-El workflow `.github/workflows/nightly.yml` ejecuta `qa:playwright:review` (Chromium desktop, Firefox y Chromium mobile) cada noche. El workflow manual `.github/workflows/qa-playwright.yml` ejecuta la suite completa de Chromium desktop (86 pruebas) y sube los artefactos.
+El workflow `.github/workflows/nightly.yml` ejecuta `qa:playwright:review` (Chromium desktop, Firefox y Chromium mobile) cada noche. El workflow manual `.github/workflows/qa-playwright.yml` ejecuta la suite completa de Chromium desktop (87 pruebas) y sube los artefactos.
 
 WebKit no está activo por defecto: en este host faltan dependencias del sistema. Requiere `sudo npx playwright install-deps` o las librerías `libavif16`, `libgav1-1`, `libyuv0` y `libjxl0.8`. Playwright headless no certifica FPS ni GPU reales.
 

@@ -20,6 +20,19 @@ export function isSingleSided(material) {
   return SINGLE_SIDED_MATERIAL.test(materialKey(material));
 }
 
+// Three.js r1xx solo usa WebGL 2: sin ese contexto el visor no puede arrancar.
+export function hasWebgl2(doc = globalThis.document) {
+  try {
+    const canvas = doc?.createElement?.('canvas');
+    const context = canvas?.getContext?.('webgl2');
+    if (!context) return false;
+    context.getExtension?.('WEBGL_lose_context')?.loseContext();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function deviceProfile(env = globalThis) {
   const navigator = env.navigator ?? {};
   const browser = env.window ?? env;

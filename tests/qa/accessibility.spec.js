@@ -204,6 +204,7 @@ test('fallo de ficha: vuelve al atlas con URL limpia', async ({ page }) => {
 
 test('fallo de modelo: muestra estado recuperable y reintenta', async ({ page }) => {
   test.slow();
+  test.skip(!(await hasWebgl(page)), 'WebGL no disponible en este navegador headless');
   let fail = true;
   await page.route('**/cities/caral/*.glb', (route) => (fail ? route.abort() : route.continue()));
   await openCity(page, 'caral', { lod: 0, flags: ['nosw'], debug: false });

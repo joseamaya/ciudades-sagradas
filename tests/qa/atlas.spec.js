@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { test, expect } from '@playwright/test';
-import { RESEARCH_CITIES, expectNoConsoleErrors, saveScreenshot, trackConsole } from './helpers.js';
+import { RESEARCH_CITIES, expectNoConsoleErrors, hasWebgl, saveScreenshot, trackConsole, withoutWebglErrors } from './helpers.js';
 
 test('atlas: seis ciudades, aviso de preview y badges', async ({ page }, testInfo) => {
   const errors = trackConsole(page);
@@ -107,11 +107,13 @@ test('ficha documental: escapa datos de city.json', async ({ page }) => {
 test('navegación: atlas a ciudad y regreso', async ({ page }) => {
   const errors = trackConsole(page);
   await page.goto('/');
+  const webgl = await hasWebgl(page);
   await page.locator('a[href="#/ciudad/wari"]').click();
   await expect(page).toHaveURL(/#\/ciudad\/wari$/);
   await expect(page.locator('.city-heading h1')).toHaveText('Wari');
   await page.locator('.back-link').click();
   await expect(page).toHaveURL(/#\/?$/);
   await expect(page.locator('.city-card')).toHaveCount(6);
-  expectNoConsoleErrors(errors);
+  // Sin WebGL (Firefox headless en CI) el visor no arranca; la navegación debe seguir funcionando.
+  expectNoConsoleErrors(webgl ? errors : withoutWebglErrors(errors));
 });

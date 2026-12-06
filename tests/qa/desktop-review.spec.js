@@ -27,6 +27,7 @@ async function captureTour(page, testInfo, city, lod, prefix) {
 for (const city of CITIES) {
   test(`${city.name}: revisión desktop 1600×900`, async ({ page }, testInfo) => {
     test.slow();
+    test.skip(testInfo.project.name.includes('mobile'), 'Revisión exclusiva de proyectos desktop');
     test.skip(!(await hasWebgl(page)), 'WebGL no disponible en este navegador headless');
     await page.emulateMedia({ reducedMotion: 'reduce' });
     const errors = trackConsole(page);

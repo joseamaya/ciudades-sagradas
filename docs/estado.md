@@ -66,7 +66,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - **Chan Chan** abre el preview 3D v0.1 de Nik An: `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop. Informe en [`remaster/chan-chan/`](./remaster/chan-chan/README.md).
 - **Wari** abre el preview 3D v0.1 del núcleo monumental: `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop. No figura en la Lista del Patrimonio Mundial. Informe en [`remaster/wari/`](./remaster/wari/README.md).
 - El visor 3D se carga bajo demanda: el catálogo no descarga Three.js/CityViewer.
-- CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly (`qa:playwright:review`) cubre Chromium desktop, Firefox y Chromium mobile.
+- CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly cubre Chromium desktop, Chromium mobile y Firefox; Firefox corre bajo Xvfb con WebGL por software, así que ya ejecuta las pruebas del visor 3D.
 
 ## Visor 3D y code-splitting
 

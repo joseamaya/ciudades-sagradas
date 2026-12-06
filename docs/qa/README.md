@@ -25,6 +25,8 @@ Este registro guarda los informes reales de `?debug=1`. No se marca un resultado
 ```bash
 npm run qa:playwright          # todos los proyectos por defecto (incluye 1080p emulado)
 npm run qa:playwright:review   # Chromium desktop + Firefox + Chromium mobile (nightly)
+npm run qa:playwright:review:chromium  # solo Chromium desktop + mobile
+xvfb-run -a npm run qa:playwright:review:firefox  # Firefox con WebGL por software
 npm run qa:playwright:chromium # solo Chromium desktop 1600×900
 npm run qa:playwright:pr       # gate de PR: 24 pruebas rápidas
 npm run qa:playwright:smoke    # gate de main/Pages: 47 pruebas en Chromium desktop
@@ -41,7 +43,7 @@ La suite incluye `lazy-viewer.spec.js`: verifica que el catálogo no descarga el
 
 CI ejecuta `qa:playwright:pr` en cada PR: 24 pruebas rápidas (atlas, LOD1, lazy-viewer, QA API, service worker, render bajo demanda, offline, carga cancelada, fallback y navegador sin WebGL). El workflow de Pages ejecuta `validate` + smoke completo en `main` antes de desplegar: 47 pruebas, incluidas accesibilidad, cámara, ciclo de vida y fallback del visor. La suite completa de Chromium desktop (87 pruebas, incluida `desktop-review.spec.js`) y la revisión multi-navegador quedan en el workflow manual y en el nightly.
 
-El workflow `.github/workflows/nightly.yml` ejecuta `qa:playwright:review` (Chromium desktop, Firefox y Chromium mobile) cada noche. El workflow manual `.github/workflows/qa-playwright.yml` ejecuta la suite completa de Chromium desktop (87 pruebas) y sube los artefactos.
+El workflow `.github/workflows/nightly.yml` ejecuta cada noche dos jobs en paralelo: `qa:playwright:review:chromium` (Chromium desktop y mobile) y `qa:playwright:review:firefox`. Firefox headless solo crea contextos WebGL con un servidor X, así que corre bajo `xvfb-run` con Mesa llvmpipe. `QA_REQUIRE_WEBGL=1` hace que una prueba falle, en vez de saltarse, si el navegador no expone WebGL. El workflow manual `.github/workflows/qa-playwright.yml` ejecuta la suite completa de Chromium desktop (87 pruebas) y sube los artefactos.
 
 WebKit no está activo por defecto: en este host faltan dependencias del sistema. Requiere `sudo npx playwright install-deps` o las librerías `libavif16`, `libgav1-1`, `libyuv0` y `libjxl0.8`. Playwright headless no certifica FPS ni GPU reales.
 

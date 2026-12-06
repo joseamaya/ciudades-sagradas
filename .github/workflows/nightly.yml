@@ -14,8 +14,21 @@ concurrency:
 
 jobs:
   review:
+    name: review (${{ matrix.browser }})
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - browser: chromium
+            command: npm run qa:playwright:review:chromium
+          # Firefox headless solo crea contextos WebGL con un servidor X:
+          # Xvfb + Mesa llvmpipe (render por software) lo habilitan en CI.
+          - browser: firefox
+            command: xvfb-run -a npm run qa:playwright:review:firefox
+    env:
+      QA_REQUIRE_WEBGL: '1'
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -23,12 +36,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium firefox
-      - run: npm run qa:playwright:review
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: ${{ matrix.command }}
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: playwright-nightly
+          name: playwright-nightly-${{ matrix.browser }}
           path: |
             playwright-report/
             qa-output/

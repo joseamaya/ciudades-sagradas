@@ -74,9 +74,12 @@ export default defineConfig({
       use: {
         ...devices['Desktop Firefox'],
         viewport: { width: 1600, height: 900 },
-        firefoxUserPrefs: {
-          'webgl.force-enabled': true,
-          'webgl.disabled': false,
+        // firefoxUserPrefs es una opción de lanzamiento: fuera de launchOptions se ignora.
+        launchOptions: {
+          firefoxUserPrefs: {
+            'webgl.force-enabled': true,
+            'webgl.disabled': false,
+          },
         },
       },
     },

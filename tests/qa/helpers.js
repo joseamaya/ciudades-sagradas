@@ -70,8 +70,12 @@ export async function saveScreenshot(page, testInfo, name) {
 }
 
 export async function hasWebgl(page) {
-  return page.evaluate(() => {
+  const available = await page.evaluate(() => {
     const canvas = document.createElement('canvas');
     return Boolean(canvas.getContext('webgl2') || canvas.getContext('webgl'));
   });
+  if (!available && process.env.QA_REQUIRE_WEBGL === '1') {
+    throw new Error('QA_REQUIRE_WEBGL=1 pero el navegador no expone WebGL; revisa Xvfb/Mesa');
+  }
+  return available;
 }

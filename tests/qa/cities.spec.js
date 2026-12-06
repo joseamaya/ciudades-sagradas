@@ -16,6 +16,10 @@ for (const city of CITIES) {
     test.slow();
     test.skip(!(await hasWebgl(page)), 'WebGL no disponible en este navegador headless');
     const errors = trackConsole(page);
+    // Con SwiftShader, cada vuelo de cámara sobre LOD0 bloquea el hilo principal
+    // y los clics superaban los 20 s. Esta prueba valida datos y controles; el
+    // vuelo animado se revisa en desktop-review.spec.js.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     await openCity(page, city.id, { lod: 0 });
     await waitForViewer(page);
 
@@ -29,13 +33,14 @@ for (const city of CITIES) {
     await saveScreenshot(page, testInfo, `${city.id}-lod0`);
 
     for (let index = 0; index < 6; index += 1) {
-      await page.locator(`[data-tour="${index}"]`).click();
-      const title = await page.locator('#tour-title').textContent();
-      expect(title?.trim().length).toBeGreaterThan(0);
+      const stop = page.locator(`[data-tour="${index}"]`);
+      await stop.click({ timeout: 60_000 });
+      await expect(stop).toHaveAttribute('aria-current', 'true');
+      await expect(page.locator('#tour-title')).not.toBeEmpty();
     }
 
     for (const time of ['noon', 'dusk', 'night', 'morning']) {
-      await page.locator(`[data-time="${time}"]`).click();
+      await page.locator(`[data-time="${time}"]`).click({ timeout: 60_000 });
       await expect(page.locator(`[data-time="${time}"]`)).toHaveClass(/is-active/);
     }
 

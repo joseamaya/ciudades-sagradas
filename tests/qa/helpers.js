@@ -29,13 +29,6 @@ export function expectNoConsoleErrors(errors) {
   expect(errors, 'Errores de consola o excepciones de página').toEqual([]);
 }
 
-// Mensajes que emiten Three.js y la app cuando el navegador no puede crear un contexto WebGL.
-const WEBGL_UNAVAILABLE = /WebGL context could not be created|Error creating WebGL context|^Error$/;
-
-export function withoutWebglErrors(errors) {
-  return errors.filter((message) => !WEBGL_UNAVAILABLE.test(message));
-}
-
 export async function openCity(page, id, { lod, flags = [], debug = true, qa = true } = {}) {
   const params = new URLSearchParams();
   if (debug) params.set('debug', '1');

@@ -84,8 +84,8 @@ npm run serve
 npm run bench -- --city caral --out /tmp/caral-bench
 
 # QA funcional automatizada (requiere navegadores Playwright)
-npm run qa:playwright:pr         # gate de PR: 23 pruebas rápidas
-npm run qa:playwright:smoke      # gate de main/Pages: 46 pruebas, incluye cámara, ciclo de vida y fallback
+npm run qa:playwright:pr         # gate de PR: 24 pruebas rápidas
+npm run qa:playwright:smoke      # gate de main/Pages: 47 pruebas, incluye cámara, ciclo de vida y fallback
 npm run qa:playwright:chromium   # suite Chromium desktop completa
 ```
 

@@ -2,6 +2,7 @@ import { AmbientAudio } from './core/audio.js';
 import { renderCatalog } from './ui/catalog.js';
 import { renderCity } from './ui/city.js';
 import { evidenceBadge } from './ui/status.js';
+import { hasWebgl2 } from './core/viewer-logic.js';
 
 const app = document.getElementById('app');
 const loading = document.getElementById('loading');
@@ -361,7 +362,7 @@ function bindCity(refs, city) {
   }
 }
 
-function showViewerError(refs, city) {
+function showViewerError(refs, city, { webgl = true } = {}) {
   const host = refs.canvas?.closest('.city-view');
   if (!host) return;
   host.querySelector('.city-error')?.remove();
@@ -372,10 +373,12 @@ function showViewerError(refs, city) {
 
   const title = document.createElement('p');
   title.className = 'city-error__title';
-  title.textContent = `No se pudo cargar ${city.name}`;
+  title.textContent = webgl ? `No se pudo cargar ${city.name}` : `${city.name} necesita WebGL 2`;
 
   const detail = document.createElement('p');
-  detail.textContent = 'El modelo 3D no está disponible. Puedes reintentar o volver al atlas.';
+  detail.textContent = webgl
+    ? 'El modelo 3D no está disponible. Puedes reintentar o volver al atlas.'
+    : 'Este navegador no puede mostrar el modelo 3D: WebGL 2 está desactivado o no es compatible. Actívalo o prueba con otro navegador; la ficha y el recorrido siguen disponibles.';
 
   const actions = document.createElement('div');
   actions.className = 'city-error__actions';
@@ -392,7 +395,8 @@ function showViewerError(refs, city) {
   back.href = '#/';
   back.textContent = 'Volver al atlas';
 
-  actions.append(retry, back);
+  if (webgl) actions.append(retry);
+  actions.append(back);
   box.append(title, detail, actions);
   host.appendChild(box);
 }
@@ -428,6 +432,13 @@ async function openCity(id) {
 
   if (!refs.available) {
     hideLoading();
+    return;
+  }
+
+  if (!hasWebgl2()) {
+    hideLoading();
+    bindCity(refs, city);
+    showViewerError(refs, city, { webgl: false });
     return;
   }
 

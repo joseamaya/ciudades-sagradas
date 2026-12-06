@@ -4,6 +4,7 @@ import {
   buildModelCandidates,
   classify,
   deviceProfile,
+  hasWebgl2,
   isDoubleSided,
   isSingleSided,
   layerFor,
@@ -125,4 +126,15 @@ test('deviceProfile detecta móvil, iPad, memoria, núcleos y pantalla pequeña'
     window: { screen: { width: 600, height: 900 }, matchMedia: () => ({ matches: true }) },
   });
   assert.equal(smallCoarse.lowPower, true);
+});
+
+test('hasWebgl2 detecta el contexto y tolera navegadores sin WebGL', () => {
+  let lost = false;
+  const context = { getExtension: () => ({ loseContext: () => { lost = true; } }) };
+  const doc = (getContext) => ({ createElement: () => ({ getContext }) });
+  assert.equal(hasWebgl2(doc((type) => (type === 'webgl2' ? context : null))), true);
+  assert.equal(lost, true);
+  assert.equal(hasWebgl2(doc(() => null)), false);
+  assert.equal(hasWebgl2(doc(() => { throw new Error('bloqueado'); })), false);
+  assert.equal(hasWebgl2(undefined), false);
 });

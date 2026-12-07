@@ -17,11 +17,11 @@ Derivados: LOD0/LOD1 regenerados con `scripts/chavin/build_chavin_lod.py` y `scr
 
 ### Portada desde la cámara fuente 3/4
 
-![Portada v0.4](highpoly-v0.4-portada.jpg)
+![Portada v0.4](highpoly-v0.4-portada.webp)
 
 ### Parada 5 en el visor
 
-![Parada de la Portada v0.4, UI oculta](highpoly-v0.4-tour.png)
+![Parada de la Portada v0.4, UI oculta](highpoly-v0.4-tour.webp)
 
 ## Métricas
 

@@ -23,19 +23,19 @@ Narihualá es el principal conjunto monumental de adobe de la cultura Tallán, e
 
 ### High-poly
 
-![High-poly de Narihualá](highpoly-v0.2-hero.jpg)
+![High-poly de Narihualá](highpoly-v0.2-hero.webp)
 
 ### Montículo oeste
 
-![Montículo oeste](web-preview-west.png)
+![Montículo oeste](web-preview-west.webp)
 
 ### Plaza central
 
-![Plaza](web-preview-plaza.png)
+![Plaza](web-preview-plaza.webp)
 
 ### Montículo este
 
-![Montículo este](web-preview-east.png)
+![Montículo este](web-preview-east.webp)
 
 ## Límites
 

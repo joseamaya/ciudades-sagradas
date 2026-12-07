@@ -53,15 +53,15 @@ No se usó DEM. El terreno no debe citarse como topografía levantada.
 
 ## Vistas
 
-![Hero v0.7](highpoly-v0.7-hero.jpg)
+![Hero v0.7](highpoly-v0.7-hero.webp)
 
-![Valle v0.7](highpoly-v0.7-valley.jpg)
+![Valle v0.7](highpoly-v0.7-valley.webp)
 
-![Confluencia v0.7](highpoly-v0.7-confluence.jpg)
+![Confluencia v0.7](highpoly-v0.7-confluence.webp)
 
-![Río v0.7](highpoly-v0.7-river.jpg)
+![Río v0.7](highpoly-v0.7-river.webp)
 
-![Planta v0.7](highpoly-v0.7-plan.jpg)
+![Planta v0.7](highpoly-v0.7-plan.webp)
 
 ## QA
 

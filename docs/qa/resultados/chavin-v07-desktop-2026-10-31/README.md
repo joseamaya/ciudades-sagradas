@@ -10,6 +10,6 @@ Equipo: Intel RPL-S, Mesa Intel Graphics (RPL-S), OpenGL 4.6; Chrome 139/Linux; 
 | LOD1 | 60,0 | 16 | 42.842 | 0,44 s | 0 |
 
 - Modelo: `public/cities/chavin/model_lod0.glb` / `model_lod1.glb` v0.7.
-- Capturas: `lod0.png`, `lod1.png`.
+- Capturas: `lod0.webp`, `lod1.webp`.
 - JSON completo: `desktop.json`.
 - No certifica móvil, 1080p real ni kiosco.

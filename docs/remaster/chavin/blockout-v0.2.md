@@ -9,23 +9,23 @@ Base anterior: `blockout-v0.1.md`. Siguiente: `blockout-v0.3.md`.
 
 ### Hero
 
-![Hero v0.2](blockout-v0.2-hero.jpg)
+![Hero v0.2](blockout-v0.2-hero.webp)
 
 ### Planta
 
-![Planta v0.2](blockout-v0.2-plan.jpg)
+![Planta v0.2](blockout-v0.2-plan.webp)
 
 ### Núcleo
 
-![Núcleo v0.2](blockout-v0.2-core.jpg)
+![Núcleo v0.2](blockout-v0.2-core.webp)
 
 ### Galería
 
-![Galería v0.2](blockout-v0.2-gallery.jpg)
+![Galería v0.2](blockout-v0.2-gallery.webp)
 
 ### Lanzón
 
-![Lanzón v0.2](blockout-v0.2-lanzon.jpg)
+![Lanzón v0.2](blockout-v0.2-lanzon.webp)
 
 ## Qué cambió respecto a v0.1
 

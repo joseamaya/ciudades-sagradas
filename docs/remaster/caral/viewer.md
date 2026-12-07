@@ -23,13 +23,13 @@ Acercar el aspecto del visor web al render de Blender del remaster y corregir la
 
 ## Capturas
 
-- `viewer-before.jpg`: cámara antigua y ACES.
-- `viewer-after.jpg`: cámara sur, AgX y PMREM, luz de amanecer.
-- `viewer-dusk.jpg`: misma cámara, preset atardecer.
-- `viewer-tour-03.jpg`: Plaza Circular.
-- `viewer-tour-05.jpg`: conjunto del Anfiteatro.
-- `viewer-mobile.jpg` y `viewer-mobile-panel.jpg`: 390×844.
-- `viewer-kiosk.jpg`: 1920×1080 con `?kiosk=1`.
+- `viewer-before.webp`: cámara antigua y ACES.
+- `viewer-after.webp`: cámara sur, AgX y PMREM, luz de amanecer.
+- `viewer-dusk.webp`: misma cámara, preset atardecer.
+- `viewer-tour-03.webp`: Plaza Circular.
+- `viewer-tour-05.webp`: conjunto del Anfiteatro.
+- `viewer-mobile.webp` y `viewer-mobile-panel.webp`: 390×844.
+- `viewer-kiosk.webp`: 1920×1080 con `?kiosk=1`.
 
 ## Resultado
 

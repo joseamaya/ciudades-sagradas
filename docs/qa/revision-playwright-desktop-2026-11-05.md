@@ -42,7 +42,7 @@ No son FPS ni certificación de hardware. La carga incluye el primer render bajo
 
 - **Chavín, Lanzón y Portada:** las paradas 3 y 5 estaban muy oscuras en el preset de mañana. Era una deuda visual P2 que requería un pase de iluminación interior, no un cambio de geometría.
 
-> **Actualización (5 de noviembre de 2026):** el pase de [`revision-iluminacion-chavin-2026-11-05.md`](./revision-iluminacion-chavin-2026-11-05.md) corrige esta deuda con luces de galería y fachada y un override de mañana. La captura original se conserva como referencia: [`capturas/desktop-2026-11-05/chavin-1600-portada.png`](./capturas/desktop-2026-11-05/chavin-1600-portada.png).
+> **Actualización (5 de noviembre de 2026):** el pase de [`revision-iluminacion-chavin-2026-11-05.md`](./revision-iluminacion-chavin-2026-11-05.md) corrige esta deuda con luces de galería y fachada y un override de mañana. La captura original se conserva como referencia: [`capturas/desktop-2026-11-05/chavin-1600-portada.webp`](./capturas/desktop-2026-11-05/chavin-1600-portada.webp).
 
 - **Aypate, Plaza Inca:** la explanada se leía plana y el horizonte quedaba vacío. Era una mejora de contenido/atmósfera, no un fallo funcional.
 

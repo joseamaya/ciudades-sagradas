@@ -23,15 +23,15 @@ Queda fuera de este estándar:
 
 | Elemento | Evidencia | En el GLB | Nivel | Render high-poly | Nota |
 |---|---|---|---|---|---|
-| Pirámide Mayor | Documentado | Sí | High-poly | `v2-after-mayor.jpg` | Núcleo 170,80 × 149,69 m; perfil N/S pendiente |
+| Pirámide Mayor | Documentado | Sí | High-poly | `v2-after-mayor.webp` | Núcleo 170,80 × 149,69 m; perfil N/S pendiente |
 | Pirámide Galería | Documentado | Sí | V1 | No | Presencia y volumen simplificados |
 | Pirámide Cantera | Documentado | Sí | V1 | No | Presencia y volumen simplificados |
 | Pirámide Central | Documentado | Sí | V1 | No | Presencia y volumen simplificados |
 | Pirámide Huanca | Documentado | Sí | V1 | No | Incluye Plazuela Huanca |
 | Pirámide Menor | Documentado | Sí | V1 | No | Presencia y volumen simplificados |
-| Plaza Mayor | Documentado | Sí | High-poly | `v2-after-plaza.jpg` | 36,5 m externos / 21,5 m internos |
-| Anfiteatro | Documentado | Sí | High-poly | `v2-after-anfiteatro.jpg` | 20 cubículos ausentes por falta de planta |
-| Altar Circular | Documentado | Sí | High-poly | `v2-after-altar.jpg` | Altar de 2,7 m; pared modelada de 1,5 m |
+| Plaza Mayor | Documentado | Sí | High-poly | `v2-after-plaza.webp` | 36,5 m externos / 21,5 m internos |
+| Anfiteatro | Documentado | Sí | High-poly | `v2-after-anfiteatro.webp` | 20 cubículos ausentes por falta de planta |
+| Altar Circular | Documentado | Sí | High-poly | `v2-after-altar.webp` | Altar de 2,7 m; pared modelada de 1,5 m |
 | Plaza Central | Documentado | Sí | V1 | No | Piso y fogón simplificados |
 | Plazuela Huanca | Documentado | Sí | V1 | No | Huanca y piso |
 | Edificios E2/E3 | Documentado | Sí | V1 | No | Agrupados por sector |

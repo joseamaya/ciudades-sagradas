@@ -11,31 +11,31 @@ Decisión de terreno: `terrain.md`.
 
 ### Hero
 
-![Hero look-dev v0.2](lookdev-v0.2-hero.jpg)
+![Hero look-dev v0.2](lookdev-v0.2-hero.webp)
 
 ### Planta
 
-![Planta look-dev v0.2](lookdev-v0.2-plan.jpg)
+![Planta look-dev v0.2](lookdev-v0.2-plan.webp)
 
 ### Núcleo
 
-![Núcleo look-dev v0.2](lookdev-v0.2-core.jpg)
+![Núcleo look-dev v0.2](lookdev-v0.2-core.webp)
 
 ### Galería
 
-![Galería look-dev v0.2](lookdev-v0.2-gallery.jpg)
+![Galería look-dev v0.2](lookdev-v0.2-gallery.webp)
 
 ### Portal y atrio
 
-![Portal look-dev v0.2](lookdev-v0.2-portal.jpg)
+![Portal look-dev v0.2](lookdev-v0.2-portal.webp)
 
 ### Lanzón
 
-![Lanzón look-dev v0.2](lookdev-v0.2-lanzon.jpg)
+![Lanzón look-dev v0.2](lookdev-v0.2-lanzon.webp)
 
 ### Sección de revisión
 
-![Sección look-dev v0.2](lookdev-v0.2-section.jpg)
+![Sección look-dev v0.2](lookdev-v0.2-section.webp)
 
 ## Qué cambió respecto a v0.1
 

@@ -9,15 +9,15 @@ Base: `chavin_textured_v0.2.blend`.
 
 ### Detalle frontal
 
-![Portada frontal](portada-v0.1-front.jpg)
+![Portada frontal](portada-v0.1-front.webp)
 
 ### Detalle tres cuartos
 
-![Portada tres cuartos](portada-v0.1-3q.jpg)
+![Portada tres cuartos](portada-v0.1-3q.webp)
 
 ### Emplazamiento en la fachada este
 
-![Portada en la fachada](portada-v0.1-context.jpg)
+![Portada en la fachada](portada-v0.1-context.webp)
 
 ## Qué cambió
 

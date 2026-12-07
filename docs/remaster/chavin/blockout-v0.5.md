@@ -10,31 +10,31 @@ Decisión de terreno: `terrain.md`.
 
 ### Hero
 
-![Hero v0.5](blockout-v0.5-hero.jpg)
+![Hero v0.5](blockout-v0.5-hero.webp)
 
 ### Planta
 
-![Planta v0.5](blockout-v0.5-plan.jpg)
+![Planta v0.5](blockout-v0.5-plan.webp)
 
 ### Núcleo
 
-![Núcleo v0.5](blockout-v0.5-core.jpg)
+![Núcleo v0.5](blockout-v0.5-core.webp)
 
 ### Galería
 
-![Galería v0.5](blockout-v0.5-gallery.jpg)
+![Galería v0.5](blockout-v0.5-gallery.webp)
 
 ### Portal y atrio
 
-![Portal v0.5](blockout-v0.5-portal.jpg)
+![Portal v0.5](blockout-v0.5-portal.webp)
 
 ### Lanzón
 
-![Lanzón v0.5](blockout-v0.5-lanzon.jpg)
+![Lanzón v0.5](blockout-v0.5-lanzon.webp)
 
 ### Sección de revisión
 
-![Sección v0.5](blockout-v0.5-section.jpg)
+![Sección v0.5](blockout-v0.5-section.webp)
 
 ## Qué cambió respecto a v0.4
 

@@ -46,8 +46,8 @@ Las colinas ganan silueta, pero el cambio es insuficiente para reemplazar el pil
 
 ## Capturas
 
-- `terrain-before.jpg`
-- `terrain-after.jpg`
+- `terrain-before.webp`
+- `terrain-after.webp`
 
 ## Materiales de terreno v2
 
@@ -59,9 +59,9 @@ Las colinas ganan silueta, pero el cambio es insuficiente para reemplazar el pil
 
 ### Capturas
 
-- `terrain-sand-hero.jpg`: render de Blender.
-- `terrain-final-iso.jpg`: vista isométrica con roca, campos y cubiertas.
-- `viewer-terrain.jpg`: visor web con el GLB v1.
+- `terrain-sand-hero.webp`: render de Blender.
+- `terrain-final-iso.webp`: vista isométrica con roca, campos y cubiertas.
+- `viewer-terrain.webp`: visor web con el GLB v1.
 
 ### Pendiente
 

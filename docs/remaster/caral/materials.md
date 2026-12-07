@@ -93,7 +93,7 @@ blender --background blender/caral/caral_remaster.blend \
 - Escena de trabajo: `blender/caral/caral_remaster.blend`, 1.128.020 bytes, SHA-256 `52d79bb5db315fcc22f703665d6dc39f49d9bc9be7b729f93800face301d1f5f`.
 - GLB v1: 4.778.308 bytes, 554 mallas, 55.944 tris, 20 materiales, 31 imágenes WebP, SHA-256 `c6bbe07b27640951373b96db4f6a610b7618224e37fc52eda8893ac79670bb34`.
 - El piloto histórico (20.749.488 bytes, 554 mallas, 44.640 tris) fue retirado del repositorio por licencia pendiente.
-- Capturas: `materials-hero.jpg`, `materials-close.jpg`, `materials-detail.jpg`, `terrain-sand-hero.jpg`, `viewer-terrain.jpg`.
+- Capturas: `materials-hero.webp`, `materials-close.webp`, `materials-detail.webp`, `terrain-sand-hero.webp`, `viewer-terrain.webp`.
 
 ## Limitaciones
 

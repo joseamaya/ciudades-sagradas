@@ -22,15 +22,15 @@ Aypate es un centro administrativo y ceremonial inca del siglo XV, en el bosque 
 
 ### High-poly, cámara hero
 
-![High-poly de Aypate](highpoly-v0.4-hero.jpg)
+![High-poly de Aypate](highpoly-v0.4-hero.webp)
 
 ### Plaza Inca en el visor
 
-![Plaza Inca](web-preview-plaza.png)
+![Plaza Inca](web-preview-plaza.webp)
 
 ### Kallanka
 
-![Kallanka](web-preview-kallanka.png)
+![Kallanka](web-preview-kallanka.webp)
 
 ## Pase de atmósfera — 5 de noviembre de 2026
 

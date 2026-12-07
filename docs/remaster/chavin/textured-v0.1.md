@@ -10,11 +10,11 @@ Prueba descartada: atlas horneado 2K, guardado fuera del repositorio en `/tmp/ch
 
 ### Hero
 
-![Hero texturizado v0.1](textured-v0.1-hero.jpg)
+![Hero texturizado v0.1](textured-v0.1-hero.webp)
 
 ### Portal
 
-![Portal texturizado v0.1](textured-v0.1-portal.jpg)
+![Portal texturizado v0.1](textured-v0.1-portal.webp)
 
 ## Resultado
 

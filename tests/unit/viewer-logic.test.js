@@ -11,6 +11,15 @@ import {
   materialKey,
   selectLodLevel,
 } from '../../src/core/viewer-logic.js';
+import {
+  CAMERA_FAR_MARGIN,
+  CAMERA_FAR_MIN,
+  CAMERA_NEAR,
+  cameraRange,
+  easeInOutCubic,
+  responsiveFov,
+  shadowRadius,
+} from '../../src/core/viewer/camera-math.js';
 
 const CITY = {
   model: 'cities/demo/model_lod0.glb',
@@ -137,4 +146,43 @@ test('hasWebgl2 detecta el contexto y tolera navegadores sin WebGL', () => {
   assert.equal(hasWebgl2(doc(() => null)), false);
   assert.equal(hasWebgl2(doc(() => { throw new Error('bloqueado'); })), false);
   assert.equal(hasWebgl2(undefined), false);
+});
+
+test('cameraRange: respeta near/far explícitos de city.camera', () => {
+  assert.deepEqual(cameraRange({ camera: { near: 0.5, far: 900 } }, { fogFar: 260, maxDistance: 180 }), { near: 0.5, far: 900 });
+});
+
+test('cameraRange: ajusta near a la parada más cercana y far a niebla u órbita', () => {
+  const city = {
+    fog: { near: 10, far: 400 },
+    tour: [
+      { camera: { position: [0, 0, 0.6], target: [0, 0, 0] } },
+      { camera: { position: [0, 30, 0], target: [0, 0, 0] } },
+      { camera: { position: [0, 'x', 0], target: [0, 0, 0] } },
+    ],
+  };
+  const range = cameraRange(city, { fogFar: 260, maxDistance: 180 });
+  assert.ok(Math.abs(range.near - 0.2) < 1e-9);
+  assert.equal(range.far, 400 * CAMERA_FAR_MARGIN);
+  assert.deepEqual(cameraRange({}, { fogFar: 100, maxDistance: 300 }), { near: CAMERA_NEAR, far: 300 * CAMERA_FAR_MARGIN });
+  assert.equal(cameraRange({}, {}).far, CAMERA_FAR_MIN * CAMERA_FAR_MARGIN);
+});
+
+test('easeInOutCubic: extremos y punto medio', () => {
+  assert.equal(easeInOutCubic(0), 0);
+  assert.equal(easeInOutCubic(0.5), 0.5);
+  assert.equal(easeInOutCubic(1), 1);
+  assert.ok(easeInOutCubic(0.25) < 0.25 && easeInOutCubic(0.75) > 0.75);
+});
+
+test('responsiveFov: abre el campo solo en pantallas verticales, con tope 60', () => {
+  assert.equal(responsiveFov(45, 16 / 9), 45);
+  assert.equal(responsiveFov(20, 0.5), 44);
+  assert.equal(responsiveFov(45, 0.5), 60);
+});
+
+test('shadowRadius: cubre la huella y la sombra más larga, mínimo 20', () => {
+  assert.equal(shadowRadius({ x: 1, y: 0, z: 1 }, [[10, 100, 0]]), 20);
+  // sombra = 10 * 100 / 10 = 100; huella = 40/2 = 20; +4 de margen.
+  assert.equal(shadowRadius({ x: 40, y: 10, z: 20 }, [[100, 10, 0], [0, 100, 10]]), 124);
 });

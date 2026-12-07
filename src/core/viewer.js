@@ -2,133 +2,20 @@ import * as THREE from 'three';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { buildModelCandidates, classify, deviceProfile, layerFor } from './viewer-logic.js';
 import {
-  buildModelCandidates,
-  classify,
-  deviceProfile,
-  isDoubleSided,
-  isSingleSided,
-  layerFor,
-  materialKey,
-} from './viewer-logic.js';
-
-const TIME_PRESETS = {
-  morning: {
-    offset: [-120, 70, 100],
-    sun: 0xffd2a0,
-    sunIntensity: 5.0,
-    hemiSky: 0xd8d8d8,
-    hemiGround: 0x6a5a48,
-    hemiIntensity: 0.05,
-    fill: 0.08,
-    skyTop: 0x4a7fb5,
-    skyHorizon: 0x9fc2dc,
-    skyGround: 0xaec4d2,
-    fog: 0xc8d2d8,
-    exposure: 1.05,
-    envIntensity: 0.18,
-    backgroundIntensity: 1.0,
-  },
-  noon: {
-    offset: [50, 125, 10],
-    sun: 0xfff2dc,
-    sunIntensity: 3.8,
-    hemiSky: 0xdfeeff,
-    hemiGround: 0x7a6748,
-    hemiIntensity: 0.08,
-    fill: 0.25,
-    skyTop: 0x2c6ba8,
-    skyHorizon: 0x80a8c8,
-    skyGround: 0xb89660,
-    fog: 0xc4d2da,
-    exposure: 0.85,
-    envIntensity: 0.8,
-  },
-  dusk: {
-    offset: [-110, 40, 20],
-    sun: 0xff9a5a,
-    sunIntensity: 2.4,
-    hemiSky: 0xf0b48b,
-    hemiGround: 0x4a3624,
-    hemiIntensity: 0.12,
-    fill: 0.2,
-    skyTop: 0x33365f,
-    skyHorizon: 0xd98e66,
-    skyGround: 0x6a4630,
-    fog: 0xc98f6a,
-    exposure: 0.9,
-    envIntensity: 0.65,
-  },
-  night: {
-    offset: [25, 90, -65],
-    sun: 0xa8c0ff,
-    sunIntensity: 1.0,
-    hemiSky: 0x4a5f85,
-    hemiGround: 0x2a2420,
-    hemiIntensity: 0.3,
-    fill: 0.2,
-    skyTop: 0x0b1424,
-    skyHorizon: 0x243552,
-    skyGround: 0x161a22,
-    fog: 0x1a2438,
-    exposure: 0.9,
-    envIntensity: 0.52,
-    backgroundIntensity: 1.1,
-  },
-};
-
-const SHADOW_MAP_SIZE = {
-  desktop: 2048,
-  mobile: 1024,
-};
-
-const CAMERA_NEAR = 0.3;
-const CAMERA_FAR_MIN = 200;
-const CAMERA_FAR_MARGIN = 1.15;
-const STARS_RADIUS = 180;
-
-function makeSkyTexture(topHex, horizonHex, groundHex) {
-  const canvas = document.createElement('canvas');
-  canvas.width = 1024;
-  canvas.height = 512;
-  const context = canvas.getContext('2d');
-  const gradient = context.createLinearGradient(0, 0, 0, canvas.height);
-  gradient.addColorStop(0, new THREE.Color(topHex).getStyle());
-  gradient.addColorStop(0.46, new THREE.Color(horizonHex).getStyle());
-  gradient.addColorStop(0.58, new THREE.Color(horizonHex).getStyle());
-  gradient.addColorStop(1, new THREE.Color(groundHex).getStyle());
-  context.fillStyle = gradient;
-  context.fillRect(0, 0, canvas.width, canvas.height);
-  const texture = new THREE.CanvasTexture(canvas);
-  texture.mapping = THREE.EquirectangularReflectionMapping;
-  texture.colorSpace = THREE.SRGBColorSpace;
-  return texture;
-}
-
-function makeSandTexture() {
-  const size = 512;
-  const canvas = document.createElement('canvas');
-  canvas.width = size;
-  canvas.height = size;
-  const context = canvas.getContext('2d');
-  const image = context.createImageData(size, size);
-  for (let i = 0; i < image.data.length; i += 4) {
-    let value = 0.82 + Math.random() * 0.18;
-    if (Math.random() < 0.025) value *= 0.82;
-    const tone = Math.round(value * 255);
-    image.data[i] = tone;
-    image.data[i + 1] = tone;
-    image.data[i + 2] = tone;
-    image.data[i + 3] = 255;
-  }
-  context.putImageData(image, 0, 0);
-  const texture = new THREE.CanvasTexture(canvas);
-  texture.wrapS = THREE.RepeatWrapping;
-  texture.wrapT = THREE.RepeatWrapping;
-  texture.colorSpace = THREE.SRGBColorSpace;
-  texture.anisotropy = 4;
-  return texture;
-}
+  CAMERA_FAR_MARGIN,
+  CAMERA_FAR_MIN,
+  CAMERA_NEAR,
+  cameraRange,
+  easeInOutCubic,
+  responsiveFov,
+  shadowRadius,
+} from './viewer/camera-math.js';
+import { describeEnvironment } from './viewer/environment-report.js';
+import { collectModelStats, disposeObject, prepareMesh, resourceBytes } from './viewer/model.js';
+import { DEFAULT_TIME, lightingOverrides, resolveTimePreset, SHADOW_MAP_SIZE, TIME_PRESETS } from './viewer/presets.js';
+import { createGround, createStars, makeSandTexture, makeSkyTexture } from './viewer/scene-assets.js';
 
 export class CityViewer {
   constructor(container, { onProgress, onReady, onError } = {}) {
@@ -141,7 +28,7 @@ export class CityViewer {
     this.model = null;
     this.meshes = [];
     this.flight = null;
-    this.timeOfDay = 'morning';
+    this.timeOfDay = DEFAULT_TIME;
     this.baseFov = 45;
     this.stars = null;
     this.sandTexture = makeSandTexture();
@@ -221,7 +108,7 @@ export class CityViewer {
     this._buildLights();
     this._buildGround();
     this._buildStars();
-    this._applyTime('morning');
+    this._applyTime(DEFAULT_TIME);
     this._onResize = () => this.resize();
     window.addEventListener('resize', this._onResize);
     this._animate = this._animate.bind(this);
@@ -259,22 +146,7 @@ export class CityViewer {
   }
 
   _buildGround() {
-    const groundSand = this.sandTexture.clone();
-    groundSand.needsUpdate = true;
-    groundSand.repeat.set(80, 80);
-    const material = new THREE.MeshStandardMaterial({
-      color: 0xd0b892,
-      map: groundSand,
-      roughness: 1,
-      metalness: 0,
-      polygonOffset: true,
-      polygonOffsetFactor: 1,
-      polygonOffsetUnits: 1,
-    });
-    this.ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), material);
-    this.ground.rotation.x = -Math.PI / 2;
-    this.ground.position.y = -0.36;
-    this.ground.receiveShadow = true;
+    this.ground = createGround(this.sandTexture);
     this.ground.visible = !this.flags.noGround;
     this.scene.add(this.ground);
   }
@@ -294,51 +166,17 @@ export class CityViewer {
   }
 
   _applyCameraRange(city) {
-    const config = city.camera || {};
-    const fogFar = Number.isFinite(city.fog?.far) ? city.fog.far : this.scene.fog?.far;
-    const maxDistance = Number.isFinite(city.maxDistance) ? city.maxDistance : this.controls.maxDistance;
-    let minStopDistance = Infinity;
-    for (const stop of city.tour || []) {
-      const position = stop.camera?.position;
-      const target = stop.camera?.target;
-      if (!Array.isArray(position) || !Array.isArray(target)) continue;
-      if (position.length < 3 || target.length < 3) continue;
-      if (!position.every(Number.isFinite) || !target.every(Number.isFinite)) continue;
-      minStopDistance = Math.min(
-        minStopDistance,
-        Math.hypot(position[0] - target[0], position[1] - target[1], position[2] - target[2]),
-      );
-    }
-    const near = Number.isFinite(config.near)
-      ? config.near
-      : Math.max(0.01, Math.min(CAMERA_NEAR, minStopDistance / 3));
-    const far = Number.isFinite(config.far)
-      ? config.far
-      : Math.max(fogFar ?? CAMERA_FAR_MIN, maxDistance, CAMERA_FAR_MIN) * CAMERA_FAR_MARGIN;
+    const { near, far } = cameraRange(city, {
+      fogFar: this.scene.fog?.far,
+      maxDistance: this.controls.maxDistance,
+    });
     this.camera.near = near;
     this.camera.far = far;
     this.camera.updateProjectionMatrix();
   }
 
   _buildStars() {
-    const positions = [];
-    for (let i = 0; i < 1400; i += 1) {
-      const radius = STARS_RADIUS;
-      const theta = Math.random() * Math.PI * 2;
-      const phi = Math.acos(THREE.MathUtils.randFloat(0.05, 0.75));
-      positions.push(
-        radius * Math.sin(phi) * Math.cos(theta),
-        radius * Math.cos(phi),
-        radius * Math.sin(phi) * Math.sin(theta),
-      );
-    }
-    const geometry = new THREE.BufferGeometry();
-    geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-    this.stars = new THREE.Points(
-      geometry,
-      new THREE.PointsMaterial({ color: 0xffffff, size: 0.55, transparent: true, opacity: 0.8, depthWrite: false, fog: false }),
-    );
-    this.stars.visible = false;
+    this.stars = createStars();
     this.scene.add(this.stars);
   }
 
@@ -354,7 +192,7 @@ export class CityViewer {
   }
 
   _positionSun() {
-    const preset = TIME_PRESETS[this.timeOfDay] || TIME_PRESETS.morning;
+    const { preset } = resolveTimePreset(this.timeOfDay);
     this.sun.position.set(
       this.sunTarget.position.x + preset.offset[0],
       this.sunTarget.position.y + preset.offset[1],
@@ -376,15 +214,14 @@ export class CityViewer {
   }
 
   _applyTime(name) {
-    const key = TIME_PRESETS[name] ? name : 'morning';
-    const preset = TIME_PRESETS[key];
+    const { key, preset } = resolveTimePreset(name);
     this.timeOfDay = key;
     this._positionSun();
     this.sun.color.setHex(preset.sun);
     this.sun.intensity = preset.sunIntensity;
     this.hemi.color.setHex(preset.hemiSky);
     this.hemi.groundColor.setHex(preset.hemiGround);
-    const overrides = this.city?.lighting?.[key] ?? this.city?.lighting ?? {};
+    const overrides = lightingOverrides(this.city, key);
     this.hemi.intensity = overrides.hemiIntensity ?? preset.hemiIntensity;
     this.fill.intensity = overrides.fill ?? preset.fill;
     const { sky, envTarget } = this._skyFor(key);
@@ -454,7 +291,7 @@ export class CityViewer {
   _updateFlight(now) {
     if (!this.flight) return;
     const t = Math.min(1, (now - this.flight.start) / this.flight.duration);
-    const eased = t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+    const eased = easeInOutCubic(t);
     this.camera.position.lerpVectors(this.flight.fromPosition, this.flight.toPosition, eased);
     this.controls.target.lerpVectors(this.flight.fromTarget, this.flight.toTarget, eased);
     if (t >= 1) {
@@ -501,7 +338,7 @@ export class CityViewer {
       try {
         const loaded = await this._loadGltf(loader, new URL(candidate.url, document.baseURI).href);
         if (this._destroyed) {
-          this._disposeObject(loaded.scene);
+          disposeObject(loaded.scene);
           return;
         }
         gltf = loaded;
@@ -515,7 +352,7 @@ export class CityViewer {
       }
     }
     if (this._destroyed) {
-      if (gltf) this._disposeObject(gltf.scene);
+      if (gltf) disposeObject(gltf.scene);
       return;
     }
     if (!gltf) {
@@ -530,17 +367,13 @@ export class CityViewer {
     model.scale.set(scale, scale * verticalScale, scale);
     model.traverse((object) => {
       if (!object.isMesh) return;
-      object.userData.layer = layerFor(object) || classify(object.name);
-      object.castShadow = object.userData.layer !== 'terrain';
-      object.receiveShadow = true;
-      const materials = Array.isArray(object.material) ? object.material : [object.material];
-      for (const material of materials) this._prepareMaterial(material);
+      prepareMesh(object, layerFor(object) || classify(object.name));
       this.meshes.push(object);
     });
     this.model = model;
     this.scene.add(model);
     this._buildCityLights(city);
-    this._collectModelStats();
+    Object.assign(this, collectModelStats(model));
     for (const layer of city.layers || []) {
       if (layer.default === false) this.setLayer(layer.id, false);
     }
@@ -550,7 +383,7 @@ export class CityViewer {
     this.renderer.render(this.scene, this.camera);
     this._invalidate();
     this.loadMs = performance.now() - this.loadStartedAt;
-    this.modelBytes = this._resourceBytes(this.modelUrl);
+    this.modelBytes = resourceBytes(this.modelUrl);
     if (this.onReady) this.onReady();
   }
 
@@ -576,73 +409,6 @@ export class CityViewer {
     }
   }
 
-  _prepareMaterial(material) {
-    if (!material) return;
-    const key = materialKey(material);
-
-    if (material.userData.__cityPrepared) return;
-    material.userData.__cityPrepared = true;
-
-    if (/(?:^|_)(Fire)$/i.test(key) && material.emissive) {
-      material.emissive.setHex(0xff5a10);
-      material.emissiveIntensity = 1.3;
-      material.color.setHex(0x2a0a02);
-      material.roughness = 0.6;
-    }
-
-    if (isSingleSided(material)) {
-      // La transmisión fuerza una pasada extra de toda la escena en Three.js.
-      material.transmission = 0;
-      material.transparent = false;
-      material.opacity = 1.0;
-      material.roughness = 0.2;
-      material.metalness = 0.05;
-      material.side = THREE.FrontSide;
-      material.forceSinglePass = true;
-      material.depthWrite = true;
-    } else {
-      material.side = isDoubleSided(material) ? THREE.DoubleSide : THREE.FrontSide;
-    }
-
-    material.needsUpdate = true;
-  }
-
-  _collectModelStats() {
-    if (!this.model) return;
-    const materials = new Set();
-    const textures = new Set();
-    const images = new Set();
-    let meshes = 0;
-    let triangles = 0;
-    let textureBytes = 0;
-    this.model.traverse((object) => {
-      if (!object.isMesh) return;
-      meshes += 1;
-      const geometry = object.geometry;
-      if (geometry?.index) triangles += geometry.index.count / 3;
-      else if (geometry?.attributes?.position) triangles += geometry.attributes.position.count / 3;
-      const objectMaterials = Array.isArray(object.material) ? object.material : [object.material];
-      for (const material of objectMaterials) {
-        if (!material) continue;
-        materials.add(material.uuid);
-        for (const value of Object.values(material)) {
-          if (!value?.isTexture || textures.has(value.uuid)) continue;
-          textures.add(value.uuid);
-          const image = value.image;
-          if (image?.width && image?.height && !images.has(image)) {
-            images.add(image);
-            textureBytes += image.width * image.height * 4;
-          }
-        }
-      }
-    });
-    this.meshCount = meshes;
-    this.materialCount = materials.size;
-    this.textureCount = textures.size;
-    this.textureMB = +(textureBytes * 4 / 3 / 1024 / 1024).toFixed(1);
-    this.modelTriangles = Math.round(triangles);
-  }
-
   _fitShadowsToModel() {
     if (!this.model) return;
     this.model.updateMatrixWorld(true);
@@ -656,13 +422,7 @@ export class CityViewer {
     if (box.isEmpty()) box.setFromObject(this.model);
     const center = box.getCenter(new THREE.Vector3());
     const size = box.getSize(new THREE.Vector3());
-    const maxShadow = Math.max(
-      ...Object.values(TIME_PRESETS).map((preset) => {
-        const horizontal = Math.hypot(preset.offset[0], preset.offset[2]);
-        return (size.y * horizontal) / Math.max(10, preset.offset[1]);
-      }),
-    );
-    const radius = Math.max(20, Math.max(size.x, size.z) / 2 + maxShadow + 4);
+    const radius = shadowRadius(size, Object.values(TIME_PRESETS).map((preset) => preset.offset));
     this.sunTarget.position.set(center.x, 0, center.z);
     this.sun.shadow.camera.left = -radius;
     this.sun.shadow.camera.right = radius;
@@ -675,66 +435,8 @@ export class CityViewer {
     this.renderer.shadowMap.needsUpdate = true;
   }
 
-  _resourceBytes(url) {
-    if (!url) return null;
-    const absolute = new URL(url, document.baseURI).href;
-    const entry = performance
-      .getEntriesByType('resource')
-      .filter((item) => item.name === absolute)
-      .at(-1);
-    if (!entry) return null;
-    return entry.encodedBodySize || entry.transferSize || null;
-  }
-
   getEnvironment() {
-    const gl = this.renderer.getContext();
-    const debugInfo = gl.getExtension('WEBGL_debug_renderer_info');
-    const parameter = (name) => {
-      try {
-        return gl.getParameter(name);
-      } catch {
-        return null;
-      }
-    };
-    const unmaskedVendor = debugInfo ? parameter(debugInfo.UNMASKED_VENDOR_WEBGL) : null;
-    const unmaskedRenderer = debugInfo ? parameter(debugInfo.UNMASKED_RENDERER_WEBGL) : null;
-    const standalone = Boolean(
-      window.matchMedia?.('(display-mode: standalone)')?.matches || navigator.standalone,
-    );
-    return {
-      userAgent: navigator.userAgent,
-      platform: navigator.userAgentData?.platform || navigator.platform || null,
-      language: navigator.language || null,
-      screen: {
-        width: window.screen?.width ?? null,
-        height: window.screen?.height ?? null,
-        availWidth: window.screen?.availWidth ?? null,
-        availHeight: window.screen?.availHeight ?? null,
-        colorDepth: window.screen?.colorDepth ?? null,
-      },
-      viewport: {
-        width: window.innerWidth,
-        height: window.innerHeight,
-        devicePixelRatio: window.devicePixelRatio || 1,
-      },
-      touchPoints: navigator.maxTouchPoints ?? 0,
-      deviceMemory: navigator.deviceMemory ?? null,
-      hardwareConcurrency: navigator.hardwareConcurrency ?? null,
-      standalone,
-      serviceWorker: 'serviceWorker' in navigator,
-      online: navigator.onLine,
-      webgl: {
-        version: parameter(gl.VERSION),
-        shadingLanguageVersion: parameter(gl.SHADING_LANGUAGE_VERSION),
-        vendor: unmaskedVendor || parameter(gl.VENDOR),
-        renderer: unmaskedRenderer || parameter(gl.RENDERER),
-        unmaskedVendor: unmaskedVendor || null,
-        unmaskedRenderer: unmaskedRenderer || null,
-        maxTextureSize: parameter(gl.MAX_TEXTURE_SIZE),
-        maxRenderbufferSize: parameter(gl.MAX_RENDERBUFFER_SIZE),
-        contextAttributes: this.renderer.getContextAttributes?.() ?? null,
-      },
-    };
+    return describeEnvironment(this.renderer);
   }
 
   getMetrics() {
@@ -780,7 +482,7 @@ export class CityViewer {
 
   _applyFov() {
     const aspect = this.container.clientWidth / Math.max(1, this.container.clientHeight);
-    const fov = aspect < 0.8 ? Math.min(60, this.baseFov * 2.2) : this.baseFov;
+    const fov = responsiveFov(this.baseFov, aspect);
     if (this.camera.fov !== fov) {
       this.camera.fov = fov;
       this.camera.updateProjectionMatrix();
@@ -844,21 +546,6 @@ export class CityViewer {
     this._lastRender = now;
   }
 
-  _disposeObject(root) {
-    if (!root) return;
-    root.traverse((object) => {
-      if (object.geometry) object.geometry.dispose();
-      const materials = Array.isArray(object.material) ? object.material : [object.material];
-      for (const material of materials) {
-        if (!material) continue;
-        for (const value of Object.values(material)) {
-          if (value?.isTexture) value.dispose();
-        }
-        material.dispose();
-      }
-    });
-  }
-
   dispose() {
     if (this._destroyed) return;
     this._destroyed = true;
@@ -867,7 +554,7 @@ export class CityViewer {
     window.removeEventListener('resize', this._onResize);
     this.renderer.domElement.removeEventListener('webglcontextrestored', this._onContextRestored);
     this.controls.dispose();
-    this._disposeObject(this.scene);
+    disposeObject(this.scene);
     for (const target of this.envCache.values()) target.dispose();
     for (const sky of this.skyCache.values()) sky.dispose();
     this.envCache.clear();

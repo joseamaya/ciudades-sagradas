@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado: 5 de noviembre de 2026.
+Actualizado: 7 de diciembre de 2026.
 
 El estándar de ciudad publicada está en [`docs/estandares/ciudad.md`](./estandares/ciudad.md); la auditoría en [`docs/estandares/auditoria-ciudades.md`](./estandares/auditoria-ciudades.md); el protocolo de QA en [`docs/estandares/qa-hardware.md`](./estandares/qa-hardware.md).
 
@@ -55,18 +55,21 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - Benchmark reproducible `scripts/bench.mjs` (Chrome/CDP + SwiftShader) para LOD0, LOD1, móvil, fallback y offline.
 - Revisión Playwright en Chromium desktop/mobile y Firefox desktop: rutas, LOD0/LOD1, paradas, luces, capas, consola, offline, kiosco y selección automática de LOD. Sin errores de consola. WebKit quedó bloqueado por dependencias del host. Informe en `docs/qa/revision-playwright.md`.
 - Validación ampliada: estados, evidencia, coherencia índice/ficha, cabecera y nodos GLB, capas `extras.layer`, rangos de LOD, hashes y tamaños del registro.
+- Desde el 7 de diciembre de 2026, `index.json` y cada `city.json` se validan contra JSON Schema (`schemas/`): campos obligatorios, tipos, rangos, enumerados y reglas del estándar (seis paradas, `version` según `maturity`, fichas en investigación sin modelo). Un campo mal escrito o no declarado hace fallar `validate`; un campo nuevo del visor debe declararse también en el esquema.
 - Auditoría de calidad desktop del 31 de octubre de 2026: consistencia de caché `v38`, accesibilidad del panel/canvas, movimiento reducido, estado recuperable ante fallo de GLB y regresión Chromium/Firefox. Informe en [`qa/auditoria-calidad-desktop-2026-10-31.md`](./qa/auditoria-calidad-desktop-2026-10-31.md).
 - CI y GitHub Pages en verde; caché del service worker generada por hash en build.
 - Build con un único decoder Draco en `public/draco/`; `check-dist` verifica que no se emita la copia duplicada de three.
 - Listeners de ciudad y audio de kiosco ligados a un `AbortController`; al cambiar de ruta se limpian. “Reintentar” reabre la ciudad sin recargar la página.
 - El visor dibuja bajo demanda: cámara, vuelo, hora, capas, resize, carga y cambios de controles invalidan; la escena quieta no renderiza. `?debug` muestra “reposo” y el último FPS; el benchmark fuerza render continuo.
 - El preset Noche sube la luz lunar y el relleno para que la arquitectura sea legible; captura de Caral actualizada y captura de Chavín añadida en `docs/capturas/`.
-- Scripts Blender organizados por ciudad (`scripts/<ciudad>/`) y utilidades en `scripts/tools/`; dependencias actualizadas a three 0.187 y Vite 8.
+- Scripts Blender organizados por ciudad (`scripts/<ciudad>/`) y utilidades en `scripts/tools/`; dependencias actualizadas a three 0.187, Vite 8.4 y Playwright 1.65. Dependabot propone las actualizaciones de npm y de GitHub Actions.
 - Piloto histórico con texturas de IA retirado del repositorio.
 - **Chan Chan** abre el preview 3D v0.1 de Nik An: `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop. Informe en [`remaster/chan-chan/`](./remaster/chan-chan/README.md).
 - **Wari** abre el preview 3D v0.1 del núcleo monumental: `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop. No figura en la Lista del Patrimonio Mundial. Informe en [`remaster/wari/`](./remaster/wari/README.md).
 - El visor 3D se carga bajo demanda: el catálogo no descarga Three.js/CityViewer.
-- CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly cubre Chromium desktop, Chromium mobile y Firefox; Firefox corre bajo Xvfb con WebGL por software, así que ya ejecuta las pruebas del visor 3D.
+- Sin WebGL 2, la ficha lo explica (“<Ciudad> necesita WebGL 2”) y no descarga el visor: la ficha, el recorrido y el regreso al atlas siguen disponibles. Cubierto por `tests/qa/no-webgl.spec.js`.
+- Tarjetas para compartir: `index.html` declara Open Graph y Twitter (`summary_large_image`) con la portada de Caral y URL canónica de GitHub Pages. Las rutas `#/ciudad/...` comparten la misma tarjeta porque los rastreadores ignoran el hash.
+- CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly corre dos jobs en paralelo: Chromium desktop + mobile (~55 min) y Firefox (~8 min). Firefox corre bajo Xvfb con WebGL por software (Mesa llvmpipe), así que desde el 6 de diciembre de 2026 ejecuta las pruebas del visor 3D en lugar de saltarlas; `QA_REQUIRE_WEBGL=1` hace fallar cualquier prueba que se quede sin WebGL. `cities.spec.js` emula movimiento reducido para que los vuelos de cámara sobre LOD0 en SwiftShader no agoten el tiempo de los clics.
 
 ## Visor 3D y code-splitting
 

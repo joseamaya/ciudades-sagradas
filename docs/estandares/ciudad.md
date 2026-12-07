@@ -65,7 +65,7 @@ Cada parada del recorrido declara `evidence`: `documented`, `inferred` o `interp
 | Fallback | LOD1 o fallback explícito |
 | Sombreado | Sombras estáticas cacheadas |
 | Caché | Generada por hash en build |
-| Validación | `npm run validate`, `npm run build`, `npm run bench` |
+| Validación | `npm run validate` (incluye `schemas/city.schema.json`), `npm run build`, `npm run bench` |
 | Consola | Sin errores ni warnings nuevos en las cargas medidas |
 
 Los FPS de SwiftShader no certifican hardware real; sirven para regresiones.

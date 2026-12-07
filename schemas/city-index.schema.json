@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://joseamaya.github.io/ciudades-sagradas/schemas/city-index.schema.json",
+  "title": "Catálogo de ciudades (public/cities/index.json)",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "subtitle", "culture", "period", "yearsAgo", "region", "availability", "maturity", "evidence", "qa", "summary"],
+    "properties": {
+      "id": { "$ref": "city.schema.json#/$defs/cityId" },
+      "name": { "$ref": "city.schema.json#/$defs/text" },
+      "subtitle": { "$ref": "city.schema.json#/$defs/text" },
+      "culture": { "$ref": "city.schema.json#/$defs/text" },
+      "period": { "$ref": "city.schema.json#/$defs/text" },
+      "yearsAgo": { "type": "integer", "exclusiveMinimum": 0 },
+      "region": { "$ref": "city.schema.json#/$defs/text" },
+      "availability": { "$ref": "city.schema.json#/$defs/availability" },
+      "maturity": { "$ref": "city.schema.json#/$defs/maturity" },
+      "version": { "$ref": "city.schema.json#/$defs/text" },
+      "evidence": { "$ref": "city.schema.json#/$defs/evidence" },
+      "qa": { "$ref": "city.schema.json#/$defs/qa" },
+      "accent": { "$ref": "city.schema.json#/$defs/hexColor" },
+      "thumb": { "type": "string", "pattern": "^cities/[a-z0-9-]+/hero\\.(?:jpe?g|png|webp)$" },
+      "summary": { "$ref": "city.schema.json#/$defs/text" },
+      "monogram": { "type": "string", "minLength": 1, "maxLength": 3 }
+    }
+  }
+}

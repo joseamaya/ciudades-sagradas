@@ -18,19 +18,19 @@ Fuente: `blender/narihuala/narihuala_highpoly_v0.2.blend`.
 
 ### Hero
 
-![Hero](web-preview-hero.png)
+![Hero](web-preview-hero.webp)
 
 ### Montículo oeste
 
-![Montículo oeste](web-preview-west.png)
+![Montículo oeste](web-preview-west.webp)
 
 ### Plaza central
 
-![Plaza](web-preview-plaza.png)
+![Plaza](web-preview-plaza.webp)
 
 ### Montículo este
 
-![Montículo este](web-preview-east.png)
+![Montículo este](web-preview-east.webp)
 
 ## Lectura
 

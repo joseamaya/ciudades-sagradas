@@ -19,15 +19,15 @@ Fuente: `blender/aypate/aypate_highpoly_v0.4.blend`; los LOD se regeneran con `s
 
 ### Plaza Inca
 
-![Plaza Inca](web-preview-plaza.png)
+![Plaza Inca](web-preview-plaza.webp)
 
 ### Kallanka
 
-![Kallanka](web-preview-kallanka.png)
+![Kallanka](web-preview-kallanka.webp)
 
 ### Acllawasi
 
-![Acllawasi](web-preview-acllawasi.png)
+![Acllawasi](web-preview-acllawasi.webp)
 
 ## Métricas
 

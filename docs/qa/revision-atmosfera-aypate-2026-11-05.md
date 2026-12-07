@@ -24,17 +24,17 @@ En `public/cities/aypate/city.json`:
 
 Antes:
 
-- [`before-lod0-plaza.png`](./capturas/atmosfera-aypate-2026-11-05/before-lod0-plaza.png)
-- [`before-lod0-hero.png`](./capturas/atmosfera-aypate-2026-11-05/before-lod0-hero.png)
+- [`before-lod0-plaza.webp`](./capturas/atmosfera-aypate-2026-11-05/before-lod0-plaza.webp)
+- [`before-lod0-hero.webp`](./capturas/atmosfera-aypate-2026-11-05/before-lod0-hero.webp)
 
 Después:
 
-- [`after-lod0-plaza.png`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-plaza.png)
-- [`after-lod1-plaza.png`](./capturas/atmosfera-aypate-2026-11-05/after-lod1-plaza.png)
-- [`after-lod0-hero.png`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-hero.png)
-- [`after-lod1-hero.png`](./capturas/atmosfera-aypate-2026-11-05/after-lod1-hero.png)
-- [`after-lod0-ushnu.png`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-ushnu.png)
-- [`after-lod0-kallanka.png`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-kallanka.png)
+- [`after-lod0-plaza.webp`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-plaza.webp)
+- [`after-lod1-plaza.webp`](./capturas/atmosfera-aypate-2026-11-05/after-lod1-plaza.webp)
+- [`after-lod0-hero.webp`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-hero.webp)
+- [`after-lod1-hero.webp`](./capturas/atmosfera-aypate-2026-11-05/after-lod1-hero.webp)
+- [`after-lod0-ushnu.webp`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-ushnu.webp)
+- [`after-lod0-kallanka.webp`](./capturas/atmosfera-aypate-2026-11-05/after-lod0-kallanka.webp)
 
 ## Verificación
 

@@ -116,13 +116,13 @@ Mismas cámaras, iluminación y ajustes en cada par. EEVEE, 1600 × 900, 64 mues
 
 | Vista | Antes | Después |
 |---|---|---|
-| Mayor y Plaza Circular, 3/4 suroeste | `v2-before-mayor.jpg` | `v2-after-mayor.jpg` |
-| Detalle de fachada y shicras del Mayor | `v2-before-detail.jpg` | `v2-after-detail.jpg` |
-| Plaza Mayor, 3/4 suroeste | `v2-before-plaza.jpg` | `v2-after-plaza.jpg` |
-| Anfiteatro, 3/4 suroeste | `v2-before-anfiteatro.jpg` | `v2-after-anfiteatro.jpg` |
-| Altar Circular, 3/4 suroeste | `v2-before-altar.jpg` | `v2-after-altar.jpg` |
-| Detalle del anillo de la Plaza Mayor | — | `v2-after-plaza-detail.jpg` |
-| Detalle del altar de 2,7 m | — | `v2-after-altar-detail.jpg` |
+| Mayor y Plaza Circular, 3/4 suroeste | `v2-before-mayor.webp` | `v2-after-mayor.webp` |
+| Detalle de fachada y shicras del Mayor | `v2-before-detail.webp` | `v2-after-detail.webp` |
+| Plaza Mayor, 3/4 suroeste | `v2-before-plaza.webp` | `v2-after-plaza.webp` |
+| Anfiteatro, 3/4 suroeste | `v2-before-anfiteatro.webp` | `v2-after-anfiteatro.webp` |
+| Altar Circular, 3/4 suroeste | `v2-before-altar.webp` | `v2-after-altar.webp` |
+| Detalle del anillo de la Plaza Mayor | — | `v2-after-plaza-detail.webp` |
+| Detalle del altar de 2,7 m | — | `v2-after-altar-detail.webp` |
 
 Se verificaron visualmente las hiladas, juntas, erosión, esquinas, peldaños, graderías, shicras y el altar de 2,7 m. Las imágenes son renders propios, no material de UNESCO. El script de renders es `scripts/caral/render_caral_v2_phase_b.py`.
 
@@ -135,7 +135,7 @@ Los GLB `model_lod0.glb` y `model_lod1.glb` se copiaron a `public/cities/caral/`
 - Capas verificadas en ambos LOD: `city`, `terrain`, `props` y `reference`; los toggles ocultan sus grupos.
 - Fallback verificado: al bloquear `model_lod0.glb`, el visor carga LOD1.
 - Tour de **6 paradas** con Altar Circular; cámara y texto verificados.
-- Capturas: `web-lod0.png`, `web-lod1.png`, `web-altar.png` y portada `hero.jpg` regenerada desde el visor v2.
+- Capturas: `web-lod0.webp`, `web-lod1.webp`, `web-altar.webp` y portada `hero.jpg` regenerada desde el visor v2.
 - Caché de servicio actualizada a **v7**; el preview temporal de `/tmp` ya no es necesario.
 - Promovido a `stage: "v2"`, PR #5 mergeado y desplegado en GitHub Pages.
 - Kiosco, hardware de museo y escala métrica 1.0 no forman parte de esta entrega.
@@ -157,7 +157,7 @@ Los GLB `model_lod0.glb` y `model_lod1.glb` se copiaron a `public/cities/caral/`
 - Plaza: `BandaRoja`, `PisoAnilloRojo`, `PisoRojo`, `Fogon` y `FogonAro` se mantienen separados con sus materiales originales; el piso high-poly se incluye por nombre exacto.
 - Mapas en `blender/textures/baked/caral/`; blend `blender/caral/caral_lod1.blend` (SHA-256 `9da242aa0e92f7b43ffa014af7af2fe11c27c47c2d027c65cc4515244856df9a`).
 - `scripts/caral/bake_caral_lod1.py` y `scripts/caral/optimize_caral_lod1.py` reproducen el bake y la fusión de infraestructura.
-- Validado en Three.js: **31 draw calls** en producción y capas correctas; capturas `web-lod1.png`.
+- Validado en Three.js: **31 draw calls** en producción y capas correctas; capturas `web-lod1.webp`.
 
 ### Fase D — integración web (completada)
 

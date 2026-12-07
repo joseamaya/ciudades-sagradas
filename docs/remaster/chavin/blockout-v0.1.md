@@ -8,23 +8,23 @@ Fuente: `blender/chavin/chavin_blockout_v0.1.blend` (168 KB).
 
 ### Hero — sureste, fachada este del Edificio A
 
-![Hero del blockout](blockout-v0.1-hero.jpg)
+![Hero del blockout](blockout-v0.1-hero.webp)
 
 ### Planta — comparación con PE-330
 
-![Planta del blockout](blockout-v0.1-plan.jpg)
+![Planta del blockout](blockout-v0.1-plan.webp)
 
 ### Núcleo — Edificio A, Edificio B y Plaza Circular
 
-![Núcleo del blockout](blockout-v0.1-core.jpg)
+![Núcleo del blockout](blockout-v0.1-core.webp)
 
 ### Galería — acceso hacia el Edificio B
 
-![Galería del blockout](blockout-v0.1-gallery.jpg)
+![Galería del blockout](blockout-v0.1-gallery.webp)
 
 ### Lanzón — volumen de blockout
 
-![Lanzón del blockout](blockout-v0.1-lanzon.jpg)
+![Lanzón del blockout](blockout-v0.1-lanzon.webp)
 
 ## Comparación con el plano
 

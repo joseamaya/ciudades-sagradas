@@ -10,27 +10,27 @@ Derivados: `chavin_lod0.blend` / `chavin_lod1.blend`, regenerados con `scripts/c
 
 ### Conjunto
 
-![Conjunto high-poly v0.2](highpoly-v0.2-hero.jpg)
+![Conjunto high-poly v0.2](highpoly-v0.2-hero.webp)
 
 ### Portada de las Falcónidas
 
-![Portada high-poly v0.2](highpoly-v0.2-portada.jpg)
+![Portada high-poly v0.2](highpoly-v0.2-portada.webp)
 
 ### Friso integrado
 
-![Friso integrado](highpoly-v0.2-frieze.jpg)
+![Friso integrado](highpoly-v0.2-frieze.webp)
 
 ### Fachada este
 
-![Fachada high-poly v0.2](highpoly-v0.2-facade.jpg)
+![Fachada high-poly v0.2](highpoly-v0.2-facade.webp)
 
 ### Galería del Lanzón
 
-![Galería del Lanzón v0.2](highpoly-v0.2-lanzon.jpg)
+![Galería del Lanzón v0.2](highpoly-v0.2-lanzon.webp)
 
 ### Rostro inciso del Lanzón
 
-![Rostro inciso del Lanzón](highpoly-v0.2-lanzon-face.jpg)
+![Rostro inciso del Lanzón](highpoly-v0.2-lanzon-face.webp)
 
 ## Qué cambió respecto de v0.1
 

@@ -10,15 +10,15 @@ Generador: `scripts/chavin/make_chavin_materials_v2.py`, semilla 271.
 
 ### Hero
 
-![Hero texturizado v0.2](textured-v0.2-hero.jpg)
+![Hero texturizado v0.2](textured-v0.2-hero.webp)
 
 ### Núcleo
 
-![Núcleo texturizado v0.2](textured-v0.2-core.jpg)
+![Núcleo texturizado v0.2](textured-v0.2-core.webp)
 
 ### Portal
 
-![Portal texturizado v0.2](textured-v0.2-portal.jpg)
+![Portal texturizado v0.2](textured-v0.2-portal.webp)
 
 ## Qué cambió respecto a v0.1
 

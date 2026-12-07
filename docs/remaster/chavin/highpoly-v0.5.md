@@ -28,9 +28,9 @@ Derivados: LOD0/LOD1 regenerados con `scripts/chavin/build_chavin_lod.py` y `scr
 
 ## Vistas
 
-![Hero v0.5](highpoly-v0.5-hero.jpg)
+![Hero v0.5](highpoly-v0.5-hero.webp)
 
-![Mirador v0.5](highpoly-v0.5-tour.png)
+![Mirador v0.5](highpoly-v0.5-tour.webp)
 
 ## QA ejecutado
 

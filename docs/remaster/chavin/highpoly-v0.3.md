@@ -10,19 +10,19 @@ Derivados: LOD0/LOD1 regenerados con `scripts/chavin/build_chavin_lod.py` y `scr
 
 ### Conjunto en el visor
 
-![Conjunto v0.3](highpoly-v0.3-hero.png)
+![Conjunto v0.3](highpoly-v0.3-hero.webp)
 
 ### Galería y Lanzón
 
-![Lanzón completo v0.3](highpoly-v0.3-lanzon.jpg)
+![Lanzón completo v0.3](highpoly-v0.3-lanzon.webp)
 
 ### Detalle del relieve
 
-![Detalle del Lanzón v0.3](highpoly-v0.3-lanzon-face.jpg)
+![Detalle del Lanzón v0.3](highpoly-v0.3-lanzon-face.webp)
 
 ### Parada 3 del recorrido
 
-![Parada del Lanzón v0.3](highpoly-v0.3-tour.png)
+![Parada del Lanzón v0.3](highpoly-v0.3-tour.webp)
 
 ## Qué cambió respecto de v0.2
 

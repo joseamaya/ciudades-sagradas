@@ -9,23 +9,23 @@ Fuente Blender: `chavin_highpoly_v0.7.blend`; los derivados `chavin_lod0.blend` 
 
 ### Escritorio, LOD0
 
-![Preview LOD0](web-preview-lod0.png)
+![Preview LOD0](web-preview-lod0.webp)
 
 ### Valle, LOD0
 
-![Valle v0.7](highpoly-v0.7-valley.jpg)
+![Valle v0.7](highpoly-v0.7-valley.webp)
 
 ### Móvil, LOD1
 
-![Mirador v0.7](highpoly-v0.7-confluence.jpg)
+![Mirador v0.7](highpoly-v0.7-confluence.webp)
 
 ### Parada de la Portada
 
-![Portada en el visor](web-preview-portada.png)
+![Portada en el visor](web-preview-portada.webp)
 
 ### Catálogo
 
-![Chavín en el atlas](web-preview-atlas.png)
+![Chavín en el atlas](web-preview-atlas.webp)
 
 ## Qué se integró
 

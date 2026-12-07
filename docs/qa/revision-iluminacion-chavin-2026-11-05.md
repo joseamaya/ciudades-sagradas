@@ -26,21 +26,21 @@ En `scripts/validate.mjs`:
 
 Antes:
 
-- [`before-lod0-lanzon.png`](./capturas/iluminacion-chavin-2026-11-05/before-lod0-lanzon.png)
-- [`before-lod0-portada.png`](./capturas/iluminacion-chavin-2026-11-05/before-lod0-portada.png)
-- [`before-lod1-lanzon.png`](./capturas/iluminacion-chavin-2026-11-05/before-lod1-lanzon.png)
-- [`before-lod1-portada.png`](./capturas/iluminacion-chavin-2026-11-05/before-lod1-portada.png)
+- [`before-lod0-lanzon.webp`](./capturas/iluminacion-chavin-2026-11-05/before-lod0-lanzon.webp)
+- [`before-lod0-portada.webp`](./capturas/iluminacion-chavin-2026-11-05/before-lod0-portada.webp)
+- [`before-lod1-lanzon.webp`](./capturas/iluminacion-chavin-2026-11-05/before-lod1-lanzon.webp)
+- [`before-lod1-portada.webp`](./capturas/iluminacion-chavin-2026-11-05/before-lod1-portada.webp)
 
 Después:
 
-- [`after-lod0-lanzon.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-lanzon.png)
-- [`after-lod0-portada.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada.png)
-- [`after-lod1-lanzon.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod1-lanzon.png)
-- [`after-lod1-portada.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod1-portada.png)
-- [`after-lod0-portada-noon.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada-noon.png)
-- [`after-lod0-portada-dusk.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada-dusk.png)
-- [`after-lod0-portada-night.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada-night.png)
-- [`after-lod0-lanzon-night.png`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-lanzon-night.png)
+- [`after-lod0-lanzon.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-lanzon.webp)
+- [`after-lod0-portada.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada.webp)
+- [`after-lod1-lanzon.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod1-lanzon.webp)
+- [`after-lod1-portada.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod1-portada.webp)
+- [`after-lod0-portada-noon.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada-noon.webp)
+- [`after-lod0-portada-dusk.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada-dusk.webp)
+- [`after-lod0-portada-night.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-portada-night.webp)
+- [`after-lod0-lanzon-night.webp`](./capturas/iluminacion-chavin-2026-11-05/after-lod0-lanzon-night.webp)
 
 ## Verificación
 

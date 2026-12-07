@@ -40,10 +40,10 @@ Estado: **remaster v2 desplegado y contenido cerrado** en GitHub Pages bajo el e
 - `cobertura.md`: qué elementos están en el GLB, con qué nivel de detalle y qué queda diferido.
 - `incidencias.md`: incidencias conocidas; incluye el parpadeo de suelo Android P2.
 - `plantilla.md`: checklist para reutilizar Caral v2 en la siguiente ciudad.
-- `v2-before-*.jpg` / `v2-after-*.jpg`: comparativas del Mayor, Plaza Mayor, Anfiteatro y Altar Circular.
-- `lod1-general.png`, `lod1-plaza.png`, `lod1-anfiteatro.png`, `lod1-altar.png`: capturas históricas del preview LOD1.
-- `web-lod0.png`, `web-lod1.png`, `web-altar.png`: capturas del visor real en `public/`.
-- `lod1-512.png`: captura de verificación del LOD1 reexportado a 512 px (#41).
+- `v2-before-*.webp` / `v2-after-*.webp`: comparativas del Mayor, Plaza Mayor, Anfiteatro y Altar Circular.
+- `lod1-general.webp`, `lod1-plaza.webp`, `lod1-anfiteatro.webp`, `lod1-altar.webp`: capturas históricas del preview LOD1.
+- `web-lod0.webp`, `web-lod1.webp`, `web-altar.webp`: capturas del visor real en `public/`.
+- `lod1-512.webp`: captura de verificación del LOD1 reexportado a 512 px (#41).
 - `../../../scripts/caral/build_caral_highpoly_mayor.py` y `build_caral_highpoly_hero.py`: generadores reproducibles del high-poly.
 - `../../../scripts/caral/render_caral_v2_phase_b.py`: renders comparativos de la Fase B.
 - `../../../scripts/caral/bake_caral_lod1.py`: bake del LOD1 por región; el GLB se exporta con texturas 512 y roughness constante.

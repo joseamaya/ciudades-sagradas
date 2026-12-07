@@ -63,4 +63,4 @@ El piloto histórico fue retirado del repositorio. `model.glb` v1 se conserva co
 
 ## Captura
 
-- `release-v1.jpg`
+- `release-v1.webp`

@@ -133,13 +133,15 @@
     "period": "200 a. C.–1533 d. C.",
     "yearsAgo": 2200,
     "region": "Valle de Lurín, Lima",
-    "availability": "research",
-    "maturity": "research",
-    "evidence": "not-applicable",
-    "qa": "not-applicable",
+    "availability": "available",
+    "maturity": "preview",
+    "evidence": "mixed",
+    "qa": "partial",
     "accent": "#c98a5b",
-    "summary": "Santuario junto a la desembocadura del Lurín, ocupado por más de mil años. Su oráculo atrajo peregrinos de buena parte de los Andes; los Ychsma y los incas lo ampliaron con pirámides con rampa, templos y murallas. Ficha documental.",
-    "monogram": "P"
+    "thumb": "cities/pachacamac/hero.jpg",
+    "summary": "Santuario junto a la desembocadura del Lurín, ocupado por más de mil años. Preview del núcleo monumental: Templo del Sol frente al mar, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi y una pirámide con rampa.",
+    "monogram": "P",
+    "version": "v0.1"
   },
   {
     "id": "kuelap",

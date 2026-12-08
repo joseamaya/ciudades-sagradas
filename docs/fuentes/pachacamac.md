@@ -1,6 +1,6 @@
 # Pachacamac — dossier de fuentes
 
-**Estado:** ficha en investigación; `availability: research`, `maturity: research`. Sin modelo 3D.
+**Estado:** preview 3D v0.1 desde el 7 de diciembre de 2026 (`available`, `preview`); ver `docs/remaster/pachacamac/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -59,6 +59,8 @@ Las fuentes oficiales no coinciden en los límites exactos entre Lima, Wari e Yc
 
 Fuentes secundarias de apoyo (coordenadas, fecha del ídolo): Wikipedia. Descartadas por no responder: componentes del Qhapaq Ñan en UNESCO (403), Proyecto Ychsma (ULB) y Britannica (403).
 
-## Para un futuro preview 3D
+## Alcance del preview 3D
 
-Alcance recomendado: núcleo monumental (Templo Pintado, Templo del Sol, Acllawasi y una pirámide con rampa con su recinto), no las ~465 ha. Requiere planimetría publicada de los templos y de al menos una pirámide con rampa antes de abrir geometría.
+Medidas añadidas para el preview v0.1: Templo del Sol ~20 m sobre el promontorio, planta trapezoidal ~48.000 m², plataformas de 2, 4 y 7 m, frente oeste al mar con hornacinas ([Mincul](https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol)); Templo Viejo 150 × 123 × 20 m con patio de 60 × 50 m; Templo Pintado ~100 × 50 m con terrazas de ~1 m; rampa de la pirámide III de 10 × 3,4 m; el sitio está a medio kilómetro del océano (Eeckhout 2003). Las posiciones relativas son inferidas: el levantamiento con dron de 2020 no se pudo consultar.
+
+Alcance aplicado: núcleo monumental (Templo Pintado, Templo del Sol, Acllawasi y una pirámide con rampa con su recinto), no las ~465 ha. Requiere planimetría publicada de los templos y de al menos una pirámide con rampa antes de abrir geometría.

@@ -14,7 +14,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 |---|---|---|---|---|---|---|---|
 | Caral | `available` | `released` · v2 | Mixta | `waived` (P2 Android) | 230.800 / 3.277.080 B | 56.332 / 799.260 B | 45 / 31 |
 | Chavín de Huántar | `available` | `preview` · v0.3 | Mixta | `partial` | 249.942 / 1.741.708 B | 42.842 / 746.544 B | 19 / 16 |
-| Chan Chan | `available` | `preview` · v0.1 | Mixta | `partial` | 156.624 / 1.904.164 B | 27.192 / 533.140 B | 14 / 13 |
+| Chan Chan | `available` | `preview` · v0.2 | Mixta | `partial` | 182.500 / 1.917.704 B | 68.263 / 655.952 B | 17 / 15 |
 | Wari | `available` | `preview` · v0.1 | Mixta | `partial` | 158.216 / 1.794.588 B | 26.224 / 677.480 B | 15 / 13 |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 |

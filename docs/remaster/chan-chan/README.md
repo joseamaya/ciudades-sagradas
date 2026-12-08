@@ -1,14 +1,15 @@
 # Chan Chan — preview de Nik An
 
-Estado: **preview web v0.1 de Nik An**, `availability: available`, `maturity: preview`, `qa: partial`.
-Fecha: 4 de noviembre de 2026.
+Estado: **preview web v0.2 de Nik An**, `availability: available`, `maturity: preview`, `qa: partial`.
+Fecha: 4 de noviembre de 2026; v0.2 el 8 de diciembre de 2026.
 
 ## Alcance
 
 El piloto documental se conserva como base de evidencia. El preview 3D se limita a **Nik An**, el conjunto amurallado visitable, no a las nueve ciudadelas ni a los 20 km² de la ciudad.
 
 - GLB LOD0/LOD1, `hero.jpg`, seis paradas, cuatro capas y cuatro presets de luz.
-- LOD0: 156.624 tris / 1,9 MB; LOD1: 27.192 tris / 0,5 MB; 14/13 draw calls; texturas 208/64 MB de VRAM estimada.
+- Métricas actuales en `public/cities/chan-chan/README.md` (generadas por `npm run docs:metrics`).
+- v0.2: doble muralla a nivel del suelo (corrige la muralla flotante de la v0.1), frisos de red, peces, aves y olas, más depósitos y recintos menores, conjuntos vecinos y litoral esquemáticos. Ver [`plan-3d.md`](./plan-3d.md#v02-8-de-diciembre-de-2026).
 - Se modelan plaza principal, corredor, altarcillo, audiencias, segunda plaza, depósitos, reservorio y plataforma funeraria.
 - No se copian fotografías oficiales de UNESCO/Mincul/ICOMOS; no hay texturas de IA.
 

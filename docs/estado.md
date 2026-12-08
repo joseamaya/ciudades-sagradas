@@ -28,6 +28,9 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 | Wari | `available` | `preview` · v0.1 | Mixta | `partial` |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` |
+| Pachacamac | `research` | `research` | No aplica | No aplica |
+| Kuélap | `research` | `research` | No aplica | No aplica |
+| Huacas de Moche | `research` | `research` | No aplica | No aplica |
 <!-- metrics:estado-status:end -->
 
 ## Hecho
@@ -67,6 +70,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - **Chan Chan** abre el preview 3D v0.1 de Nik An: `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop. Informe en [`remaster/chan-chan/`](./remaster/chan-chan/README.md).
 - **Wari** abre el preview 3D v0.1 del núcleo monumental: `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop. No figura en la Lista del Patrimonio Mundial. Informe en [`remaster/wari/`](./remaster/wari/README.md).
 - El visor 3D se carga bajo demanda: el catálogo no descarga Three.js/CityViewer.
+- El 7 de diciembre de 2026 se añaden tres **fichas documentales en investigación**, sin modelo 3D: Pachacamac, Kuélap y Huacas de Moche. Cada una tiene dossier en `docs/fuentes/` con datos marcados como documentados, inferidos o interpretativos, fuentes https verificadas y un alcance recomendado para un futuro preview. El atlas pasa a nueve ciudades, seis con modelo.
 - Sin WebGL 2, la ficha lo explica (“<Ciudad> necesita WebGL 2”) y no descarga el visor: la ficha, el recorrido y el regreso al atlas siguen disponibles. Cubierto por `tests/qa/no-webgl.spec.js`.
 - Tarjetas para compartir: `index.html` declara Open Graph y Twitter (`summary_large_image`) con la portada de Caral y URL canónica de GitHub Pages. Las rutas `#/ciudad/...` comparten la misma tarjeta porque los rastreadores ignoran el hash.
 - CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly corre dos jobs en paralelo: Chromium desktop + mobile (~55 min) y Firefox (~8 min). Firefox corre bajo Xvfb con WebGL por software (Mesa llvmpipe), así que desde el 6 de diciembre de 2026 ejecuta las pruebas del visor 3D en lugar de saltarlas; `QA_REQUIRE_WEBGL=1` hace fallar cualquier prueba que se quede sin WebGL. `cities.spec.js` emula movimiento reducido para que los vuelos de cámara sobre LOD0 en SwiftShader no agoten el tiempo de los clics.
@@ -167,7 +171,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 - Wari v0.1 es un preview del núcleo monumental; no representa las 2.000 ha ni los barrios periféricos. El corte de Monqachayoc es interpretativo.
 - Narihualá no tiene plano arqueológico de sectores; su sectorización I–III no se asigna.
 - Wari no está en la Lista del Patrimonio Mundial; su ficha se basa en Ministerio de Cultura y academia.
-- La caché del service worker no usa LRU: el catálogo actual acota los GLB a seis ciudades × LOD0/LOD1 más el fallback v1 (≈13 modelos). Se añadirá poda si crece el catálogo.
+- La caché del service worker no usa LRU: el catálogo actual acota los GLB a las seis ciudades con modelo × LOD0/LOD1 más el fallback v1 (≈13 modelos). Se añadirá poda si crece el catálogo.
 
 ## Próximo paso recomendado
 

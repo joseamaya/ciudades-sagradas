@@ -1,0 +1,62 @@
+# Huacas de Moche — dossier de fuentes
+
+**Estado:** ficha en investigación; `availability: research`, `maturity: research`. Sin modelo 3D.
+**Fecha de consulta de fuentes:** 7 de diciembre de 2026.
+
+## Ficha
+
+| Campo | Dato | Nivel |
+|---|---|---|
+| Nombre | Zona Arqueológica Monumental Huaca del Sol y de la Luna (complejo Cerro Blanco y Cerro Chico); conocido como Complejo Arqueológico Huacas de Moche | documentado |
+| Cultura | Moche (mochica) | documentado |
+| Período | Ocupación moche c. 100–850 d. C.; ocupación posterior hasta c. 1500 | documentado |
+| Ubicación | Distrito de Moche (la resolución de 2026 incluye Laredo), provincia de Trujillo, región La Libertad | documentado |
+| Coordenadas | −8,132, −78,994 | aproximadas (fuente secundaria) |
+| Altitud | Sin dato verificado | no se publica |
+| Extensión | 103,48 ha de la zona monumental (expediente técnico de 2010); actualización catastral en trámite de ~434 ha | documentado; la ampliación no está aprobada |
+| Huaca del Sol | ~345 × 160 m y ~40 m de altura original; ~140 millones de adobes (sitio oficial). Otras fuentes: ~50 m de altura original y más de 130 millones de adobes | estimaciones |
+| Huaca de la Luna | Fachada norte del Templo Viejo: ~95 m de base, ~24 m de altura, siete plataformas escalonadas | documentado |
+| Protección | Patrimonio Cultural de la Nación (RDN 1826/INC, 2009; Cerro Blanco y Cerro Chico desde la RDN 883/INC, 2003) | documentado |
+| UNESCO | No figura en la Lista Indicativa de Perú | documentado |
+| Museo | Museo de Sitio Santiago Uceda Castillo (inaugurado en 2010 como Museo Huacas de Moche; nuevo nombre desde 2018) | documentado |
+
+## Cronología
+
+- c. 100 d. C.: inicio de la ocupación moche.
+- c. 600 d. C.: clausura del Templo Viejo de la Luna y construcción del Templo Nuevo; última y mayor ampliación de la Huaca del Sol.
+- c. 850 d. C.: fin de la ocupación moche; ocupación posterior hasta c. 1500.
+- Inicios del siglo XVII: buscadores de tesoros desvían el río Moche contra la Huaca del Sol; se conserva cerca de un tercio. La fecha 1602 solo aparece en fuentes secundarias.
+- 1991: inicio del Proyecto Arqueológico Huacas de Moche (Universidad Nacional de Trujillo).
+- 2009–2010: declaratoria de Patrimonio Cultural de la Nación y aprobación del expediente técnico.
+
+## Arquitectura y urbanismo
+
+- **Huaca del Sol:** gran plataforma de adobe, de las mayores de la América prehispánica. Documentado; las medidas originales son estimadas.
+- **Huaca de la Luna:** Templo Viejo y Templo Nuevo sobre la ladera de Cerro Blanco, con fases superpuestas en el Templo Viejo. Documentado; solo las últimas cuatro fases están comprobadas.
+- **Fachada norte del Templo Viejo:** relieves policromos con deidades, sacerdotes, danzantes y guerreros con prisioneros. Documentado.
+- **Rostro con colmillos felinos** en los relieves del patio. Documentado; su identificación con Ai Apaec es interpretativa.
+- **Núcleo urbano entre ambas huacas:** plazas, calles, canales, viviendas y talleres de cerámica, textiles, metal y chicha. Documentado.
+- **Afloramiento rocoso** integrado al Templo Viejo, que imita la silueta de Cerro Blanco. Documentado; su sentido ritual es inferido.
+- **Marcas en los adobes:** se interpretan como aportes de distintas comunidades. Debatido.
+
+## Puntos discutidos o inciertos
+
+- Función de cada huaca: la lectura Sol = sede política y Luna = templo es **inferida**; el Sol tuvo también usos funerarios y rituales.
+- Altura original y número de adobes de la Huaca del Sol: las fuentes no coinciden.
+- Población del núcleo urbano: sin cifra fiable. **No se publica.**
+- Ritual de sacrificio: reconstrucción a partir de iconografía y restos humanos. **Interpretativo.**
+- Fecha exacta del desvío del río: sin verificar en fuentes primarias.
+
+## Fuentes
+
+1. Huacas de Moche — [sitio oficial del complejo](https://huacasdemoche.pe/huacas-de-moche/).
+2. Huacas de Moche — [Museo de Sitio Santiago Uceda Castillo](https://huacasdemoche.pe/museo/).
+3. El Peruano — [RD 000039-2026-DSFL-DGPA-VMPCIC/MC](https://busquedas.elperuano.pe/dispositivo/NL/2569768-1), que cita las RDN 883/2003, 1826/2009 y 1843/2010.
+4. UNESCO — [Perú: Lista Indicativa](https://whc.unesco.org/en/statesparties/pe).
+5. Uceda, S. et al. (2021). [Climate and social changes: reviewing the equation with data from the Huacas de Moche archaeological complex](https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE). *Latin American Antiquity* 32(4).
+
+Fuente secundaria de apoyo (coordenadas, cifras alternativas de la Huaca del Sol, marcas de adoberos): Wikipedia. Descartadas: worldhistory.org (403) y World Monuments Fund (404).
+
+## Para un futuro preview 3D
+
+Alcance recomendado: Huaca de la Luna (Templo Viejo con su fachada norte escalonada y la plaza), un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. Los relieves policromos son la zona hero; requieren texturas propias o procedurales, nunca fotografías oficiales.

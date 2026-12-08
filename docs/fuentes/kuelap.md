@@ -1,0 +1,63 @@
+# Kuélap — dossier de fuentes
+
+**Estado:** ficha en investigación; `availability: research`, `maturity: research`. Sin modelo 3D.
+**Fecha de consulta de fuentes:** 7 de diciembre de 2026.
+
+## Ficha
+
+| Campo | Dato | Nivel |
+|---|---|---|
+| Nombre | Complejo Arqueológico Monumental Kuélap (CAMK); núcleo: la *llaqta* o "Fortaleza" | documentado |
+| Cultura | Chachapoya | documentado |
+| Período | Inicio de la construcción c. 600 d. C. (Ministerio de Cultura); obra principal c. 900–1100 d. C. y abandono c. 1570 (fuente secundaria) | fases discutidas |
+| Ubicación | Distrito de Tingo, provincia de Luya, región Amazonas | documentado |
+| Coordenadas | −6,4263, −77,9271 | aproximadas (fuente secundaria) |
+| Altitud | c. 3000 m s. n. m., sobre una cresta caliza | aproximada (fuente secundaria) |
+| Muralla | ~600 m de largo y hasta 20 m de alto (Ministerio); 584 × 110 m con muros de 10–20 m (fuente secundaria) | documentado con variación |
+| Extensión | Complejo ~136 ha; zona intangible declarada ~450 ha | documentado |
+| Estructuras | ~420 recintos, casi todos circulares; otras fuentes dan más de 400 o más de 550 | varía según la clasificación |
+| Protección | Patrimonio Cultural de la Nación (Ley N.° 27286; declaratoria RDN 694-2007/INC); Lista Indicativa de la UNESCO dentro de "Sitios Chachapoyas del valle del Utcubamba" | documentado; la página de la UNESCO no se pudo consultar directamente |
+
+## Cronología
+
+- c. 600 d. C.: inicio de la construcción de la llaqta (dato oficial).
+- c. 900–1100 d. C.: fase principal de construcción (fuente secundaria).
+- c. 1470–1532: horizonte inca; hay contextos funerarios de ese período.
+- 31 de enero de 1843: Juan Crisóstomo Nieto registra el sitio.
+- 10–11 de abril de 2022: colapso de un tramo de la muralla sur; cierre el 21 de abril.
+- 5 de julio de 2022: reapertura de un circuito exterior; 19 de agosto de 2023: reapertura parcial del interior.
+- Abril de 2026: muro sur recuperado; junio de 2026: circuito "Muralla Sur".
+- 28 de noviembre de 2026: emergencia preventiva por El Niño (RVM 000326-2026-VMPCIC/MC), con apuntalamientos en el sector suroeste durante 90 días. La nota no menciona cierre.
+
+## Arquitectura y urbanismo
+
+- **Muralla perimétrica** de bloques calizos de 10 a 20 m de alto. Documentado.
+- **Accesos en embudo:** tres pasajes (dos al este y uno al oeste) que se estrechan hasta dejar pasar a una sola persona. Documentado.
+- **Pueblo Alto:** recinto elevado al noroeste con muralla propia de ~11,5 m. Documentado. "Pueblo Bajo" es un nombre descriptivo para la plataforma principal.
+- **Casas circulares**, algunas con frisos en rombo y zigzag. Documentado.
+- **Tintero o "Templo Mayor":** cono invertido de ~5,5 m al sur. La forma está documentada; la función se discute.
+- **Torreón** de ~7 m al norte. Documentado; su uso como puesto de vigilancia es una inferencia.
+- **Entierros** en muros y recintos. Documentado.
+
+## Puntos discutidos o inciertos
+
+- Función defensiva o ceremonial y residencial. **Interpretativo.**
+- Techos cónicos de paja: las réplicas del sitio son una reconstrucción hipotética. **Inferido.**
+- Población de unas 3000 personas: estimación. **Inferido.**
+- Tintero como templo u observatorio. **Interpretativo.**
+- Número de estructuras y fecha de inicio: varían según la fuente.
+
+## Fuentes
+
+1. Ministerio de Cultura (DDC Amazonas) — [portal de Kuélap](https://kuelap.cultura.pe/), con línea de tiempo.
+2. Ministerio de Cultura — [recuperación del muro sur (enero de 2026)](https://www.gob.pe/institucion/cultura/noticias/1342676-muro-sur-del-complejo-arqueologico-monumental-kuelap-registra-un-93-de-avance-en-su-recuperacion).
+3. Ministerio de Cultura — [Programa de Investigación Arqueológica de Kuélap (2022)](https://www.gob.pe/institucion/cultura/noticias/644342-ministerio-de-cultura-aprueba-el-programa-de-investigacion-arqueologica-pria-para-kuelap).
+4. DDC Amazonas — [protocolo de uso social](https://kuelap.cultura.pe/data/documentos/protocolo.pdf).
+5. El Peruano — [emergencia preventiva ante El Niño (noviembre de 2026)](https://elperuano.pe/noticia/309893-declaran-en-emergencia-el-complejo-arqueologico-kuelap-para-fortalecer-su-proteccion-ante-el-nino).
+6. Valqui Culqui et al. — [artículo en *Indiana* (IAI)](https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993) sobre el topónimo y el debate defensivo.
+
+Fuentes secundarias de apoyo (coordenadas, altitud, medidas 584 × 110 m, recuento de estructuras): Wikipedia; Andina (reapertura de 2022 y muro sur de 2026). La página de la UNESCO devolvió 403 durante la consulta.
+
+## Para un futuro preview 3D
+
+Alcance recomendado: plataforma principal con la muralla, un acceso en embudo, Pueblo Alto, el Tintero y un grupo de casas circulares con frisos. Los techos cónicos se marcarían como inferidos o se omitirían. El estado de conservación del muro sur cambia en 2022–2026; documentar qué estado se representa.

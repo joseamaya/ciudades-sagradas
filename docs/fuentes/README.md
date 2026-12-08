@@ -8,6 +8,9 @@ Cada ciudad tiene un dossier con ficha técnica, cronología, arquitectura, mate
 - [Wari](./wari.md)
 - [Aypate](./aypate.md)
 - [Narihualá](./narihuala.md)
+- [Pachacamac](./pachacamac.md) — ficha en investigación
+- [Kuélap](./kuelap.md) — ficha en investigación
+- [Huacas de Moche](./huacas-de-moche.md) — ficha en investigación
 
 ## Criterios
 

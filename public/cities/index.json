@@ -106,5 +106,53 @@
     "thumb": "cities/narihuala/hero.jpg",
     "summary": "Centro político y ceremonial tallán en el valle del Piura. Dos montículos de adobe, una plaza de 60 × 40 m y rampas organizan el conjunto. Preview interpretativo.",
     "monogram": "N"
+  },
+  {
+    "id": "pachacamac",
+    "name": "Pachacamac",
+    "subtitle": "El oráculo de la costa central",
+    "culture": "Lima, Wari, Ychsma e Inca",
+    "period": "200 a. C.–1533 d. C.",
+    "yearsAgo": 2200,
+    "region": "Valle de Lurín, Lima",
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#c98a5b",
+    "summary": "Santuario junto a la desembocadura del Lurín, ocupado por más de mil años. Su oráculo atrajo peregrinos de buena parte de los Andes; los Ychsma y los incas lo ampliaron con pirámides con rampa, templos y murallas. Ficha documental.",
+    "monogram": "P"
+  },
+  {
+    "id": "kuelap",
+    "name": "Kuélap",
+    "subtitle": "Ciudad amurallada de los Chachapoya",
+    "culture": "Cultura Chachapoya",
+    "period": "600–1570 d. C.",
+    "yearsAgo": 1400,
+    "region": "Tingo, Luya, Amazonas",
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#7d8f6a",
+    "summary": "Asentamiento chachapoya sobre una cresta caliza del Utcubamba, a unos 3000 m. Una muralla de hasta 20 m rodea cientos de recintos circulares a los que se entra por pasajes en embudo. Ficha documental.",
+    "monogram": "K"
+  },
+  {
+    "id": "huacas-de-moche",
+    "name": "Huacas de Moche",
+    "subtitle": "Capital ceremonial de los moche",
+    "culture": "Cultura Moche",
+    "period": "100–850 d. C.",
+    "yearsAgo": 1900,
+    "region": "Valle de Moche, Trujillo, La Libertad",
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#b5523b",
+    "summary": "Al pie de Cerro Blanco, la Huaca del Sol y la Huaca de la Luna enmarcan un núcleo urbano de talleres, viviendas y plazas. La Luna conserva templos superpuestos con relieves policromos. Ficha documental.",
+    "monogram": "M"
   }
 ]

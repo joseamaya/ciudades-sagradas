@@ -1,19 +1,19 @@
 import { readFile } from 'node:fs/promises';
 import { test, expect } from '@playwright/test';
-import { RESEARCH_CITIES, expectNoConsoleErrors, saveScreenshot, trackConsole } from './helpers.js';
+import { CATALOG_COUNT, expectNoConsoleErrors, RESEARCH_CITIES, saveScreenshot, trackConsole } from './helpers.js';
 
-test('atlas: seis ciudades, aviso de preview y badges', async ({ page }, testInfo) => {
+test('atlas: catálogo completo, aviso de preview y badges', async ({ page }, testInfo) => {
   const errors = trackConsole(page);
   await page.goto('/');
 
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   await expect(page.locator('.catalog__notice')).toContainText('Preview público');
   await expect(page.locator('.catalog__notice')).toContainText('Caral v2 es la referencia');
   await expect(page.locator('.catalog__notice')).toContainText('La QA de hardware está en curso');
-  await expect(page.locator('.catalog__stats')).toContainText('6');
+  await expect(page.locator('.catalog__stats')).toContainText(`${CATALOG_COUNT} ciudades`);
   await expect(page.locator('.catalog__stats')).toContainText('5000');
-  await expect(page.locator('.city-card__status')).toHaveCount(6);
-  await expect(page.locator('.city-card .badge')).toHaveCount(6);
+  await expect(page.locator('.city-card__status')).toHaveCount(CATALOG_COUNT);
+  await expect(page.locator('.city-card .badge')).toHaveCount(CATALOG_COUNT);
   await saveScreenshot(page, testInfo, 'atlas');
   expectNoConsoleErrors(errors);
 });
@@ -112,6 +112,6 @@ test('navegación: atlas a ciudad y regreso', async ({ page }) => {
   await expect(page.locator('.city-heading h1')).toHaveText('Wari');
   await page.locator('.back-link').click();
   await expect(page).toHaveURL(/#\/?$/);
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   expectNoConsoleErrors(errors);
 });

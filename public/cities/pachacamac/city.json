@@ -1,0 +1,42 @@
+{
+  "id": "pachacamac",
+  "name": "Pachacamac",
+  "subtitle": "El oráculo de la costa central",
+  "culture": "Lima, Wari, Ychsma e Inca",
+  "period": "200 a. C.–1533 d. C.",
+  "region": "Valle de Lurín, Lima",
+  "coordinates": {
+    "lat": -12.252,
+    "lon": -76.906
+  },
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "accent": "#c98a5b",
+  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta la llegada de los españoles en 1533. Su oráculo atraía a peregrinos de buena parte de los Andes. Los Ychsma levantaron pirámides con rampa y los incas añadieron el Templo del Sol y el Acllawasi dentro de un conjunto de murallas y calles.",
+  "sources": [
+    {
+      "label": "Ministerio de Cultura — Santuario Arqueológico de Pachacamac",
+      "url": "https://pachacamac.cultura.pe/bienvenidos-al-santuario-arqueologico-de-pachacamac"
+    },
+    {
+      "label": "Ministerio de Cultura — Museo Pachacamac",
+      "url": "https://pachacamac.cultura.pe/museo-pachacamac"
+    },
+    {
+      "label": "Ministerio de Cultura — tríptico del santuario (2022)",
+      "url": "https://pachacamac.cultura.pe/sites/default/files/item2/archivos/Triptico%202022_espa%C3%B1ol.pdf"
+    },
+    {
+      "label": "Pozzi-Escot y Uceda — El Museo Pachacamac en el siglo XXI, Chungara 51(2), 2019",
+      "url": "https://www.chungara.cl/Vols/2019/51-2/008-POZZI_ESCOT_Y_UCEDA.pdf"
+    },
+    {
+      "label": "Eeckhout — Diseño arquitectónico y formas de poder en Pachacamac, REAA (UCM)",
+      "url": "https://revistas.ucm.es/index.php/REAA/article/download/REAA0303110017A/23584/24745"
+    }
+  ],
+  "disclaimer": "Ficha documental en investigación. No hay modelo 3D publicado. La función de las pirámides con rampa, la población, los detalles del rito oracular, los colores originales del Templo Pintado y los límites entre períodos son discutidos o interpretativos; las coordenadas son aproximadas.",
+  "credits": "Ficha documental: Ministerio de Cultura (Santuario y Museo Pachacamac), revista Chungara y Revista Española de Antropología Americana. Texto propio; no se copian imágenes oficiales."
+}

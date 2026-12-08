@@ -1,0 +1,47 @@
+{
+  "id": "kuelap",
+  "name": "Kuélap",
+  "subtitle": "Ciudad amurallada de los Chachapoya",
+  "culture": "Cultura Chachapoya",
+  "period": "600–1570 d. C.",
+  "region": "Tingo, Luya, Amazonas",
+  "coordinates": {
+    "lat": -6.4263,
+    "lon": -77.9271
+  },
+  "elevation": "c. 3000 m s. n. m.",
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "accent": "#7d8f6a",
+  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Una muralla de piedra de unos 600 m de largo y hasta 20 m de alto rodea cientos de recintos circulares, algunos con frisos en rombo y zigzag, a los que se entra por pasajes que se estrechan progresivamente. En 2022 colapsó un tramo de la muralla sur; tras su recuperación, el sitio funciona con circuitos de visita controlados.",
+  "sources": [
+    {
+      "label": "Ministerio de Cultura (DDC Amazonas) — Complejo Arqueológico Monumental Kuélap",
+      "url": "https://kuelap.cultura.pe/"
+    },
+    {
+      "label": "Ministerio de Cultura — recuperación del muro sur de Kuélap (2026)",
+      "url": "https://www.gob.pe/institucion/cultura/noticias/1342676-muro-sur-del-complejo-arqueologico-monumental-kuelap-registra-un-93-de-avance-en-su-recuperacion"
+    },
+    {
+      "label": "Ministerio de Cultura — Programa de Investigación Arqueológica de Kuélap (2022)",
+      "url": "https://www.gob.pe/institucion/cultura/noticias/644342-ministerio-de-cultura-aprueba-el-programa-de-investigacion-arqueologica-pria-para-kuelap"
+    },
+    {
+      "label": "DDC Amazonas — protocolo de uso social de Kuélap",
+      "url": "https://kuelap.cultura.pe/data/documentos/protocolo.pdf"
+    },
+    {
+      "label": "El Peruano — emergencia preventiva de Kuélap ante El Niño (2026)",
+      "url": "https://elperuano.pe/noticia/309893-declaran-en-emergencia-el-complejo-arqueologico-kuelap-para-fortalecer-su-proteccion-ante-el-nino"
+    },
+    {
+      "label": "Revista Indiana (IAI) — topónimo y función de Kuélap (acceso abierto)",
+      "url": "https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993"
+    }
+  ],
+  "disclaimer": "Ficha documental en investigación. No hay modelo 3D publicado. La función defensiva o ceremonial, los techos cónicos, la población estimada, el uso del Tintero, la cronología fina y el número de estructuras son inferidos, interpretativos o varían según la fuente; las coordenadas y la altitud son aproximadas.",
+  "credits": "Ficha documental: Ministerio de Cultura y DDC Amazonas, El Peruano y revista Indiana (IAI). Texto propio; no se copian imágenes oficiales."
+}

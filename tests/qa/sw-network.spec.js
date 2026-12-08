@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { hasWebgl, waitForViewer } from './helpers.js';
+import { CATALOG_COUNT, hasWebgl, waitForViewer } from './helpers.js';
 
 test('service worker: red lenta cae a caché y no guarda respuestas 206', async ({ page, context, browserName }) => {
   test.slow();
@@ -46,7 +46,7 @@ test('service worker: red lenta cae a caché y no guarda respuestas 206', async 
   try {
     const atlasStarted = Date.now();
     await page.goto('/?qa=1#/');
-    await expect(page.locator('.city-card')).toHaveCount(6, { timeout: 30_000 });
+    await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT, { timeout: 30_000 });
     expect(Date.now() - atlasStarted).toBeLessThan(30_000);
 
     const cityStarted = Date.now();

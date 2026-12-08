@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { expectNoConsoleErrors, hasWebgl, openCity, trackConsole, waitForViewer } from './helpers.js';
+import { CATALOG_COUNT, expectNoConsoleErrors, hasWebgl, openCity, trackConsole, waitForViewer } from './helpers.js';
 
 test('ficha: semántica del panel y controles con estado', async ({ page }) => {
   test.skip(!(await hasWebgl(page)), 'WebGL no disponible en este navegador headless');
@@ -198,7 +198,7 @@ test('navegación: volver y reabrir no duplica el teclado', async ({ page }) => 
 test('fallo de ficha: vuelve al atlas con URL limpia', async ({ page }) => {
   await page.route('**/cities/caral/city.json', (route) => route.abort());
   await openCity(page, 'caral', { lod: 1, debug: false });
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   await expect(page).toHaveURL(/#\/$/);
 });
 

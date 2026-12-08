@@ -1,0 +1,38 @@
+{
+  "id": "huacas-de-moche",
+  "name": "Huacas de Moche",
+  "subtitle": "Capital ceremonial de los moche",
+  "culture": "Cultura Moche",
+  "period": "100–850 d. C.",
+  "region": "Valle de Moche, Trujillo, La Libertad",
+  "coordinates": {
+    "lat": -8.132,
+    "lon": -78.994
+  },
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "accent": "#b5523b",
+  "summary": "Al pie de Cerro Blanco, en el valle de Moche, dos grandes edificios de adobe enmarcan un núcleo urbano de talleres, viviendas y plazas ocupado entre c. 100 y 850 d. C. La Huaca de la Luna conserva templos superpuestos con relieves policromos de figuras míticas, danzantes y prisioneros. La Huaca del Sol, la mayor de las dos, perdió buena parte de su volumen por el saqueo colonial de inicios del siglo XVII.",
+  "sources": [
+    {
+      "label": "Huacas de Moche — sitio oficial del complejo",
+      "url": "https://huacasdemoche.pe/huacas-de-moche/"
+    },
+    {
+      "label": "Huacas de Moche — Museo de Sitio Santiago Uceda Castillo",
+      "url": "https://huacasdemoche.pe/museo/"
+    },
+    {
+      "label": "El Peruano — RD 000039-2026-DSFL-DGPA-VMPCIC/MC (declaratorias y expediente técnico)",
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2569768-1"
+    },
+    {
+      "label": "Uceda et al. — Climate and social changes, Latin American Antiquity 32(4), 2021",
+      "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE"
+    }
+  ],
+  "disclaimer": "Ficha documental en investigación. No hay modelo 3D publicado. La función política o religiosa de cada huaca, la altura original y el número de adobes de la Huaca del Sol, la población urbana, la reconstrucción del ritual de sacrificio, la identificación con Ai Apaec y la fecha exacta del desvío del río son estimaciones o interpretaciones; las coordenadas son aproximadas.",
+  "credits": "Ficha documental: Proyecto y Museo Huacas de Moche, El Peruano y Latin American Antiquity. Texto propio; no se copian imágenes oficiales."
+}

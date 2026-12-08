@@ -12,11 +12,11 @@
   "elevation": "Costa desértica, 30–80 m s. n. m. (estimado); a medio kilómetro del océano",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.1",
+  "version": "v0.2",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#c98a5b",
-  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta 1533. Este preview muestra su núcleo monumental: el Templo del Sol sobre el promontorio frente al mar, el Templo Viejo, el Templo Pintado con sus murales, la Plaza de los Peregrinos, el Acllawasi, la primera muralla y una pirámide con rampa junto a la calle Norte-Sur.",
+  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta 1533. Este preview v0.2 muestra su núcleo monumental sobre la costa y el valle: el Templo del Sol sobre su promontorio frente al mar, el Templo Pintado con sus murales, el Templo Viejo, la Plaza de los Peregrinos, el Acllawasi, las murallas y dos pirámides con rampa junto a la calle Norte-Sur.",
   "model": "cities/pachacamac/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -39,125 +39,125 @@
   "maxDistance": 80,
   "camera": {
     "position": [
-      24.6,
-      9.9,
-      -32.4
+      21.0,
+      3.9,
+      -7.5
     ],
     "target": [
-      5.1,
-      0.24,
-      -6.3
+      -1.8,
+      0.54,
+      3.6
     ],
-    "fov": 34,
+    "fov": 30,
     "far": 260
   },
   "tour": [
     {
       "title": "Santuario frente al mar",
-      "text": "Pachacamac ocupa la margen derecha del río Lurín, cerca de su desembocadura y a medio kilómetro del océano. Las murallas dividen el sitio en zonas; los tres templos quedan dentro de la primera. La relación con el mar y el río es documentada; el trazado de las murallas y las distancias de la escena son aproximados.",
+      "text": "Pachacamac ocupa la margen derecha del río Lurín, cerca de su desembocadura, con el mar al suroeste y el valle cultivado al este. Las murallas dividen el sitio en zonas; el Templo del Sol cierra el santuario por el sur. La costa, el río y las posiciones de los templos siguen marcadores de OpenStreetMap; el trazado de las murallas es aproximado.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -30,
-          5.7,
+          28.5,
+          9.0,
           -15.6
         ],
         "target": [
-          4.8,
-          0.36,
-          -6.9
+          -3.6,
+          0.0,
+          0.6
         ],
-        "fov": 32
+        "fov": 30
       }
     },
     {
       "title": "Templo del Sol",
-      "text": "Templo inca sobre el promontorio más alto del santuario, de unos 20 m sobre el cerro, con plataformas superpuestas pintadas de rojo y un frente oeste hacia el mar con hileras de hornacinas trapezoidales. Altura, plataformas y hornacinas son documentadas; la planta exacta y los recintos de la cima son inferidos.",
+      "text": "Templo inca sobre el promontorio más alto del santuario, de unos 20 m sobre el cerro, con plataformas superpuestas y un frente oeste hacia el mar con hileras de hornacinas trapezoidales. Altura, plataformas y hornacinas son documentadas; el zócalo de piedra, la planta exacta, los recintos de la cima y el color de los enlucidos son inferidos.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -9,
-          1.86,
-          -2.1
+          -6.3,
+          1.56,
+          2.85
         ],
         "target": [
-          0,
-          0.96,
-          0
+          0.0,
+          1.49,
+          -0.15
         ],
-        "fov": 32
+        "fov": 34
       }
     },
     {
       "title": "Plaza de los Peregrinos",
-      "text": "Gran espacio nivelado por los incas como antesala para quienes venían a consultar el oráculo, con una doble hilera de columnas que pudo sostener un corredor techado. La plaza y las columnas son documentadas; su posición, tamaño y el ushnu en el extremo son inferidos, y el techo no se reconstruye.",
+      "text": "Gran espacio nivelado por los incas como antesala para quienes venían a consultar el oráculo, con una doble hilera de columnas que pudo sostener un corredor techado. La plaza y las columnas son documentadas; su posición al noreste del Templo del Sol, su tamaño y el ushnu son inferidos, y el techo no se reconstruye.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          -3.3,
-          0.48,
-          -10.35
+          10.35,
+          0.93,
+          -2.1
         ],
         "target": [
-          1.8,
-          0.15,
-          -8.25
+          6.45,
+          0.42,
+          -5.25
         ],
-        "fov": 32
+        "fov": 34
       }
     },
     {
-      "title": "Templo Viejo y Templo Pintado",
-      "text": "El Templo Viejo, de época Lima, mide unos 150 × 123 m y 20 m de altura, con un patio principal de 60 × 50 m; hoy está muy erosionado. A su lado, el Templo Pintado (~100 × 50 m) tiene terrazas de casi un metro y murales en el frente noroeste. Las medidas son documentadas; los murales de la escena son motivos propios.",
+      "title": "Templo Pintado y Templo Viejo",
+      "text": "El Templo Pintado (~100 × 50 m), al norte del Templo del Sol, tiene terrazas de casi un metro y murales en el frente noroeste. Al noreste, el Templo Viejo de época Lima mide unos 150 × 123 m y 20 m de altura y hoy está muy erosionado. Medidas y posiciones son documentadas; los murales de la escena son motivos propios.",
       "evidence": "interpretive",
       "camera": {
         "position": [
-          10.2,
-          1.56,
-          -15
+          -1.35,
+          1.05,
+          -10.35
         ],
         "target": [
-          11.4,
-          0.24,
-          -9
+          2.1,
+          0.48,
+          -8.4
         ],
-        "fov": 32
+        "fov": 34
       }
     },
     {
       "title": "Acllawasi",
-      "text": "Recinto inca de las mujeres escogidas, con base de piedra labrada rosada bajo muros de adobe, un puquio y cisternas al sur. Su existencia, la base de piedra y el agua son documentados; la planta, los patios, las graderías y la posición son inferidos. Tello lo reconstruyó en los años cuarenta.",
+      "text": "Recinto inca de las mujeres escogidas, al noroeste del santuario, con base de piedra labrada rosada bajo muros de adobe, un puquio y cisternas. Su existencia, la base de piedra y el agua son documentados; la planta, los patios y las graderías son inferidos. Tello lo reconstruyó en los años cuarenta.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          9,
-          1.38,
-          -2.1
+          -9.18,
+          1.37,
+          -16.83
         ],
         "target": [
-          9.9,
-          0.09,
-          1.8
+          -12.03,
+          0.47,
+          -20.1
         ],
-        "fov": 32
+        "fov": 34
       }
     },
     {
-      "title": "Pirámide con rampa",
-      "text": "Las pirámides con rampa del período Ychsma combinan un patio delantero, una rampa central y una plataforma con recintos. Se modela una planta tipo con la rampa de 10 × 3,4 m registrada en la pirámide III; el resto de dimensiones es inferido. Su función como palacio de señores locales o templo menor se discute.",
+      "title": "Pirámides con rampa",
+      "text": "Las pirámides con rampa del período Ychsma combinan un patio delantero, una rampa central y una plataforma con recintos. Se modelan dos, en las posiciones de las pirámides 1 y 2, con una planta tipo y la rampa de 10 × 3,4 m registrada en la pirámide III; el resto de dimensiones es inferido. Su función como palacio o templo menor se discute.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          20.7,
-          0.96,
-          -30
+          0.09,
+          1.23,
+          -22.44
         ],
         "target": [
-          19.2,
-          0.12,
-          -25.8
+          -2.01,
+          0.51,
+          -18.54
         ],
-        "fov": 32
+        "fov": 34
       }
     }
   ],
@@ -207,10 +207,14 @@
     {
       "label": "Ministerio de Cultura — Conservación del Templo del Sol",
       "url": "https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol"
+    },
+    {
+      "label": "OpenStreetMap — costa, río Lurín y marcadores del santuario (ODbL, consulta 8 dic 2026)",
+      "url": "https://www.openstreetmap.org/#map=16/-12.2580/-76.9030"
     }
   ],
-  "disclaimer": "Preview v0.1 del núcleo monumental; no representa las ~500 ha del santuario. Reconstrucción artística, no un levantamiento. Las posiciones relativas de los edificios, la Plaza de los Peregrinos, el Acllawasi, el trazado de las murallas y calles, la planta tipo de la pirámide con rampa y la forma del promontorio son aproximadas o inferidas. Los murales del Templo Pintado son motivos propios, no la iconografía real; los colores originales son interpretativos. Las pirámides esquemáticas no corresponden a edificios concretos. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura (Santuario y Museo Pachacamac), Eeckhout (REAA 2003), Franco y Paredes, Chungara. Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.2 del núcleo monumental; no representa las ~500 ha del santuario. Reconstrucción artística, no un levantamiento. La costa, el río Lurín y las posiciones de los templos, el Acllawasi y dos pirámides con rampa siguen marcadores aproximados de OpenStreetMap (ODbL), no una planimetría. La Plaza de los Peregrinos, el trazado de murallas y calles, la planta tipo de las pirámides, la forma del promontorio y el zócalo del Templo del Sol son inferidos. Los murales del Templo Pintado son motivos propios; los colores originales son interpretativos. Las pirámides esquemáticas no corresponden a edificios concretos. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura (Santuario y Museo Pachacamac), Eeckhout (REAA 2003), Franco y Paredes, Chungara. Posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

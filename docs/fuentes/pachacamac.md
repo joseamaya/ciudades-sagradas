@@ -1,6 +1,6 @@
 # Pachacamac — dossier de fuentes
 
-**Estado:** preview 3D v0.1 desde el 7 de diciembre de 2026 (`available`, `preview`); ver `docs/remaster/pachacamac/`.
+**Estado:** preview 3D v0.2 desde el 8 de diciembre de 2026 (v0.1 el 7 de diciembre; `available`, `preview`); ver `docs/remaster/pachacamac/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -56,6 +56,7 @@ Las fuentes oficiales no coinciden en los límites exactos entre Lima, Wari e Yc
 4. Pozzi-Escot, D. y Uceda, C. (2019). [El Museo Pachacamac en el siglo XXI](https://www.chungara.cl/Vols/2019/51-2/008-POZZI_ESCOT_Y_UCEDA.pdf). *Chungara* 51(2).
 5. Eeckhout, P. (2003). [Diseño arquitectónico, patrones de ocupación y formas de poder en Pachacamac](https://revistas.ucm.es/index.php/REAA/article/download/REAA0303110017A/23584/24745). *Revista Española de Antropología Americana*.
 6. UNESCO — [Perú: Lista Indicativa](https://whc.unesco.org/en/statesparties/pe).
+7. OpenStreetMap — [costa, río Lurín, contorno de la zona y marcadores de monumentos](https://www.openstreetmap.org/#map=16/-12.2580/-76.9030) (© colaboradores de OpenStreetMap, ODbL; consulta Overpass del 8 de diciembre de 2026). Marcadores aproximados, no planimetría.
 
 Fuentes secundarias de apoyo (coordenadas, fecha del ídolo): Wikipedia. Descartadas por no responder: componentes del Qhapaq Ñan en UNESCO (403), Proyecto Ychsma (ULB) y Britannica (403).
 
@@ -64,3 +65,7 @@ Fuentes secundarias de apoyo (coordenadas, fecha del ídolo): Wikipedia. Descart
 Medidas añadidas para el preview v0.1: Templo del Sol ~20 m sobre el promontorio, planta trapezoidal ~48.000 m², plataformas de 2, 4 y 7 m, frente oeste al mar con hornacinas ([Mincul](https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol)); Templo Viejo 150 × 123 × 20 m con patio de 60 × 50 m; Templo Pintado ~100 × 50 m con terrazas de ~1 m; rampa de la pirámide III de 10 × 3,4 m; el sitio está a medio kilómetro del océano (Eeckhout 2003). Las posiciones relativas son inferidas: el levantamiento con dron de 2020 no se pudo consultar.
 
 Alcance aplicado: núcleo monumental (Templo Pintado, Templo del Sol, Acllawasi y una pirámide con rampa con su recinto), no las ~465 ha. Requiere planimetría publicada de los templos y de al menos una pirámide con rampa antes de abrir geometría.
+
+## Preview v0.2: posiciones
+
+Desde la v0.2, la escena sitúa la costa, el río Lurín, el contorno de la zona arqueológica y los marcadores del Templo del Sol, Templo Pintado, Templo Viejo, Acllawasi, pirámides con rampa 1 y 2 y Conjunto de Adobitos según OpenStreetMap. Wikidata y Wikipedia no dan coordenadas por monumento, así que OSM es la única fuente abierta de posiciones consultada. Los marcadores son coherentes entre sí (cementerio de Uhle entre el Templo Pintado y el Templo Viejo; museo y Adobitos junto al Acllawasi), pero no sustituyen la planimetría del levantamiento de 2020, que sigue sin consultarse.

@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Pachacamac desde el high-poly v0.1.
+"""Prepara LOD0/LOD1 de Pachacamac desde el high-poly v0.2.
 
 Uso:
-  blender --background blender/pachacamac/pachacamac_highpoly_v0.1.blend \
+  blender --background blender/pachacamac/pachacamac_highpoly_v0.2.blend \
     --python scripts/pachacamac/build_pachacamac_lod.py -- --lod 0 \
     --out-blend blender/pachacamac/pachacamac_lod0.blend
 """

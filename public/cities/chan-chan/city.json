@@ -12,10 +12,10 @@
   "elevation": "Costa desértica, 0–50 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.1",
+  "version": "v0.2",
   "evidence": "mixed",
   "qa": "partial",
-  "summary": "Chan Chan fue la capital del reino Chimú y la ciudad de adobe más grande de América. Este preview se concentra en Nik An, el conjunto amurallado más conocido: su plaza ceremonial, el corredor de peces y aves, las audiencias, la segunda plaza, los depósitos y el reservorio.",
+  "summary": "Chan Chan fue la capital del reino Chimú y la ciudad de adobe más grande de América. Este preview se concentra en Nik An, el conjunto amurallado más conocido: su doble muralla, la plaza ceremonial con frisos de aves y olas, el corredor de peces y aves, las audiencias con frisos de red, la segunda plaza, los depósitos y el reservorio.",
   "model": "cities/chan-chan/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -38,14 +38,14 @@
   "maxDistance": 180,
   "camera": {
     "position": [
-      14.0,
-      8.4,
-      17.2
+      16.8,
+      9.6,
+      -20.8
     ],
     "target": [
-      -0.4,
-      0.64,
-      0.0
+      0.0,
+      0.0,
+      -0.8
     ],
     "fov": 30,
     "far": 220
@@ -53,74 +53,74 @@
   "tour": [
     {
       "title": "Ingreso y muralla",
-      "text": "Nik An se recorre desde el norte por un acceso único entre muros de adobe que alcanzan 9–12 m. La muralla perimetral y el acceso son documentados; la altura visible y la erosión son una lectura de conservación.",
+      "text": "Nik An se recorre desde el norte por un acceso único que atraviesa una doble muralla de adobe de 9–12 m, con el pie cubierto por el derrumbe. La doble muralla y el acceso son documentados; la altura visible, la erosión y la distancia entre muros son una lectura de conjunto.",
       "evidence": "documented",
       "camera": {
         "position": [
-          1.44,
-          1.12,
-          -13.2
+          1.76,
+          0.96,
+          -16.0
         ],
         "target": [
-          0,
+          0.0,
           0.48,
-          -9.6
+          -11.68
         ],
         "fov": 30
       }
     },
     {
       "title": "Plaza ceremonial principal",
-      "text": "La plaza principal mide unos 65 × 75 m y se abre en el sector norte. Cuatro accesos y una rampa jerarquizan el ingreso; los muros perimetrales tienen unos 4 m de espesor. La geometría de conjunto es documentada, la altura y los relieves completos son inferidos.",
+      "text": "La plaza principal mide unos 65 × 75 m y se abre en el sector norte. Cuatro accesos y una rampa jerarquizan el ingreso; los muros tienen unos 4 m de espesor y frisos de aves marinas y olas. La plaza es documentada; el dibujo de los frisos es propio y esquemático, sin el color original.",
       "evidence": "documented",
       "camera": {
         "position": [
-          0,
-          0.56,
-          -4.8
+          1.12,
+          0.48,
+          -4.64
         ],
         "target": [
-          0,
-          0.32,
+          -0.32,
+          0.208,
           -8.96
         ],
-        "fov": 30
+        "fov": 32
       }
     },
     {
       "title": "Corredor de peces y aves",
-      "text": "El corredor conecta la plaza con las audiencias. Los muros conservan motivos de peces, aves y redes; aquí se representan como geometrías inspiradas, no como una reproducción iconográfica. El corredor y su función son documentados; el relieve es interpretativo.",
+      "text": "El corredor conecta la plaza con las audiencias. Sus muros llevan hileras de peces y aves marinas en relieve; aquí se dibujan como motivos propios, no como una reproducción iconográfica. Los motivos son documentados; el trazado recto del corredor y la altura de las bandas son inferidos.",
       "evidence": "documented",
       "camera": {
         "position": [
-          0.88,
-          0.4,
-          -1.28
+          0.072,
+          0.128,
+          -1.68
         ],
         "target": [
-          0,
-          0.176,
-          -3.04
+          0.0,
+          0.152,
+          -3.68
         ],
-        "fov": 34
+        "fov": 40
       }
     },
     {
       "title": "Audiencias",
-      "text": "Las audiencias son recintos en U con nichos y banquetas, asociados a culto, recepción de ofrendas y administración. Se modelan como unidades abiertas, sin techos inventados; su planta y proporción son una lectura de conjunto.",
+      "text": "Las audiencias son recintos en U con nichos y banquetas, asociados a culto, recepción de ofrendas y administración. El friso de red con peces del muro del fondo se inspira en los motivos de Nik An; su dibujo es propio. No se inventan techos; planta y proporción son una lectura de conjunto.",
       "evidence": "documented",
       "camera": {
         "position": [
-          3.6,
-          1.44,
-          -4.0
+          1.72,
+          0.288,
+          -0.48
         ],
         "target": [
-          1.2,
-          0.24,
-          -0.64
+          1.44,
+          0.208,
+          -2.16
         ],
-        "fov": 34
+        "fov": 36
       }
     },
     {
@@ -212,7 +212,7 @@
       "url": "https://ddclalibertad.gob.pe/transparencia/pdf/LibroChanChanEsplendorlegado.pdf"
     }
   ],
-  "disclaimer": "Preview v0.1 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. La planta es una lectura de conjunto: plaza, corredor, audiencias, segunda plaza, depósitos y reservorio. Alturas, techos, colores, relieves y posición de recintos no conservados se marcan como inferidos o interpretativos. Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.2 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. La planta es una lectura de conjunto: doble muralla, plaza, corredor, altarcillo, audiencias, segunda plaza, depósitos, recintos menores y reservorio. Alturas, techos, colores, posición de recintos no excavados y el trazado de los recintos menores son inferidos. Los frisos son dibujo propio inspirado en motivos documentados (red, peces, aves marinas, olas), sin el color original. Los conjuntos vecinos y el litoral son esquemáticos. Sin imágenes oficiales ni texturas de IA.",
   "credits": "Geometría, materiales y renders propios. Fuentes: UNESCO/ICOMOS, Proyecto Especial Complejo Arqueológico Chan Chan, Mincetur/Plan COPESCO, Narváez 2016 y DDC La Libertad. Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,

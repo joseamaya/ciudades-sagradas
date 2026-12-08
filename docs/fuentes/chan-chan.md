@@ -1,6 +1,6 @@
 # Chan Chan — dossier de fuentes
 
-**Estado:** preview web v0.1 de Nik An; `available`, `maturity: preview`, `qa: partial`. La ficha documental se conserva como base de evidencia.
+**Estado:** preview web v0.2 de Nik An (8 de diciembre de 2026); `available`, `maturity: preview`, `qa: partial`. La ficha documental se conserva como base de evidencia.
 **Fecha de consulta de fuentes:** 24 de octubre de 2026.
 **Actualizado:** 4 de noviembre de 2026.
 
@@ -17,6 +17,13 @@ El piloto solo-datos del 31 de octubre de 2026 validó la ficha y la cobertura s
 - No se modelan techos, alturas originales completas, policromía ni las nueve ciudadelas.
 - Los relieves son geometrías inspiradas en motivos documentados, no una reproducción iconográfica.
 - Sin imágenes oficiales ni texturas de IA.
+
+## Preview 3D v0.2 — Nik An
+
+- Fuente: `blender/chan-chan/chanchan_highpoly_v0.2.blend`.
+- Corrige la muralla perimetral, que en la v0.1 quedaba flotando a 120–140 m: ahora es una doble muralla de 11,5 y 9 m con talud de derrumbe y un único acceso norte.
+- Frisos en relieve de red con peces, peces, aves marinas y olas: motivos documentados en Nik An, dibujo propio y sin color.
+- Recintos menores, conjuntos vecinos y litoral son inferidos o esquemáticos.
 
 ## Ficha
 

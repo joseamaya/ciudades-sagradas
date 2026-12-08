@@ -1,4 +1,4 @@
-# Chan Chan — plan 3D v0.1
+# Chan Chan — plan 3D v0.2
 
 Fecha: 4 de noviembre de 2026.
 Estado: **preview de Nik An construido; QA de hardware pendiente**.
@@ -41,3 +41,25 @@ Publicar un preview navegable de Nik An con seis paradas, LOD0/LOD1, cuatro capa
 - [x] `npm run validate`, `npm run build` y `npm run bench`.
 - [x] QA desktop 1600×900.
 - [ ] QA móvil/1080p/kiosco.
+
+## v0.2 (8 de diciembre de 2026)
+
+Script: `scripts/chan-chan/build_chanchan_highpoly_v0_2.py` → `blender/chan-chan/chanchan_highpoly_v0.2.blend`. La v0.1 se conserva en `build_chanchan_highpoly.py`.
+
+- **Corrección:** la muralla perimetral de la v0.1 estaba a 120–140 m de altura por un error en la tupla de `z0`; no se veía y proyectaba sombras sobre la escena. La v0.2 la rehace a nivel del suelo como doble muralla (11,5 y 9 m) con talud de derrumbe, coronamiento erosionado y un único vano al norte.
+- **Frisos:** atlas procedural de cuatro registros (red con peces, peces, aves marinas, olas), en relieve con mapa normal y sin color. Van en la plaza principal (olas y aves), el corredor (peces y aves), las audiencias y el altarcillo (red) y la segunda plaza (olas). Sustituyen a los rombos geométricos y a las hiladas en relieve, que tapaban los frisos.
+- **Densidad:** altarcillo separado del corredor, depósitos en cinco columnas por ala y unos cien recintos menores inferidos en las zonas vacías.
+- **Contexto:** conjuntos vecinos como lomas de adobe erosionado y litoral al suroeste, ambos esquemáticos.
+- LOD1 sin decimar los frisos (`props: 1.0`) para que los quads no colapsen.
+
+```bash
+blender --background --python scripts/chan-chan/build_chanchan_highpoly_v0_2.py
+blender --background blender/chan-chan/chanchan_highpoly_v0.2.blend \
+  --python scripts/chan-chan/build_chanchan_lod.py -- --lod 0 --out-blend blender/chan-chan/chanchan_lod0.blend
+blender --background blender/chan-chan/chanchan_highpoly_v0.2.blend \
+  --python scripts/chan-chan/build_chanchan_lod.py -- --lod 1 --out-blend blender/chan-chan/chanchan_lod1.blend
+blender --background blender/chan-chan/chanchan_lod0.blend \
+  --python scripts/chan-chan/export_chanchan_lod.py -- --out public/cities/chan-chan/model_lod0.glb
+blender --background blender/chan-chan/chanchan_lod1.blend \
+  --python scripts/chan-chan/export_chanchan_lod.py -- --out public/cities/chan-chan/model_lod1.glb --max-texture-size 1024
+```

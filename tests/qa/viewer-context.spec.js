@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { hasWebgl, waitForViewer } from './helpers.js';
+import { CATALOG_COUNT, hasWebgl, waitForViewer } from './helpers.js';
 
 const CYCLES = 22;
 
@@ -14,7 +14,7 @@ test('visor: abrir y cerrar la ciudad 22 veces no agota los contextos WebGL', as
   page.on('pageerror', (error) => messages.push(error.message));
 
   await page.goto('/?nosw=1&lod=1&noshadows=1&qa=1');
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
 
   for (let index = 0; index < CYCLES; index += 1) {
     await page.evaluate(() => {
@@ -24,7 +24,7 @@ test('visor: abrir y cerrar la ciudad 22 veces no agota los contextos WebGL', as
     await page.evaluate(() => {
       window.location.hash = '#/';
     });
-    await expect(page.locator('.city-card')).toHaveCount(6);
+    await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
     await page.waitForTimeout(50);
   }
 

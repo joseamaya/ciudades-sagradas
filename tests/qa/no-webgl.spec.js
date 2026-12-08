@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { expectNoConsoleErrors, openCity, trackConsole } from './helpers.js';
+import { CATALOG_COUNT, expectNoConsoleErrors, openCity, trackConsole } from './helpers.js';
 
 // Simula un navegador sin WebGL (desactivado, bloqueado o sin GPU compatible).
 async function disableWebgl(page) {
@@ -29,6 +29,6 @@ test('sin WebGL: explica el motivo, conserva la ficha y no ensucia la consola', 
   await expect(page.locator('[data-tour]')).toHaveCount(6);
 
   await error.locator('a').click();
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   expectNoConsoleErrors(errors);
 });

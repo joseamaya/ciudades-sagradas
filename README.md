@@ -13,6 +13,9 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Wari | Cultura Wari · 600–1100 d. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
 | Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
+| Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `research` | `research` | Ficha documental | No aplica |
+| Kuélap | Cultura Chachapoya · 600–1570 d. C. | `research` | `research` | Ficha documental | No aplica |
+| Huacas de Moche | Cultura Moche · 100–850 d. C. | `research` | `research` | Ficha documental | No aplica |
 <!-- metrics:readme-status:end -->
 
 Las tablas de estado y métricas se generan con `npm run docs:metrics`; no editar a mano.
@@ -118,6 +121,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Narihualá:** preview interpretativo v0.2. Montículo este y capilla desde SIGRID 2018; oeste, plaza y accesos inferidos. No es un plano arqueológico; quedan plano de sectores y QA móvil/1080p.
 - **Chan Chan:** preview v0.1 de Nik An; LOD0/LOD1, seis paradas, plaza, audiencias, depósitos y reservorio. No representa las nueve ciudadelas; QA de hardware pendiente.
 - **Wari:** preview v0.1 del núcleo monumental; templos en D, Capillapata, Monqachayoc y Cheqo Huasi. No representa las 2.000 ha; QA de hardware pendiente.
+- **Pachacamac, Kuélap y Huacas de Moche:** fichas documentales en investigación, sin modelo 3D. Cada una tiene dossier de fuentes y un alcance recomendado para un futuro preview.
 
 Los dossieres de fuentes están en [`docs/fuentes/`](./docs/fuentes/). El estado detallado, el setup y el pipeline Blender están en [`docs/estado.md`](./docs/estado.md), [`docs/setup.md`](./docs/setup.md) y [`docs/pipeline-blender.md`](./docs/pipeline-blender.md).
 

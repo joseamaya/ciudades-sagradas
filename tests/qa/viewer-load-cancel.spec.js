@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { hasWebgl, waitForViewer } from './helpers.js';
+import { CATALOG_COUNT, hasWebgl, waitForViewer } from './helpers.js';
 
 test('visor: salir durante la carga no añade el modelo ni renderiza tras dispose', async ({ page }) => {
   test.skip(!(await hasWebgl(page)), 'WebGL no disponible en este navegador headless');
@@ -27,7 +27,7 @@ test('visor: salir durante la carga no añade el modelo ni renderiza tras dispos
   await page.evaluate(() => {
     window.location.hash = '#/';
   });
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   release();
   await page.waitForTimeout(1500);
 

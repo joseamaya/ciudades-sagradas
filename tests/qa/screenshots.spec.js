@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import {
+  CATALOG_COUNT,
   CITIES,
   hasWebgl,
   openCity,
@@ -9,7 +10,7 @@ import {
 
 test('atlas: captura de referencia', async ({ page }, testInfo) => {
   await page.goto('/');
-  await expect(page.locator('.city-card')).toHaveCount(6);
+  await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   await saveScreenshot(page, testInfo, 'atlas');
 });
 

@@ -272,6 +272,51 @@
         }
       },
       "fallback": null
+    },
+    {
+      "id": "pachacamac",
+      "name": "Pachacamac",
+      "culture": "Lima, Wari, Ychsma e Inca",
+      "period": "200 a. C.–1533 d. C.",
+      "availability": "research",
+      "maturity": "research",
+      "version": null,
+      "evidence": "not-applicable",
+      "qa": "not-applicable",
+      "stops": 0,
+      "layers": 0,
+      "models": {},
+      "fallback": null
+    },
+    {
+      "id": "kuelap",
+      "name": "Kuélap",
+      "culture": "Cultura Chachapoya",
+      "period": "600–1570 d. C.",
+      "availability": "research",
+      "maturity": "research",
+      "version": null,
+      "evidence": "not-applicable",
+      "qa": "not-applicable",
+      "stops": 0,
+      "layers": 0,
+      "models": {},
+      "fallback": null
+    },
+    {
+      "id": "huacas-de-moche",
+      "name": "Huacas de Moche",
+      "culture": "Cultura Moche",
+      "period": "100–850 d. C.",
+      "availability": "research",
+      "maturity": "research",
+      "version": null,
+      "evidence": "not-applicable",
+      "qa": "not-applicable",
+      "stops": 0,
+      "layers": 0,
+      "models": {},
+      "fallback": null
     }
   ]
 }

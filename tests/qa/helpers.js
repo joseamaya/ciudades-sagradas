@@ -1,5 +1,6 @@
 import { expect } from '@playwright/test';
 import { mkdir, writeFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
 export const CITIES = [
@@ -11,7 +12,12 @@ export const CITIES = [
   { id: 'wari', name: 'Wari' },
 ];
 
-export const RESEARCH_CITIES = [];
+// El catálogo real: los conteos de las pruebas no se escriben a mano.
+export const CATALOG = JSON.parse(readFileSync(new URL('../../public/cities/index.json', import.meta.url), 'utf8'));
+export const CATALOG_COUNT = CATALOG.length;
+export const RESEARCH_CITIES = CATALOG
+  .filter((city) => city.availability === 'research')
+  .map(({ id, name }) => ({ id, name }));
 
 const QA_DIR = 'qa-output/qa-reports';
 const SHOT_DIR = 'qa-output/qa-shots';

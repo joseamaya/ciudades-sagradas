@@ -59,6 +59,13 @@ No se usó DEM. El terreno no debe citarse como topografía levantada.
 
 ![Confluencia v0.7](highpoly-v0.7-confluence.webp)
 
+## Portada del atlas (8 de diciembre de 2026)
+
+La portada anterior era una vista cenital sin cielo y se leía como un plano. La nueva `public/cities/chavin/hero.jpg` es un render 3/4 desde el sureste sobre la misma escena v0.7. Muestra el Edificio A con la Portada de las Falcónidas, la Plaza Mayor en primer plano, la Plaza Circular, el Edificio D y la sierra al fondo. El Lanzón (derivado CyArk, CC BY-NC-SA 4.0) no aparece.
+
+- Script: `scripts/chavin/render_chavin_hero.py`. No modifica ni guarda el `.blend`; la cámara, el cielo físico y la exposición solo existen para el render.
+- No cambia la geometría, el GLB, las cámaras del visor ni `city.json`.
+
 ![Río v0.7](highpoly-v0.7-river.webp)
 
 ![Planta v0.7](highpoly-v0.7-plan.webp)

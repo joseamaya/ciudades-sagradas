@@ -10,7 +10,7 @@
 <!-- metrics:city:chavin:end -->
 
 - Estado: **preview de revisión**, no remaster final. La versión pública del visor es `v0.3`; el pase de escena es `v0.7`.
-- Portada: `hero.jpg`, render propio de la Portada de las Falcónidas.
+- Portada: `hero.jpg`, render propio en vista 3/4 desde el sureste: Edificio A con la Portada de las Falcónidas, Plaza Mayor, Plaza Circular y la sierra. Se regenera con `scripts/chavin/render_chavin_hero.py`.
 - Metadatos: `city.json`.
 - Fuente Blender: `blender/chavin/chavin_highpoly_v0.7.blend`; la Portada parte de `chavin_portada_v0.2.blend`.
 - LODs: `blender/chavin/chavin_lod0.blend` y `chavin_lod1.blend` (no versionados).

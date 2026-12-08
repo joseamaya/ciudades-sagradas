@@ -1,6 +1,6 @@
 # Kuélap — dossier de fuentes
 
-**Estado:** ficha en investigación; `availability: research`, `maturity: research`. Sin modelo 3D.
+**Estado:** preview 3D v0.1 desde el 8 de diciembre de 2026 (`available`, `preview`); ver `docs/remaster/kuelap/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -58,6 +58,10 @@
 
 Fuentes secundarias de apoyo (coordenadas, altitud, medidas 584 × 110 m, recuento de estructuras): Wikipedia; Andina (reapertura de 2022 y muro sur de 2026). La página de la UNESCO devolvió 403 durante la consulta.
 
-## Para un futuro preview 3D
+## Alcance del preview 3D
+
+Medidas añadidas para el preview v0.1: Tintero como cono truncado invertido de ~5,5 m de alto y ~13,5–13,7 m de diámetro superior ([Andina](https://andina.pe/ingles/noticia-kuelap-conoce-joya-turistica-de-region-amazonas-hoy-abre-sus-puertas-al-turismo-821234.aspx), fuente secundaria). Se aplicó el alcance recomendado: plataforma con la muralla, los tres accesos, Pueblo Bajo, Pueblo Alto, Torreón, Tintero y casas circulares con frisos; un solo techo cónico, marcado como hipótesis. Se representa la muralla completa, sin el colapso del muro sur de 2022. Contorno, accesos y posición de las casas son inferidos.
+
+## Recomendación previa al preview 3D
 
 Alcance recomendado: plataforma principal con la muralla, un acceso en embudo, Pueblo Alto, el Tintero y un grupo de casas circulares con frisos. Los techos cónicos se marcarían como inferidos o se omitirían. El estado de conservación del muro sur cambia en 2022–2026; documentar qué estado se representa.

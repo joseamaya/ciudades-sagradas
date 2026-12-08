@@ -70,7 +70,7 @@ for (const city of CITIES) {
   });
 }
 
-for (const city of CITIES.filter((item) => ['chan-chan', 'wari', 'huacas-de-moche', 'pachacamac'].includes(item.id))) {
+for (const city of CITIES.filter((item) => ['chan-chan', 'wari', 'huacas-de-moche', 'pachacamac', 'kuelap'].includes(item.id))) {
   for (const lod of ['0', '1']) {
     test(`${city.name} LOD${lod}: revisión desktop 1920×1080`, async ({ page }, testInfo) => {
       test.slow();

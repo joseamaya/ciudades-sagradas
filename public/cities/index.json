@@ -151,12 +151,14 @@
     "period": "600–1570 d. C.",
     "yearsAgo": 1400,
     "region": "Tingo, Luya, Amazonas",
-    "availability": "research",
-    "maturity": "research",
-    "evidence": "not-applicable",
-    "qa": "not-applicable",
+    "availability": "available",
+    "maturity": "preview",
+    "evidence": "mixed",
+    "qa": "partial",
     "accent": "#7d8f6a",
-    "summary": "Asentamiento chachapoya sobre una cresta caliza del Utcubamba, a unos 3000 m. Una muralla de hasta 20 m rodea cientos de recintos circulares a los que se entra por pasajes en embudo. Ficha documental.",
-    "monogram": "K"
+    "thumb": "cities/kuelap/hero.jpg",
+    "summary": "Asentamiento chachapoya sobre una cresta caliza del Utcubamba, a unos 3000 m. Preview de la plataforma amurallada: muralla de hasta 20 m, accesos en embudo, casas circulares con frisos, Pueblo Alto, Torreón y Tintero.",
+    "monogram": "K",
+    "version": "v0.1"
   }
 ]

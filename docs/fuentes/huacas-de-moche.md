@@ -1,6 +1,6 @@
 # Huacas de Moche — dossier de fuentes
 
-**Estado:** preview 3D v0.1 desde el 7 de diciembre de 2026 (`available`, `preview`); ver `docs/remaster/huacas-de-moche/`.
+**Estado:** preview 3D v0.2 desde el 8 de diciembre de 2026 (v0.1 el 7 de diciembre; `available`, `preview`); ver `docs/remaster/huacas-de-moche/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -54,9 +54,14 @@
 3. El Peruano — [RD 000039-2026-DSFL-DGPA-VMPCIC/MC](https://busquedas.elperuano.pe/dispositivo/NL/2569768-1), que cita las RDN 883/2003, 1826/2009 y 1843/2010.
 4. UNESCO — [Perú: Lista Indicativa](https://whc.unesco.org/en/statesparties/pe).
 5. Uceda, S. et al. (2021). [Climate and social changes: reviewing the equation with data from the Huacas de Moche archaeological complex](https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE). *Latin American Antiquity* 32(4).
+6. OpenStreetMap — [contornos de la Huaca de la Luna, la Huaca del Sol y el complejo; cumbre de Cerro Blanco; río Moche](https://www.openstreetmap.org/#map=16/-8.1340/-78.9950) (© colaboradores de OpenStreetMap, ODbL; consulta Overpass del 8 de diciembre de 2026). Contornos y marcadores aproximados, no planimetría.
 
 Fuente secundaria de apoyo (coordenadas, cifras alternativas de la Huaca del Sol, marcas de adoberos): Wikipedia. Descartadas: worldhistory.org (403) y World Monuments Fund (404).
 
 ## Alcance del preview 3D
 
 Alcance aplicado en el preview v0.1: Huaca de la Luna (Templo Viejo con su fachada norte escalonada y la plaza), un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. Los relieves policromos son la zona hero; requieren texturas propias o procedurales, nunca fotografías oficiales.
+
+## Preview v0.2: posiciones
+
+Desde la v0.2, la escena sitúa el contorno conservado de la Huaca del Sol, el contorno del complejo, la cumbre de Cerro Blanco y el curso del río Moche según OpenStreetMap. Las posiciones son coherentes con la descripción del sitio: el Sol a unos 600 m al noroeste de la Luna, la Luna al pie de Cerro Blanco y el río a 1,5–2 km al noroeste, con la campiña de Moche entre ambos. OSM también marca el museo de sitio y la boletería, que no se modelan. No sustituye una planimetría publicada.

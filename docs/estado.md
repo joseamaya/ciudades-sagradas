@@ -28,7 +28,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 | Wari | `available` | `preview` · v0.2 | Mixta | `partial` |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` |
-| Huacas de Moche | `available` | `preview` · v0.1 | Mixta | `partial` |
+| Huacas de Moche | `available` | `preview` · v0.2 | Mixta | `partial` |
 | Pachacamac | `available` | `preview` · v0.2 | Mixta | `partial` |
 | Kuélap | `available` | `preview` · v0.1 | Mixta | `partial` |
 <!-- metrics:estado-status:end -->
@@ -75,6 +75,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - **Huacas de Moche** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop headless. Fachada norte del Templo Viejo con frisos procedurales propios, plaza, patio superior, núcleo urbano y Huaca del Sol conservada, sin reconstruir el volumen perdido. El atlas queda con nueve ciudades, siete con modelo. Informe en [`remaster/huacas-de-moche/`](./remaster/huacas-de-moche/README.md).
 - **Pachacamac** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): núcleo monumental con Templo del Sol, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi, murallas y una pirámide con rampa; seis paradas, cuatro capas, LOD0/LOD1 y QA desktop headless. Posiciones relativas inferidas. El atlas queda con nueve ciudades, ocho con modelo. Informe en [`remaster/pachacamac/`](./remaster/pachacamac/README.md).
 - **Kuélap** pasa de ficha a preview 3D v0.1 (8 de diciembre de 2026): plataforma amurallada con muralla, tres accesos en embudo, Pueblo Bajo con casas circulares y frisos, Pueblo Alto, Torreón y Tintero; seis paradas, cuatro capas, LOD0/LOD1 y QA desktop headless. Contorno, accesos y casas inferidos; muralla completa, sin el colapso de 2022. Las nueve ciudades del atlas tienen modelo. Informe en [`remaster/kuelap/`](./remaster/kuelap/README.md).
+- **Huacas de Moche v0.2** (8 de diciembre de 2026): contorno conservado de la Huaca del Sol, contorno del complejo, cumbre de Cerro Blanco y curso del río Moche desde OpenStreetMap (ODbL); el Sol pasa al noroeste de la Luna y girado según su contorno. Cerro Blanco mayor con la Luna a su pie, campiña de Moche con chacras hacia el río, terreno pintado a escala de sitio, frisos atenuados, sin estrado blanco ni postes de referencia, y núcleo urbano con recintos de tamaño y conservación variables. Portada nueva con `scripts/huacas-de-moche/render_moche_hero.py`. Informe en [`remaster/huacas-de-moche/plan-3d.md`](./remaster/huacas-de-moche/plan-3d.md).
 - **Pachacamac v0.2** (8 de diciembre de 2026): costa, río Lurín y posiciones de templos, Acllawasi y pirámides con rampa 1 y 2 desde marcadores de OpenStreetMap (ODbL); el Acllawasi pasa al noroeste. Promontorio del Templo del Sol más marcado con zócalo de piedra, colores atenuados, terreno con chacras del valle y mar solo al suroeste, segunda pirámide con rampa y Conjunto de Adobitos. Informe en [`remaster/pachacamac/plan-3d.md`](./remaster/pachacamac/plan-3d.md).
 - **Portada de Chavín** (8 de diciembre de 2026): la vista cenital sin cielo se sustituye por un render 3/4 desde el sureste con la Portada de las Falcónidas, las plazas y la sierra, generado con `scripts/chavin/render_chavin_hero.py`. No cambia el modelo ni la ficha.
 - **Wari v0.2** (8 de diciembre de 2026): corrige la plaza flotante, las terrazas enterradas y Capillapata a cota plana de la v0.1; asienta todos los sectores sobre el terreno, rehace los muros como pirca con derrumbe y añade plaza con patio hundido, conjuntos de patios con galerías, templo en D con plataforma, recinto hundido de Monqachayoc, galerías de dos niveles en Cheqo Huasi, terrazas con canal y 34 recintos de barrio inferidos. Informe en [`remaster/wari/plan-3d.md`](./remaster/wari/plan-3d.md).
@@ -109,7 +110,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 | Wari | 173.494 / 1.700.908 B | 63.275 / 1.060.420 B | 15 / 14 | 6 | hash |
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 | 6 | hash |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 | 6 | hash |
-| Huacas de Moche | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 20 / 17 | 6 | hash |
+| Huacas de Moche | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 15 / 13 | 6 | hash |
 | Pachacamac | 211.840 / 2.973.316 B | 64.192 / 1.218.884 B | 22 / 19 | 6 | hash |
 | Kuélap | 180.764 / 1.265.952 B | 71.005 / 745.172 B | 13 / 12 | 6 | hash |
 <!-- metrics:estado-metricas:end -->
@@ -153,7 +154,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda del 4 de noviembre de 2026: sin plano público; la RVM solo aprueba el plano perimétrico y las fuentes discrepan entre 3, 4 y 8 sectores. Mantener el preview interpretativo y no etiquetar sectores; siguiente paso, solicitar el expediente técnico.
 6. **Chan Chan:** preview v0.2 de Nik An construido; QA de hardware pendiente. No se amplía a las nueve ciudadelas.
 7. **Wari:** preview v0.2 del núcleo monumental construido; QA de hardware pendiente. No se amplía a los barrios periféricos ni a las 2.000 ha.
-8. **Huacas de Moche:** preview v0.1 construido; QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
+8. **Huacas de Moche:** preview v0.2 construido, con posiciones de OpenStreetMap; QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
 9. **Pachacamac:** preview v0.2 construido, con posiciones de OpenStreetMap; refinar posiciones con el levantamiento con dron de 2020; QA de hardware pendiente.
 10. **Kuélap:** preview v0.1 construido; ajustar contorno y accesos con una planimetría publicada; QA de hardware pendiente.
 11. **Kiosco y narración:** congelados hasta cerrar QA de hardware.

@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Huacas de Moche desde el high-poly v0.1.
+"""Prepara LOD0/LOD1 de Huacas de Moche desde el high-poly v0.2.
 
 Uso:
-  blender --background blender/huacas-de-moche/moche_highpoly_v0.1.blend \
+  blender --background blender/huacas-de-moche/moche_highpoly_v0.2.blend \
     --python scripts/huacas-de-moche/build_moche_lod.py -- --lod 0 \
     --out-blend blender/huacas-de-moche/moche_lod0.blend
 """
@@ -14,7 +14,7 @@ import bpy
 
 LAYERS = ("city", "terrain", "props", "reference")
 # Los frisos son quads sueltos: props no se diezma para no colapsarlos.
-DECIMATE = {"city": 0.40, "terrain": 0.36, "props": 1.0, "reference": 1.0}
+DECIMATE = {"city": 0.40, "terrain": 0.32, "props": 1.0, "reference": 1.0}
 
 
 def parse_args():
@@ -60,7 +60,7 @@ def join_layer(name, objects, lod):
     joined["layer"] = name
     joined["lod"] = int(lod)
     joined["units"] = "meters"
-    joined["source"] = "moche_highpoly_v0.1"
+    joined["source"] = "moche_highpoly_v0.2"
     joined["evidence"] = "Huacas de Moche, lectura de conjunto documentada e inferida"
     if lod == "1":
         ratio = DECIMATE[name]

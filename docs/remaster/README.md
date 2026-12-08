@@ -18,7 +18,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Wari | `available` | `preview` · v0.2 | Mixta | `partial` | 173.494 / 1.700.908 B | 63.275 / 1.060.420 B | 15 / 14 |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 |
-| Huacas de Moche | `available` | `preview` · v0.1 | Mixta | `partial` | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 20 / 17 |
+| Huacas de Moche | `available` | `preview` · v0.2 | Mixta | `partial` | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 15 / 13 |
 | Pachacamac | `available` | `preview` · v0.2 | Mixta | `partial` | 211.840 / 2.973.316 B | 64.192 / 1.218.884 B | 22 / 19 |
 | Kuélap | `available` | `preview` · v0.1 | Mixta | `partial` | 180.764 / 1.265.952 B | 71.005 / 745.172 B | 13 / 12 |
 <!-- metrics:remaster-status:end -->

@@ -1,6 +1,6 @@
-# Wari — plan 3D v0.1
+# Wari — plan 3D v0.2
 
-Fecha: 4 de noviembre de 2026.
+Fecha: 4 de noviembre de 2026; v0.2 el 8 de diciembre de 2026.
 Estado: **preview del núcleo monumental construido; QA de hardware pendiente**.
 Alcance: Vegachayoc Moqo, Capillapata, Monqachayoc y Cheqo Huasi; no las 2.000 ha del sitio.
 
@@ -42,3 +42,27 @@ Publicar un preview navegable del núcleo monumental con seis paradas, LOD0/LOD1
 - [x] `npm run validate`, `npm run build` y `npm run bench`.
 - [x] QA desktop 1600×900.
 - [ ] QA móvil/1080p/kiosco.
+
+## v0.2 (8 de diciembre de 2026)
+
+Script: `scripts/wari/build_wari_highpoly_v0_2.py` → `blender/wari/wari_highpoly_v0.2.blend`. La v0.1 se conserva en `build_wari_highpoly.py`.
+
+- **Correcciones:** en la v0.1 la plaza flotaba unos 3 m sobre el terreno, las terrazas quedaban enterradas y Capillapata se apoyaba en una cota plana. La v0.2 asienta todos los sectores sobre el terreno con suelos en heightfield y muros de pirca que siguen la pendiente.
+- **Terreno:** meseta de Pacaycasa con pendiente suave al sur, dos quebradas laterales, valle meridional y cerros al fondo; un solo material de suelo seco (textura procedural propia) en lugar de parches por cara.
+- **Muros:** pirca de piedra con mortero de barro (Voronoi procedural), talud de derrumbe al pie y coronamiento erosionado; enlucido blanco y banda roja solo en las caras interiores de la plaza y del templo en D.
+- **Sectores:** plaza de 46×38 m con patio hundido central; bloque de 3×2 conjuntos de patios rodeados de galerías (inferidos); templo en D de Vegachayoc Moqo sobre plataforma con muro de contención, nichos y altar; Capillapata como doble muro de 11 y 9 m con muros transversales y nichos; Monqachayoc como recinto hundido de 4,4 m con mausoleo de losas y escalera; Cheqo Huasi con diez galerías de dos niveles, ménsulas y dos filas de nichos; cuatro terrazas con canal revestido.
+- **Barrios:** 34 recintos de pirca inferidos sustituyen a los bloques aleatorios de la v0.1.
+- **Vegetación:** molles, cactus columnares y rocas.
+- LOD1 sin decimar los props (`props: 1.0`).
+
+```bash
+blender --background --python scripts/wari/build_wari_highpoly_v0_2.py
+blender --background blender/wari/wari_highpoly_v0.2.blend \
+  --python scripts/wari/build_wari_lod.py -- --lod 0 --out-blend blender/wari/wari_lod0.blend
+blender --background blender/wari/wari_highpoly_v0.2.blend \
+  --python scripts/wari/build_wari_lod.py -- --lod 1 --out-blend blender/wari/wari_lod1.blend
+blender --background blender/wari/wari_lod0.blend \
+  --python scripts/wari/export_wari_lod.py -- --out public/cities/wari/model_lod0.glb
+blender --background blender/wari/wari_lod1.blend \
+  --python scripts/wari/export_wari_lod.py -- --out public/cities/wari/model_lod1.glb --max-texture-size 1024
+```

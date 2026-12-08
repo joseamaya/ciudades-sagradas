@@ -12,10 +12,10 @@
   "elevation": "2600–2900 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.1",
+  "version": "v0.2",
   "evidence": "mixed",
   "qa": "partial",
-  "summary": "Wari fue la capital del primer imperio andino y uno de los mayores centros urbanos del Perú prehispánico. Este preview se concentra en su núcleo monumental: Vegachayoc Moqo, Capillapata, Monqachayoc y Cheqo Huasi, con templos en D, plazas, galerías y terrazas.",
+  "summary": "Wari fue la capital del primer imperio andino y uno de los mayores centros urbanos del Perú prehispánico. Este preview v0.2 recorre su núcleo monumental sobre la meseta de Pacaycasa: el templo en D de Vegachayoc Moqo, la plaza y los conjuntos de patios, los muros dobles de Capillapata, el recinto hundido de Monqachayoc y las galerías de Cheqo Huasi.",
   "model": "cities/wari/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -38,123 +38,123 @@
   "maxDistance": 180,
   "camera": {
     "position": [
-      10.8,
-      5.6,
-      13.6
+      18.8,
+      7.36,
+      18.8
     ],
     "target": [
-      0.0,
-      0.64,
-      -0.96
+      -2.4,
+      1.44,
+      -5.6
     ],
-    "fov": 32,
+    "fov": 30,
     "far": 220
   },
   "tour": [
     {
       "title": "El núcleo monumental",
-      "text": "Wari se extiende por unas 2.000 ha, pero este preview se limita al núcleo monumental. Las terrazas, plazas y recintos de piedra se organizan entre las quebradas de Ayacucho; el trazado completo sigue siendo discutido.",
+      "text": "Wari se extiende por unas 2.000 ha; este preview se limita al núcleo monumental sobre la meseta de Pacaycasa. Plaza, conjuntos de patios, Capillapata y Cheqo Huasi se ordenan entre dos quebradas; el trazado completo y los barrios periféricos son una lectura de conjunto.",
       "evidence": "inferred",
       "camera": {
         "position": [
+          16.0,
           9.6,
-          6.0,
-          12.8
+          18.4
         ],
         "target": [
+          -0.8,
           0.0,
-          0.64,
-          -0.96
+          -2.4
         ],
         "fov": 32
       }
     },
     {
       "title": "Templo en D de Vegachayoc Moqo",
-      "text": "El templo en D es una de las formas diagnósticas de Wari. La planta semicircular, el muro curvo y el altar central se apoyan en las descripciones de Vegachayoc Moqo; la altura y el techo no se conservan.",
+      "text": "El templo en D es una de las formas diagnósticas de Wari. La planta semicircular, el muro curvo con nichos y el altar central se apoyan en las descripciones de Vegachayoc Moqo; la altura de los muros y la cubierta no se conservan.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -0.4,
-          2.4,
-          -7.6
+          -6.88,
+          1.27,
+          -1.28
         ],
         "target": [
-          -6.8,
-          0.32,
-          -2.8
+          -10.0,
+          0.27,
+          -3.36
         ],
         "fov": 34
       }
     },
     {
       "title": "Plaza y patio hundido",
-      "text": "La plaza central y los patios articulan el núcleo. Los muros de piedra con revoque blanco y bandas rojas son documentados; la posición exacta de cada recinto es una lectura de conjunto.",
+      "text": "La plaza y los conjuntos de patios rodeados de galerías articulan el núcleo. Los muros de piedra con enlucido blanco y bandas rojas están documentados en Wari; la posición y el tamaño de cada recinto son inferidos.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          0.0,
-          2.08,
-          4.64
+          1.28,
+          1.26,
+          2.88
         ],
         "target": [
           0.0,
-          0.32,
-          -0.8
+          0.02,
+          -0.32
         ],
-        "fov": 34
+        "fov": 30
       }
     },
     {
       "title": "Capillapata",
-      "text": "Capillapata conserva muros dobles de 8–12 m de altura, base de unos 3 m y coronamiento de 0,8–1,2 m. El modelo representa un segmento de 360 m; la longitud publicada de 400 m no se cierra como cota exacta.",
+      "text": "Capillapata conserva muros dobles de 8–12 m de altura, base de unos 3 m y coronamiento de 0,8–1,2 m. El modelo muestra un tramo con muros transversales, nichos y derrumbe al pie; la longitud total no se cierra como cota exacta.",
       "evidence": "documented",
       "camera": {
         "position": [
-          4.8,
-          2.56,
-          -1.6
+          3.2,
+          1.15,
+          -8.96
         ],
         "target": [
-          0.0,
-          0.56,
-          -8.0
+          -2.4,
+          0.19,
+          -11.84
         ],
         "fov": 34
       }
     },
     {
       "title": "Monqachayoc: mausoleo y galerías",
-      "text": "Monqachayoc se asocia a mausoleos y galerías subterráneas, con un patio hundido y una estructura en D. El corte de este preview es interpretativo: no reconstruye el interior ni la profundidad exacta.",
+      "text": "Monqachayoc se asocia a mausoleos y galerías subterráneas. El modelo abre un recinto hundido con un mausoleo de losas y escalera de acceso; la profundidad y el interior son interpretativos.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          4.8,
-          2.24,
-          6.0
+          9.04,
+          0.54,
+          4.8
         ],
         "target": [
-          7.2,
-          0.08,
-          3.6
+          8.24,
+          -0.22,
+          2.96
         ],
         "fov": 34
       }
     },
     {
       "title": "Cheqo Huasi y el valle",
-      "text": "Cheqo Huasi reúne galerías, nichos y recintos de piedra. La arquitectura funeraria y de élite es documentada; la relación con el valle y los barrios periféricos se presenta como lectura de conjunto.",
+      "text": "Cheqo Huasi reúne galerías de dos niveles con filas de nichos y ménsulas de piedra. La arquitectura funeraria y de élite está documentada; el número de galerías, su altura y la relación con el valle son una lectura de conjunto.",
       "evidence": "documented",
       "camera": {
         "position": [
-          12.0,
-          2.88,
-          -6.4
+          13.28,
+          1.73,
+          -0.64
         ],
         "target": [
-          8.4,
-          0.32,
-          -3.36
+          9.28,
+          0.14,
+          -4.16
         ],
         "fov": 34
       }
@@ -212,7 +212,7 @@
       "url": "https://cdn.www.gob.pe/uploads/document/file/5534841/4924195-ayacucho_gppv_espanol.pdf"
     }
   ],
-  "disclaimer": "Preview v0.1 del núcleo monumental de Wari. Reconstrucción artística; no representa las 2.000 ha del sitio ni una reconstrucción histórica final. Templos en D, muros y galerías se apoyan en fuentes publicadas; alturas, techos, trazado completo, policromía y profundidad de las galerías se marcan como inferidos o interpretativos. Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.2 del núcleo monumental de Wari. Reconstrucción artística; no representa las 2.000 ha del sitio ni una reconstrucción histórica final. Templos en D, muros dobles, galerías y nichos se apoyan en fuentes publicadas; alturas, cubiertas, enlucidos, trazado de los barrios, número de galerías y profundidad de Monqachayoc se marcan como inferidos o interpretativos. Sin imágenes oficiales ni texturas de IA.",
   "credits": "Geometría, materiales y renders propios. Fuentes: Ministerio de Cultura, Museo de Sitio Wari, Mincetur, The Metropolitan Museum of Art, Revistas IPGH y PROMPERÚ. Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.45,

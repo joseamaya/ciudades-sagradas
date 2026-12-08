@@ -15,7 +15,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | **Aypate** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. |
 | **Narihualá** | `available` | `preview` · v0.2 | Interpretativa | `partial` | **Parcial; interpretativo** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Plano de sectores bloqueado: sin fuente pública y sectorización 3/4/8 en conflicto. |
 | **Chan Chan** | `available` | `preview` · v0.2 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No se amplía a las nueve ciudadelas. |
-| **Wari** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
+| **Wari** | `available` | `preview` · v0.2 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
 | **Huacas de Moche** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. |
 | **Pachacamac** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Posiciones relativas inferidas; refinar con el levantamiento de 2020. |
 | **Kuélap** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y casas inferidos; muralla completa sin el colapso de 2022. |
@@ -28,7 +28,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Caral | 230.800 / 3.277.080 B | 56.332 / 799.260 B | 373,3 / 40 MB VRAM estimada | hash | `npm run validate` + QA |
 | Chavín de Huántar | 249.942 / 1.741.708 B | 42.842 / 746.544 B | 136 / 72 MB VRAM estimada | hash | `npm run validate` + QA |
 | Chan Chan | 182.500 / 1.917.704 B | 68.263 / 655.952 B | 250,7 / 74,7 MB VRAM estimada | hash | `npm run validate` + QA |
-| Wari | 158.216 / 1.794.588 B | 26.224 / 677.480 B | 176 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
+| Wari | 173.494 / 1.700.908 B | 63.275 / 1.060.420 B | 181,3 / 85,3 MB VRAM estimada | hash | `npm run validate` + QA |
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
 | Huacas de Moche | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
@@ -61,7 +61,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 4. **Aypate:** cotas finas cerradas como no alcanzables con fuente pública; recintos periféricos diferidos, sin rehacer el layout.
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda 2026 sin plano público; la RVM solo aprueba el plano perimétrico y la sectorización 3/4/8 está en conflicto. No etiquetar sectores; solicitar el expediente técnico.
 6. **Chan Chan:** preview v0.2 de Nik An construido (doble muralla y frisos); QA móvil/1080p pendiente. No ampliar a las nueve ciudadelas sin fuentes y presupuesto.
-7. **Wari:** preview v0.1 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
+7. **Wari:** preview v0.2 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
 8. **Huacas de Moche:** preview v0.1 construido; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
 9. **Pachacamac:** preview v0.1 construido; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
 10. **Kuélap:** preview v0.1 construido; ajustar contorno y accesos con una planimetría publicada y QA móvil/1080p.

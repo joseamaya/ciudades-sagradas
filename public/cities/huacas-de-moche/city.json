@@ -12,11 +12,11 @@
   "elevation": "Costa desértica, al pie de Cerro Blanco (altitud sin dato verificado)",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.1",
+  "version": "v0.2",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#b5523b",
-  "summary": "Al pie de Cerro Blanco, en el valle de Moche, la Huaca de la Luna y la Huaca del Sol enmarcan un núcleo urbano de talleres, viviendas y plazas ocupado entre c. 100 y 850 d. C. Este preview muestra la fachada norte escalonada del Templo Viejo con sus frisos, la plaza, el patio superior, un tramo del núcleo urbano y la Huaca del Sol tal como se conserva tras el desvío del río.",
+  "summary": "Al pie de Cerro Blanco, en el valle de Moche, la Huaca de la Luna y la Huaca del Sol enmarcan un núcleo urbano de talleres, viviendas y plazas ocupado entre c. 100 y 850 d. C. Este preview v0.2 sitúa ambas huacas, Cerro Blanco y el río según OpenStreetMap: el Sol queda al noroeste de la Luna y la campiña de Moche se extiende hacia el río. Muestra la fachada norte escalonada del Templo Viejo, la plaza, el patio superior, el núcleo urbano y la Huaca del Sol tal como se conserva tras el desvío del río.",
   "model": "cities/huacas-de-moche/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -32,83 +32,83 @@
     "enabled": false
   },
   "fog": {
-    "near": 24,
-    "far": 130
+    "near": 40,
+    "far": 170
   },
   "minDistance": 0.1,
-  "maxDistance": 70,
+  "maxDistance": 80,
   "camera": {
     "position": [
-      -10,
-      9.2,
+      -16.8,
+      4.8,
       -22.4
     ],
     "target": [
-      -5.6,
-      0.16,
-      0
+      6.0,
+      0.8,
+      0.0
     ],
-    "fov": 34,
-    "far": 220
+    "fov": 35,
+    "far": 260
   },
   "tour": [
     {
       "title": "Valle de Moche y Cerro Blanco",
-      "text": "Las dos huacas y el núcleo urbano ocupan la llanura al pie de Cerro Blanco, cerca del río Moche. La disposición general es documentada; la distancia entre los edificios, la traza de las calles y la forma del cerro son una lectura de conjunto aproximada.",
+      "text": "Las dos huacas y el núcleo urbano ocupan la llanura al pie de Cerro Blanco; al noroeste, la campiña de Moche baja hacia el río. La disposición general es documentada y las posiciones siguen OpenStreetMap; la forma del cerro, las chacras y el trazo de las calles son una lectura de conjunto aproximada.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -2.4,
-          4.8,
-          -14.4
+          26.0,
+          9.6,
+          10.4
         ],
         "target": [
-          2.4,
-          0.72,
-          1.6
+          -20.0,
+          0.0,
+          -32.0
         ],
-        "fov": 32
+        "fov": 37
       }
     },
     {
       "title": "Huaca del Sol conservada",
-      "text": "La Huaca del Sol midió unos 345 × 160 m; a inicios del siglo XVII se desvió el río contra ella y hoy se conserva cerca de un tercio. Se modela solo el volumen conservado, con el corte oeste erosionado; la línea clara marca la huella original estimada. La altura original no se reconstruye.",
+      "text": "La Huaca del Sol midió unos 345 × 160 m; a inicios del siglo XVII se desvió el río contra ella y hoy se conserva cerca de un tercio. Su contorno conservado y su orientación siguen OpenStreetMap; se modela solo ese volumen, con el corte oeste erosionado. La línea a ras de suelo marca la huella original estimada, que es inferida, y la altura original no se reconstruye.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -20.8,
-          1.84,
-          -6
+          -21.77,
+          2.4,
+          -16.77
         ],
         "target": [
-          -12,
-          0.48,
-          -0.4
+          -12.57,
+          0.72,
+          -10.77
         ],
-        "fov": 30
+        "fov": 33
       }
     },
     {
       "title": "Núcleo urbano",
-      "text": "Entre ambas huacas hubo viviendas, talleres de cerámica, textiles, metal y chicha, plazas, calles y canales. Su existencia es documentada; la traza de recintos, la calle principal y el canal de esta escena son inferidos y se muestran como muros excavados de baja altura.",
+      "text": "Entre ambas huacas hubo viviendas, talleres de cerámica, textiles, metal y chicha, plazas, calles y canales. Su existencia es documentada; la traza de recintos de esta escena es inferida y se muestra como muros excavados de baja altura, más arrasados hacia los bordes.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          -3.2,
-          1.36,
-          -4.8
+          -4.4,
+          1.6,
+          -13.2
         ],
         "target": [
-          -0.8,
-          0,
-          -1.2
+          1.6,
+          0.0,
+          -7.6
         ],
-        "fov": 30
+        "fov": 31
       }
     },
     {
       "title": "Plaza ante la Huaca de la Luna",
-      "text": "Una gran plaza se abre al pie de la fachada norte, con una rampa por el flanco este hacia la cima. La plaza y la rampa son documentadas; las dimensiones, los accesos y el estrado frente a la fachada son inferidos.",
+      "text": "Una gran plaza se abre al pie de la fachada norte, con una rampa por el flanco este hacia la cima. La plaza y la rampa son documentadas; las dimensiones y los accesos de la escena son inferidos.",
       "evidence": "inferred",
       "camera": {
         "position": [
@@ -199,10 +199,14 @@
     {
       "label": "Uceda et al. — Climate and social changes, Latin American Antiquity 32(4), 2021",
       "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE"
+    },
+    {
+      "label": "OpenStreetMap — contornos de las huacas y del complejo, Cerro Blanco y río Moche (ODbL, consulta 8 dic 2026)",
+      "url": "https://www.openstreetmap.org/#map=16/-8.1340/-78.9950"
     }
   ],
-  "disclaimer": "Preview v0.1. Reconstrucción artística; no es un levantamiento ni una reconstrucción histórica final. Se modelan la fachada norte del Templo Viejo, la plaza, el patio superior, un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. La traza urbana, la plaza, la posición del afloramiento, el Templo Nuevo, la forma de Cerro Blanco y las distancias son aproximadas; los frisos son motivos propios, no la iconografía real. La función de cada huaca y el ritual son interpretativos; las coordenadas son aproximadas. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Proyecto y Museo Huacas de Moche, El Peruano y Latin American Antiquity. Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.2. Reconstrucción artística; no es un levantamiento ni una reconstrucción histórica final. Las posiciones del Sol, la Luna, Cerro Blanco y el río Moche son marcadores aproximados tomados de OpenStreetMap, no una planimetría. Se modelan la fachada norte del Templo Viejo, la plaza, el patio superior, el núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. La traza urbana, la plaza, la posición del afloramiento, el Templo Nuevo, la altura del Sol, la forma de Cerro Blanco y las chacras son aproximadas o inferidas; los frisos son motivos propios, no la iconografía real. La función de cada huaca y el ritual son interpretativos. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Proyecto y Museo Huacas de Moche, El Peruano y Latin American Antiquity. Posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

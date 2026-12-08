@@ -11,6 +11,7 @@ export const CITIES = [
   { id: 'chan-chan', name: 'Chan Chan' },
   { id: 'wari', name: 'Wari' },
   { id: 'huacas-de-moche', name: 'Huacas de Moche' },
+  { id: 'pachacamac', name: 'Pachacamac' },
 ];
 
 // El catálogo real: los conteos de las pruebas no se escriben a mano.

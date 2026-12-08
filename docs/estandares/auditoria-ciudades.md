@@ -17,6 +17,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | **Chan Chan** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No se amplía a las nueve ciudadelas. |
 | **Wari** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
 | **Huacas de Moche** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. |
+| **Pachacamac** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Posiciones relativas inferidas; refinar con el levantamiento de 2020. |
 
 ## Métricas y condiciones
 
@@ -30,6 +31,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
 | Huacas de Moche | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
+| Pachacamac | 169.300 / 2.111.096 B | 51.552 / 807.324 B | 298,7 / 122,7 MB VRAM estimada | hash | `npm run validate` + QA |
 <!-- metrics:auditoria-metricas:end -->
 
 - Triángulos, bytes y tablas: `npm run docs:metrics` genera `docs/metricas.json` desde los GLB y los informes QA. No editar las tablas a mano.
@@ -46,6 +48,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 - **Chan Chan** abre el preview de Nik An: arquitectura de adobe, plaza, audiencias, depósitos y reservorio. Es una lectura de conjunto; no representa las nueve ciudadelas.
 - **Wari** abre el preview de su núcleo monumental: D-temples, Capillapata, Monqachayoc y Cheqo Huasi. No representa los barrios periféricos ni las 2.000 ha.
 - **Huacas de Moche** abre el preview de la Huaca de la Luna, un tramo del núcleo urbano y la Huaca del Sol conservada. Los frisos son motivos propios; el volumen perdido del Sol no se reconstruye.
+- **Pachacamac** abre el preview del núcleo monumental. Medidas documentadas de los templos y de la rampa de la pirámide III; posiciones relativas, plaza, Acllawasi y murallas inferidas.
 
 ## Orden de trabajo
 
@@ -57,6 +60,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 6. **Chan Chan:** preview v0.1 de Nik An construido; QA móvil/1080p pendiente. No ampliar a las nueve ciudadelas sin fuentes y presupuesto.
 7. **Wari:** preview v0.1 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
 8. **Huacas de Moche:** preview v0.1 construido; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
+9. **Pachacamac:** preview v0.1 construido; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
 
 ## Criterio de actualización
 

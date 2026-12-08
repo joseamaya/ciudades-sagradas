@@ -19,6 +19,6 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 |
 | Huacas de Moche | `available` | `preview` · v0.1 | Mixta | `partial` | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 20 / 17 |
-| Pachacamac | `research` | `research` | No aplica | No aplica | — | — | — |
+| Pachacamac | `available` | `preview` · v0.1 | Mixta | `partial` | 169.300 / 2.111.096 B | 51.552 / 807.324 B | 23 / 22 |
 | Kuélap | `research` | `research` | No aplica | No aplica | — | — | — |
 <!-- metrics:remaster-status:end -->

@@ -9,12 +9,180 @@
     "lat": -12.252,
     "lon": -76.906
   },
-  "availability": "research",
-  "maturity": "research",
-  "evidence": "not-applicable",
-  "qa": "not-applicable",
+  "elevation": "Costa desértica, 30–80 m s. n. m. (estimado); a medio kilómetro del océano",
+  "availability": "available",
+  "maturity": "preview",
+  "version": "v0.1",
+  "evidence": "mixed",
+  "qa": "partial",
   "accent": "#c98a5b",
-  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta la llegada de los españoles en 1533. Su oráculo atraía a peregrinos de buena parte de los Andes. Los Ychsma levantaron pirámides con rampa y los incas añadieron el Templo del Sol y el Acllawasi dentro de un conjunto de murallas y calles.",
+  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta 1533. Este preview muestra su núcleo monumental: el Templo del Sol sobre el promontorio frente al mar, el Templo Viejo, el Templo Pintado con sus murales, la Plaza de los Peregrinos, el Acllawasi, la primera muralla y una pirámide con rampa junto a la calle Norte-Sur.",
+  "model": "cities/pachacamac/model_lod0.glb",
+  "lod": {
+    "default": "auto",
+    "levels": {
+      "0": "cities/pachacamac/model_lod0.glb",
+      "1": "cities/pachacamac/model_lod1.glb"
+    }
+  },
+  "fallbackModel": "cities/pachacamac/model_lod1.glb",
+  "scale": 0.03,
+  "verticalScale": 1,
+  "ground": {
+    "enabled": false
+  },
+  "fog": {
+    "near": 30,
+    "far": 150
+  },
+  "minDistance": 0.1,
+  "maxDistance": 80,
+  "camera": {
+    "position": [
+      24.6,
+      9.9,
+      -32.4
+    ],
+    "target": [
+      5.1,
+      0.24,
+      -6.3
+    ],
+    "fov": 34,
+    "far": 260
+  },
+  "tour": [
+    {
+      "title": "Santuario frente al mar",
+      "text": "Pachacamac ocupa la margen derecha del río Lurín, cerca de su desembocadura y a medio kilómetro del océano. Las murallas dividen el sitio en zonas; los tres templos quedan dentro de la primera. La relación con el mar y el río es documentada; el trazado de las murallas y las distancias de la escena son aproximados.",
+      "evidence": "documented",
+      "camera": {
+        "position": [
+          -30,
+          5.7,
+          -15.6
+        ],
+        "target": [
+          4.8,
+          0.36,
+          -6.9
+        ],
+        "fov": 32
+      }
+    },
+    {
+      "title": "Templo del Sol",
+      "text": "Templo inca sobre el promontorio más alto del santuario, de unos 20 m sobre el cerro, con plataformas superpuestas pintadas de rojo y un frente oeste hacia el mar con hileras de hornacinas trapezoidales. Altura, plataformas y hornacinas son documentadas; la planta exacta y los recintos de la cima son inferidos.",
+      "evidence": "documented",
+      "camera": {
+        "position": [
+          -9,
+          1.86,
+          -2.1
+        ],
+        "target": [
+          0,
+          0.96,
+          0
+        ],
+        "fov": 32
+      }
+    },
+    {
+      "title": "Plaza de los Peregrinos",
+      "text": "Gran espacio nivelado por los incas como antesala para quienes venían a consultar el oráculo, con una doble hilera de columnas que pudo sostener un corredor techado. La plaza y las columnas son documentadas; su posición, tamaño y el ushnu en el extremo son inferidos, y el techo no se reconstruye.",
+      "evidence": "inferred",
+      "camera": {
+        "position": [
+          -3.3,
+          0.48,
+          -10.35
+        ],
+        "target": [
+          1.8,
+          0.15,
+          -8.25
+        ],
+        "fov": 32
+      }
+    },
+    {
+      "title": "Templo Viejo y Templo Pintado",
+      "text": "El Templo Viejo, de época Lima, mide unos 150 × 123 m y 20 m de altura, con un patio principal de 60 × 50 m; hoy está muy erosionado. A su lado, el Templo Pintado (~100 × 50 m) tiene terrazas de casi un metro y murales en el frente noroeste. Las medidas son documentadas; los murales de la escena son motivos propios.",
+      "evidence": "interpretive",
+      "camera": {
+        "position": [
+          10.2,
+          1.56,
+          -15
+        ],
+        "target": [
+          11.4,
+          0.24,
+          -9
+        ],
+        "fov": 32
+      }
+    },
+    {
+      "title": "Acllawasi",
+      "text": "Recinto inca de las mujeres escogidas, con base de piedra labrada rosada bajo muros de adobe, un puquio y cisternas al sur. Su existencia, la base de piedra y el agua son documentados; la planta, los patios, las graderías y la posición son inferidos. Tello lo reconstruyó en los años cuarenta.",
+      "evidence": "inferred",
+      "camera": {
+        "position": [
+          9,
+          1.38,
+          -2.1
+        ],
+        "target": [
+          9.9,
+          0.09,
+          1.8
+        ],
+        "fov": 32
+      }
+    },
+    {
+      "title": "Pirámide con rampa",
+      "text": "Las pirámides con rampa del período Ychsma combinan un patio delantero, una rampa central y una plataforma con recintos. Se modela una planta tipo con la rampa de 10 × 3,4 m registrada en la pirámide III; el resto de dimensiones es inferido. Su función como palacio de señores locales o templo menor se discute.",
+      "evidence": "inferred",
+      "camera": {
+        "position": [
+          20.7,
+          0.96,
+          -30
+        ],
+        "target": [
+          19.2,
+          0.12,
+          -25.8
+        ],
+        "fov": 32
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "city",
+      "label": "Templos y murallas",
+      "default": true
+    },
+    {
+      "id": "terrain",
+      "label": "Litoral y valle del Lurín",
+      "default": true
+    },
+    {
+      "id": "props",
+      "label": "Murales, hornacinas y detalles",
+      "default": true
+    },
+    {
+      "id": "reference",
+      "label": "Escala humana",
+      "default": true
+    }
+  ],
   "sources": [
     {
       "label": "Ministerio de Cultura — Santuario Arqueológico de Pachacamac",
@@ -35,8 +203,17 @@
     {
       "label": "Eeckhout — Diseño arquitectónico y formas de poder en Pachacamac, REAA (UCM)",
       "url": "https://revistas.ucm.es/index.php/REAA/article/download/REAA0303110017A/23584/24745"
+    },
+    {
+      "label": "Ministerio de Cultura — Conservación del Templo del Sol",
+      "url": "https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol"
     }
   ],
-  "disclaimer": "Ficha documental en investigación. No hay modelo 3D publicado. La función de las pirámides con rampa, la población, los detalles del rito oracular, los colores originales del Templo Pintado y los límites entre períodos son discutidos o interpretativos; las coordenadas son aproximadas.",
-  "credits": "Ficha documental: Ministerio de Cultura (Santuario y Museo Pachacamac), revista Chungara y Revista Española de Antropología Americana. Texto propio; no se copian imágenes oficiales."
+  "disclaimer": "Preview v0.1 del núcleo monumental; no representa las ~500 ha del santuario. Reconstrucción artística, no un levantamiento. Las posiciones relativas de los edificios, la Plaza de los Peregrinos, el Acllawasi, el trazado de las murallas y calles, la planta tipo de la pirámide con rampa y la forma del promontorio son aproximadas o inferidas. Los murales del Templo Pintado son motivos propios, no la iconografía real; los colores originales son interpretativos. Las pirámides esquemáticas no corresponden a edificios concretos. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura (Santuario y Museo Pachacamac), Eeckhout (REAA 2003), Franco y Paredes, Chungara. Sin imágenes oficiales ni texturas de IA.",
+  "lighting": {
+    "fill": 0.42,
+    "hemiIntensity": 0.26,
+    "envIntensity": 0.7
+  }
 }

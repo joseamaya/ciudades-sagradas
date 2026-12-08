@@ -2,7 +2,7 @@
 
 Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antiguo. Reconstrucciones 3D en tiempo real, fichas educativas y fuentes públicas.
 
-**Estado:** atlas en **preview público**. Caral Remaster v2 es la referencia técnica y su contenido está cerrado como ciudad representativa. Chavín, Aypate, Narihualá, Chan Chan, Wari y Huacas de Moche son previews navegables con distinto nivel de cierre. Ninguna ciudad se presenta como reconstrucción arqueológica final.
+**Estado:** atlas en **preview público**. Caral Remaster v2 es la referencia técnica y su contenido está cerrado como ciudad representativa. Chavín, Aypate, Narihualá, Chan Chan, Wari, Huacas de Moche y Pachacamac son previews navegables con distinto nivel de cierre. Ninguna ciudad se presenta como reconstrucción arqueológica final.
 
 <!-- metrics:readme-status:start -->
 | Ciudad | Cultura / período | Disponibilidad | Madurez | Evidencia | QA |
@@ -14,7 +14,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
-| Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `research` | `research` | Ficha documental | No aplica |
+| Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
 | Kuélap | Cultura Chachapoya · 600–1570 d. C. | `research` | `research` | Ficha documental | No aplica |
 <!-- metrics:readme-status:end -->
 
@@ -122,7 +122,8 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Chan Chan:** preview v0.1 de Nik An; LOD0/LOD1, seis paradas, plaza, audiencias, depósitos y reservorio. No representa las nueve ciudadelas; QA de hardware pendiente.
 - **Wari:** preview v0.1 del núcleo monumental; templos en D, Capillapata, Monqachayoc y Cheqo Huasi. No representa las 2.000 ha; QA de hardware pendiente.
 - **Huacas de Moche:** preview v0.1 de la fachada norte escalonada de la Huaca de la Luna con frisos propios, plaza, patio superior, un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. QA de hardware pendiente.
-- **Pachacamac y Kuélap:** fichas documentales en investigación, sin modelo 3D. Cada una tiene dossier de fuentes y un alcance recomendado para un futuro preview.
+- **Pachacamac:** preview v0.1 del núcleo monumental: Templo del Sol frente al mar, Templo Viejo, Templo Pintado con murales propios, Plaza de los Peregrinos, Acllawasi y una pirámide con rampa. Posiciones relativas inferidas; QA de hardware pendiente.
+- **Kuélap:** ficha documental en investigación, sin modelo 3D, con dossier de fuentes y un alcance recomendado para un futuro preview.
 
 Los dossieres de fuentes están en [`docs/fuentes/`](./docs/fuentes/). El estado detallado, el setup y el pipeline Blender están en [`docs/estado.md`](./docs/estado.md), [`docs/setup.md`](./docs/setup.md) y [`docs/pipeline-blender.md`](./docs/pipeline-blender.md).
 
@@ -185,6 +186,7 @@ El repo incluye un workflow de GitHub Pages en `.github/workflows/pages.yml`. Pa
 5. **Chan Chan:** preview v0.1 de Nik An construido; QA móvil/1080p y ampliación a otras ciudadelas pendientes.
 6. **Wari:** preview v0.1 del núcleo monumental construido; QA móvil/1080p y barrios periféricos pendientes.
 7. **Huacas de Moche:** preview v0.1 construido; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol ni la iconografía real de los frisos.
-8. **QA de hardware:** cerrar #71 antes de declarar cualquier ciudad `released`.
+8. **Pachacamac:** preview v0.1 construido; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
+9. **QA de hardware:** cerrar #71 antes de declarar cualquier ciudad `released`.
 
 Release web de Caral: [`docs/remaster/caral/release-v2.md`](./docs/remaster/caral/release-v2.md).

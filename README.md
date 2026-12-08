@@ -10,7 +10,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Caral | Civilización Caral · 3000–1800 a. C. | `available` | `released` · v2 | Mixta | Excepción P2 aceptada |
 | Chavín de Huántar | Cultura Chavín · 1500–550 a. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Chan Chan | Reino Chimú · Siglos IX–XV d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
-| Wari | Cultura Wari · 600–1100 d. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
+| Wari | Cultura Wari · 600–1100 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
 | Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
@@ -120,7 +120,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Aypate:** preview v0.4 con layout y escala contrastados con el plano de 2013. No se reabren dimensiones; quedan cotas finas y QA móvil/1080p.
 - **Narihualá:** preview interpretativo v0.2. Montículo este y capilla desde SIGRID 2018; oeste, plaza y accesos inferidos. No es un plano arqueológico; quedan plano de sectores y QA móvil/1080p.
 - **Chan Chan:** preview v0.2 de Nik An; LOD0/LOD1, seis paradas, doble muralla, plaza y corredor con frisos de peces, aves y olas, audiencias con frisos de red, depósitos y reservorio. No representa las nueve ciudadelas; QA de hardware pendiente.
-- **Wari:** preview v0.1 del núcleo monumental; templos en D, Capillapata, Monqachayoc y Cheqo Huasi. No representa las 2.000 ha; QA de hardware pendiente.
+- **Wari:** preview v0.2 del núcleo monumental; templo en D, plaza con patio hundido, conjuntos de patios, Capillapata, Monqachayoc, Cheqo Huasi y terrazas asentados sobre el terreno. No representa las 2.000 ha; QA de hardware pendiente.
 - **Huacas de Moche:** preview v0.1 de la fachada norte escalonada de la Huaca de la Luna con frisos propios, plaza, patio superior, un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. QA de hardware pendiente.
 - **Pachacamac:** preview v0.1 del núcleo monumental: Templo del Sol frente al mar, Templo Viejo, Templo Pintado con murales propios, Plaza de los Peregrinos, Acllawasi y una pirámide con rampa. Posiciones relativas inferidas; QA de hardware pendiente.
 - **Kuélap:** preview v0.1 de la plataforma amurallada: muralla de hasta 20 m, tres accesos en embudo, casas circulares con frisos de rombos y zigzag, Pueblo Alto, Torreón y Tintero. Contorno, accesos y casas inferidos; se muestra la muralla completa, sin el colapso de 2022. QA de hardware pendiente.
@@ -184,7 +184,7 @@ El repo incluye un workflow de GitHub Pages en `.github/workflows/pages.yml`. Pa
 3. **Aypate:** QA de hardware y cotas finas; no reabrir el layout de la v0.4.
 4. **Narihualá:** plano arqueológico de sectores y cotas finas; mantener el carácter interpretativo.
 5. **Chan Chan:** preview v0.2 de Nik An construido; QA móvil/1080p y ampliación a otras ciudadelas pendientes.
-6. **Wari:** preview v0.1 del núcleo monumental construido; QA móvil/1080p y barrios periféricos pendientes.
+6. **Wari:** preview v0.2 del núcleo monumental construido; QA móvil/1080p y barrios periféricos pendientes.
 7. **Huacas de Moche:** preview v0.1 construido; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol ni la iconografía real de los frisos.
 8. **Pachacamac:** preview v0.1 construido; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
 9. **Kuélap:** preview v0.1 construido; ajustar contorno y accesos con una planimetría publicada y QA móvil/1080p.

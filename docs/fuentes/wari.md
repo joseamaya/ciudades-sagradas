@@ -1,12 +1,21 @@
 # Wari — dossier de fuentes
 
-**Estado:** preview web v0.1 del núcleo monumental; `available`, `maturity: preview`, `qa: partial`. La ficha documental se conserva como base de evidencia.
+**Estado:** preview web v0.2 del núcleo monumental; `available`, `maturity: preview`, `qa: partial`. La ficha documental se conserva como base de evidencia.
 **Fecha de consulta de fuentes:** 24 de octubre de 2026.
-**Actualizado:** 4 de noviembre de 2026.
+**Actualizado:** 8 de diciembre de 2026.
 
 ## Alcance del piloto
 
 El piloto solo-datos del 31 de octubre de 2026 validó la ficha sin geometría. Se conserva como base de evidencia. El 4 de noviembre de 2026 se inició el preview 3D del **núcleo monumental**, no de las 2.000 ha del sitio. Ver [`docs/remaster/wari/`](../remaster/wari/README.md).
+
+## Preview 3D v0.2 — núcleo monumental
+
+- Fuente: `blender/wari/wari_highpoly_v0.2.blend` (`scripts/wari/build_wari_highpoly_v0_2.py`).
+- LOD0: 173.494 tris / 1.700.908 B; LOD1: 63.275 tris / 1.060.420 B; 15/14 draw calls.
+- Todos los sectores asentados sobre el terreno; muros de pirca con derrumbe; enlucido blanco y banda roja solo en caras interiores.
+- Plaza con patio hundido y conjuntos de patios con galerías: inferidos. Templo en D con nichos y altar; Capillapata con muros transversales; Monqachayoc como recinto hundido con mausoleo de losas (profundidad interpretativa); Cheqo Huasi con galerías de dos niveles.
+- Barrios: 34 recintos de pirca inferidos, no un plano.
+- Sin imágenes oficiales ni texturas de IA.
 
 ## Preview 3D v0.1 — núcleo monumental
 

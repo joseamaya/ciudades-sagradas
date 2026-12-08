@@ -30,7 +30,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` |
 | Huacas de Moche | `available` | `preview` · v0.1 | Mixta | `partial` |
 | Pachacamac | `available` | `preview` · v0.1 | Mixta | `partial` |
-| Kuélap | `research` | `research` | No aplica | No aplica |
+| Kuélap | `available` | `preview` · v0.1 | Mixta | `partial` |
 <!-- metrics:estado-status:end -->
 
 ## Hecho
@@ -74,6 +74,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - Sin WebGL 2, la ficha lo explica (“<Ciudad> necesita WebGL 2”) y no descarga el visor: la ficha, el recorrido y el regreso al atlas siguen disponibles. Cubierto por `tests/qa/no-webgl.spec.js`.
 - **Huacas de Moche** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop headless. Fachada norte del Templo Viejo con frisos procedurales propios, plaza, patio superior, núcleo urbano y Huaca del Sol conservada, sin reconstruir el volumen perdido. El atlas queda con nueve ciudades, siete con modelo. Informe en [`remaster/huacas-de-moche/`](./remaster/huacas-de-moche/README.md).
 - **Pachacamac** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): núcleo monumental con Templo del Sol, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi, murallas y una pirámide con rampa; seis paradas, cuatro capas, LOD0/LOD1 y QA desktop headless. Posiciones relativas inferidas. El atlas queda con nueve ciudades, ocho con modelo. Informe en [`remaster/pachacamac/`](./remaster/pachacamac/README.md).
+- **Kuélap** pasa de ficha a preview 3D v0.1 (8 de diciembre de 2026): plataforma amurallada con muralla, tres accesos en embudo, Pueblo Bajo con casas circulares y frisos, Pueblo Alto, Torreón y Tintero; seis paradas, cuatro capas, LOD0/LOD1 y QA desktop headless. Contorno, accesos y casas inferidos; muralla completa, sin el colapso de 2022. Las nueve ciudades del atlas tienen modelo. Informe en [`remaster/kuelap/`](./remaster/kuelap/README.md).
 - Tarjetas para compartir: `index.html` declara Open Graph y Twitter (`summary_large_image`) con la portada de Caral y URL canónica de GitHub Pages. Las rutas `#/ciudad/...` comparten la misma tarjeta porque los rastreadores ignoran el hash.
 - CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly corre dos jobs en paralelo: Chromium desktop + mobile (~55 min) y Firefox (~8 min). Firefox corre bajo Xvfb con WebGL por software (Mesa llvmpipe), así que desde el 6 de diciembre de 2026 ejecuta las pruebas del visor 3D en lugar de saltarlas; `QA_REQUIRE_WEBGL=1` hace fallar cualquier prueba que se quede sin WebGL. `cities.spec.js` emula movimiento reducido para que los vuelos de cámara sobre LOD0 en SwiftShader no agoten el tiempo de los clics.
 
@@ -106,6 +107,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 | 6 | hash |
 | Huacas de Moche | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 20 / 17 | 6 | hash |
 | Pachacamac | 169.300 / 2.111.096 B | 51.552 / 807.324 B | 23 / 22 | 6 | hash |
+| Kuélap | 180.764 / 1.265.952 B | 71.005 / 745.172 B | 13 / 12 | 6 | hash |
 <!-- metrics:estado-metricas:end -->
 
 - Tablas y cifras: `npm run docs:metrics` genera `docs/metricas.json` desde `index.json`, `city.json`, los GLB y los informes QA. No editar las tablas a mano.
@@ -149,7 +151,8 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 7. **Wari:** preview v0.1 del núcleo monumental construido; QA de hardware pendiente. No se amplía a los barrios periféricos ni a las 2.000 ha.
 8. **Huacas de Moche:** preview v0.1 construido; QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
 9. **Pachacamac:** preview v0.1 construido; refinar posiciones con el levantamiento con dron de 2020; QA de hardware pendiente.
-10. **Kiosco y narración:** congelados hasta cerrar QA de hardware.
+10. **Kuélap:** preview v0.1 construido; ajustar contorno y accesos con una planimetría publicada; QA de hardware pendiente.
+11. **Kiosco y narración:** congelados hasta cerrar QA de hardware.
 
 ### Decisión sobre Chan Chan y Wari 3D (actualizada el 4 de noviembre de 2026)
 

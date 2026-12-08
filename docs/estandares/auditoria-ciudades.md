@@ -18,7 +18,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | **Wari** | `available` | `preview` · v0.2 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
 | **Huacas de Moche** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. Posiciones de OpenStreetMap (aproximadas). |
 | **Pachacamac** | `available` | `preview` · v0.2 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Posiciones relativas inferidas; refinar con el levantamiento de 2020. |
-| **Kuélap** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y casas inferidos; muralla completa sin el colapso de 2022. |
+| **Kuélap** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y muro del Pueblo Alto según OpenStreetMap (aproximados); casas en su mayoría inferidas; muralla completa sin el colapso de 2022. |
 
 ## Métricas y condiciones
 
@@ -33,7 +33,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
 | Huacas de Moche | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Pachacamac | 211.840 / 2.973.316 B | 64.192 / 1.218.884 B | 378,7 / 154,7 MB VRAM estimada | hash | `npm run validate` + QA |
-| Kuélap | 180.764 / 1.265.952 B | 71.005 / 745.172 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
+| Kuélap | 205.840 / 1.486.608 B | 75.690 / 817.156 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 <!-- metrics:auditoria-metricas:end -->
 
 - Triángulos, bytes y tablas: `npm run docs:metrics` genera `docs/metricas.json` desde los GLB y los informes QA. No editar las tablas a mano.
@@ -64,7 +64,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 7. **Wari:** preview v0.2 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
 8. **Huacas de Moche:** preview v0.2 construido, con posiciones de OpenStreetMap; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
 9. **Pachacamac:** preview v0.2 construido, con posiciones de OpenStreetMap; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
-10. **Kuélap:** preview v0.1 construido; ajustar contorno y accesos con una planimetría publicada y QA móvil/1080p.
+10. **Kuélap:** preview v0.2 construido, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
 
 ## Criterio de actualización
 

@@ -1,6 +1,6 @@
 # Kuélap — dossier de fuentes
 
-**Estado:** preview 3D v0.1 desde el 8 de diciembre de 2026 (`available`, `preview`); ver `docs/remaster/kuelap/`.
+**Estado:** preview 3D v0.2 desde el 8 de diciembre de 2026 (v0.1 el mismo día; `available`, `preview`); ver `docs/remaster/kuelap/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -11,7 +11,7 @@
 | Cultura | Chachapoya | documentado |
 | Período | Inicio de la construcción c. 600 d. C. (Ministerio de Cultura); obra principal c. 900–1100 d. C. y abandono c. 1570 (fuente secundaria) | fases discutidas |
 | Ubicación | Distrito de Tingo, provincia de Luya, región Amazonas | documentado |
-| Coordenadas | −6,4263, −77,9271 | aproximadas (fuente secundaria) |
+| Coordenadas | −6,4177, −77,9238 (centroide del contorno de la muralla en OpenStreetMap); la fuente secundaria daba −6,4263, −77,9271, a ~1 km | aproximadas |
 | Altitud | c. 3000 m s. n. m., sobre una cresta caliza | aproximada (fuente secundaria) |
 | Muralla | ~600 m de largo y hasta 20 m de alto (Ministerio); 584 × 110 m con muros de 10–20 m (fuente secundaria) | documentado con variación |
 | Extensión | Complejo ~136 ha; zona intangible declarada ~450 ha | documentado |
@@ -55,6 +55,7 @@
 4. DDC Amazonas — [protocolo de uso social](https://kuelap.cultura.pe/data/documentos/protocolo.pdf).
 5. El Peruano — [emergencia preventiva ante El Niño (noviembre de 2026)](https://elperuano.pe/noticia/309893-declaran-en-emergencia-el-complejo-arqueologico-kuelap-para-fortalecer-su-proteccion-ante-el-nino).
 6. Valqui Culqui et al. — [artículo en *Indiana* (IAI)](https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993) sobre el topónimo y el debate defensivo.
+7. OpenStreetMap — [muralla, muro del Pueblo Alto, accesos, Torreón, Templo Mayor y casas circulares](https://www.openstreetmap.org/#map=17/-6.4177/-77.9238) (© colaboradores de OpenStreetMap, ODbL; consulta Overpass del 8 de diciembre de 2026). Contornos y marcadores aproximados, no planimetría.
 
 Fuentes secundarias de apoyo (coordenadas, altitud, medidas 584 × 110 m, recuento de estructuras): Wikipedia; Andina (reapertura de 2022 y muro sur de 2026). La página de la UNESCO devolvió 403 durante la consulta.
 
@@ -65,3 +66,7 @@ Medidas añadidas para el preview v0.1: Tintero como cono truncado invertido de 
 ## Recomendación previa al preview 3D
 
 Alcance recomendado: plataforma principal con la muralla, un acceso en embudo, Pueblo Alto, el Tintero y un grupo de casas circulares con frisos. Los techos cónicos se marcarían como inferidos o se omitirían. El estado de conservación del muro sur cambia en 2022–2026; documentar qué estado se representa.
+
+## Preview v0.2: contorno y posiciones
+
+Desde la v0.2, la escena sigue en OpenStreetMap el contorno de la muralla, el muro interior que delimita el Pueblo Alto, los muros de los corredores de acceso (dos al este, uno al oeste), el Torreón, el Templo Mayor (Tintero), 19 casas circulares y una cumbre a ~1 km al norte. El contorno mide ~584 m de norte a sur, como la cifra publicada. Los datos son coherentes con la descripción del sitio (Torreón al norte, Tintero al sur, accesos en los lados largos), pero no sustituyen una planimetría publicada. Las coordenadas de la ficha pasan al centroide del contorno OSM.

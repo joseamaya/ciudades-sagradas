@@ -6,17 +6,17 @@
   "period": "600–1570 d. C.",
   "region": "Tingo, Luya, Amazonas",
   "coordinates": {
-    "lat": -6.4263,
-    "lon": -77.9271
+    "lat": -6.4177,
+    "lon": -77.9238
   },
   "elevation": "c. 3000 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.1",
+  "version": "v0.2",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#7d8f6a",
-  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Este preview muestra la plataforma amurallada de unos 600 m de largo y hasta 20 m de alto, sus tres accesos en embudo, el Pueblo Bajo con casas circulares y frisos de rombos y zigzag, el Pueblo Alto con el Torreón y el Tintero al sur.",
+  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Este preview v0.2 sigue el contorno de la muralla, el muro del Pueblo Alto y los accesos según OpenStreetMap: una plataforma amurallada de unos 584 m de largo y hasta 20 m de alto, con tres accesos en embudo, el Pueblo Bajo con casas circulares y frisos de rombos y zigzag, el Pueblo Alto con el Torreón al norte y el Tintero al sur.",
   "model": "cities/kuelap/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -39,71 +39,71 @@
   "maxDistance": 80,
   "camera": {
     "position": [
-      10.8,
-      2.85,
-      9.0
+      9.9,
+      2.7,
+      9.9
     ],
     "target": [
       0.0,
       -0.24,
-      0.9
+      1.2
     ],
-    "fov": 32,
+    "fov": 37,
     "far": 260
   },
   "tour": [
     {
       "title": "Ciudad sobre la cresta",
-      "text": "Kuélap ocupa la cresta caliza de un cerro sobre el valle del Utcubamba, a unos 3000 m de altitud. La plataforma amurallada mide unos 584 × 110 m y se alarga de norte a sur siguiendo el filo. La ubicación, la altitud y las medidas son documentadas; la forma exacta del cerro y de la plataforma es inferida.",
+      "text": "Kuélap ocupa la cresta caliza de un cerro sobre el valle del Utcubamba, a unos 3000 m de altitud. La plataforma amurallada mide unos 584 × 110 m y se alarga de norte a sur siguiendo el filo, con un ensanche al oeste y la punta norte. La ubicación, la altitud y las medidas son documentadas; el contorno sigue OpenStreetMap y la forma del cerro, con la cumbre al norte, es esquemática.",
       "evidence": "documented",
       "camera": {
         "position": [
-          5.1,
-          -1.14,
-          5.1
+          7.8,
+          4.5,
+          12.6
         ],
         "target": [
-          0.9,
-          -0.18,
-          1.2
+          0.3,
+          -0.3,
+          0.0
         ],
-        "fov": 32
+        "fov": 37
       }
     },
     {
       "title": "Accesos en embudo",
-      "text": "Se entra por tres pasajes, dos en el lado este y uno en el oeste. Cada uno sube entre muros altos y se estrecha hasta dejar pasar a una sola persona. La existencia, el número y el estrechamiento son documentados; el trazado y las medidas de los corredores de la escena son inferidos.",
+      "text": "Se entra por tres pasajes, dos en el lado este y uno en el oeste. Cada uno sube entre muros altos y se estrecha hasta dejar pasar a una sola persona. La existencia, el número y el estrechamiento son documentados; la posición de los corredores sigue OpenStreetMap, y su ancho y su pendiente son inferidos.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          2.15,
-          -0.5,
-          3.06
+          2.97,
+          -0.59,
+          4.52
         ],
         "target": [
-          1.37,
-          -0.2,
-          2.22
+          1.95,
+          -0.3,
+          4.34
         ],
-        "fov": 34
+        "fov": 37
       }
     },
     {
       "title": "Pueblo Bajo y casas circulares",
-      "text": "Dentro de la muralla hay unas 420 estructuras circulares; otras cuentas dan más de 400 o de 550. La escena muestra unas 200 como muros bajos. La casa con techo cónico es una hipótesis basada en las réplicas del sitio: los techos originales no se conservan.",
+      "text": "Dentro de la muralla hay unas 420 estructuras circulares; otras cuentas dan más de 400 o de 550. La escena muestra unas 210 como muros bajos: 19 en las posiciones de OpenStreetMap, casi todas al sur, y el resto inferidas. La casa con techo cónico es una hipótesis basada en las réplicas del sitio: los techos originales no se conservan.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          -0.39,
+          0.33,
           0.66,
-          5.1
+          6.0
         ],
         "target": [
-          -0.17,
+          -0.02,
           0.24,
-          2.4
+          3.0
         ],
-        "fov": 36
+        "fov": 31
       }
     },
     {
@@ -112,34 +112,34 @@
       "evidence": "interpretive",
       "camera": {
         "position": [
-          0.45,
+          0.67,
           0.31,
-          1.27
+          1.68
         ],
         "target": [
-          0.21,
+          0.43,
           0.29,
-          0.84
+          1.24
         ],
-        "fov": 38
+        "fov": 33
       }
     },
     {
       "title": "Pueblo Alto y Torreón",
-      "text": "Al norte, el Pueblo Alto queda sobre un nivel más alto, separado del resto por un muro propio de unos 11,5 m. En el extremo norte se alza el Torreón, de unos 7 m de alto. Ambos son documentados; su planta, el desnivel y la escalinata de la escena son inferidos. La función defensiva del Torreón es interpretativa.",
+      "text": "Al norte, el Pueblo Alto queda sobre un nivel más alto, separado del resto por un muro propio de unos 11,5 m. En el extremo norte se alza el Torreón, de unos 7 m de alto. Ambos son documentados; el trazado del muro y la posición del Torreón siguen OpenStreetMap, y el desnivel y la escalinata de la escena son inferidos. La función defensiva del Torreón es interpretativa.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          1.03,
+          0.57,
           1.29,
-          -3.3
+          -1.8
         ],
         "target": [
-          0.21,
+          1.02,
           0.57,
-          -6.96
+          -6.78
         ],
-        "fov": 36
+        "fov": 33
       }
     },
     {
@@ -148,16 +148,16 @@
       "evidence": "documented",
       "camera": {
         "position": [
-          0.43,
+          -0.07,
           0.53,
-          6.45
+          6.68
         ],
         "target": [
-          -0.23,
+          -0.73,
           0.32,
-          7.05
+          7.28
         ],
-        "fov": 36
+        "fov": 30
       }
     }
   ],
@@ -207,10 +207,14 @@
     {
       "label": "Revista Indiana (IAI) — topónimo y función de Kuélap (acceso abierto)",
       "url": "https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993"
+    },
+    {
+      "label": "OpenStreetMap — muralla, muro del Pueblo Alto, accesos, Torreón, Tintero y casas circulares (ODbL, consulta 8 dic 2026)",
+      "url": "https://www.openstreetmap.org/#map=17/-6.4177/-77.9238"
     }
   ],
-  "disclaimer": "Preview v0.1 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la plataforma, el trazado de los accesos, el límite del Pueblo Alto, la posición y el diámetro de cada casa y la forma del cerro son inferidos. El número de casas es menor que el real. Los frisos son dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura y DDC Amazonas, El Peruano, revista Indiana (IAI) y Andina. Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.2 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la muralla, el muro del Pueblo Alto, los accesos, el Torreón, el Tintero y 19 casas siguen OpenStreetMap, con posiciones aproximadas. El desnivel del Pueblo Alto, la altura de los muros, el ancho y la pendiente de los corredores, las demás casas y la forma del cerro son inferidos. El número de casas es menor que el real. Los frisos son dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura y DDC Amazonas, El Peruano, revista Indiana (IAI) y Andina. Contorno y posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

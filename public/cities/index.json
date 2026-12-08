@@ -108,6 +108,24 @@
     "monogram": "N"
   },
   {
+    "id": "huacas-de-moche",
+    "name": "Huacas de Moche",
+    "subtitle": "Capital ceremonial de los moche",
+    "culture": "Cultura Moche",
+    "period": "100–850 d. C.",
+    "yearsAgo": 1900,
+    "region": "Valle de Moche, Trujillo, La Libertad",
+    "availability": "available",
+    "maturity": "preview",
+    "evidence": "mixed",
+    "qa": "partial",
+    "accent": "#b5523b",
+    "thumb": "cities/huacas-de-moche/hero.jpg",
+    "summary": "Al pie de Cerro Blanco, la Huaca de la Luna y la Huaca del Sol enmarcan un núcleo urbano de talleres, viviendas y plazas. Preview de la fachada norte escalonada con frisos, la plaza, el patio superior y la Huaca del Sol conservada.",
+    "monogram": "M",
+    "version": "v0.1"
+  },
+  {
     "id": "pachacamac",
     "name": "Pachacamac",
     "subtitle": "El oráculo de la costa central",
@@ -138,21 +156,5 @@
     "accent": "#7d8f6a",
     "summary": "Asentamiento chachapoya sobre una cresta caliza del Utcubamba, a unos 3000 m. Una muralla de hasta 20 m rodea cientos de recintos circulares a los que se entra por pasajes en embudo. Ficha documental.",
     "monogram": "K"
-  },
-  {
-    "id": "huacas-de-moche",
-    "name": "Huacas de Moche",
-    "subtitle": "Capital ceremonial de los moche",
-    "culture": "Cultura Moche",
-    "period": "100–850 d. C.",
-    "yearsAgo": 1900,
-    "region": "Valle de Moche, Trujillo, La Libertad",
-    "availability": "research",
-    "maturity": "research",
-    "evidence": "not-applicable",
-    "qa": "not-applicable",
-    "accent": "#b5523b",
-    "summary": "Al pie de Cerro Blanco, la Huaca del Sol y la Huaca de la Luna enmarcan un núcleo urbano de talleres, viviendas y plazas. La Luna conserva templos superpuestos con relieves policromos. Ficha documental.",
-    "monogram": "M"
   }
 ]

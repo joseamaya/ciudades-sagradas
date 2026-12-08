@@ -28,9 +28,9 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 | Wari | `available` | `preview` · v0.1 | Mixta | `partial` |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` |
+| Huacas de Moche | `available` | `preview` · v0.1 | Mixta | `partial` |
 | Pachacamac | `research` | `research` | No aplica | No aplica |
 | Kuélap | `research` | `research` | No aplica | No aplica |
-| Huacas de Moche | `research` | `research` | No aplica | No aplica |
 <!-- metrics:estado-status:end -->
 
 ## Hecho
@@ -72,6 +72,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - El visor 3D se carga bajo demanda: el catálogo no descarga Three.js/CityViewer.
 - El 7 de diciembre de 2026 se añaden tres **fichas documentales en investigación**, sin modelo 3D: Pachacamac, Kuélap y Huacas de Moche. Cada una tiene dossier en `docs/fuentes/` con datos marcados como documentados, inferidos o interpretativos, fuentes https verificadas y un alcance recomendado para un futuro preview. El atlas pasa a nueve ciudades, seis con modelo.
 - Sin WebGL 2, la ficha lo explica (“<Ciudad> necesita WebGL 2”) y no descarga el visor: la ficha, el recorrido y el regreso al atlas siguen disponibles. Cubierto por `tests/qa/no-webgl.spec.js`.
+- **Huacas de Moche** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop headless. Fachada norte del Templo Viejo con frisos procedurales propios, plaza, patio superior, núcleo urbano y Huaca del Sol conservada, sin reconstruir el volumen perdido. El atlas queda con nueve ciudades, siete con modelo. Informe en [`remaster/huacas-de-moche/`](./remaster/huacas-de-moche/README.md).
 - Tarjetas para compartir: `index.html` declara Open Graph y Twitter (`summary_large_image`) con la portada de Caral y URL canónica de GitHub Pages. Las rutas `#/ciudad/...` comparten la misma tarjeta porque los rastreadores ignoran el hash.
 - CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly corre dos jobs en paralelo: Chromium desktop + mobile (~55 min) y Firefox (~8 min). Firefox corre bajo Xvfb con WebGL por software (Mesa llvmpipe), así que desde el 6 de diciembre de 2026 ejecuta las pruebas del visor 3D en lugar de saltarlas; `QA_REQUIRE_WEBGL=1` hace fallar cualquier prueba que se quede sin WebGL. `cities.spec.js` emula movimiento reducido para que los vuelos de cámara sobre LOD0 en SwiftShader no agoten el tiempo de los clics.
 
@@ -102,6 +103,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 | Wari | 158.216 / 1.794.588 B | 26.224 / 677.480 B | 15 / 13 | 6 | hash |
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 | 6 | hash |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 | 6 | hash |
+| Huacas de Moche | 171.450 / 2.251.244 B | 50.988 / 567.820 B | 20 / 17 | 6 | hash |
 <!-- metrics:estado-metricas:end -->
 
 - Tablas y cifras: `npm run docs:metrics` genera `docs/metricas.json` desde `index.json`, `city.json`, los GLB y los informes QA. No editar las tablas a mano.
@@ -143,7 +145,8 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda del 4 de noviembre de 2026: sin plano público; la RVM solo aprueba el plano perimétrico y las fuentes discrepan entre 3, 4 y 8 sectores. Mantener el preview interpretativo y no etiquetar sectores; siguiente paso, solicitar el expediente técnico.
 6. **Chan Chan:** preview v0.1 de Nik An construido; QA de hardware pendiente. No se amplía a las nueve ciudadelas.
 7. **Wari:** preview v0.1 del núcleo monumental construido; QA de hardware pendiente. No se amplía a los barrios periféricos ni a las 2.000 ha.
-8. **Kiosco y narración:** congelados hasta cerrar QA de hardware.
+8. **Huacas de Moche:** preview v0.1 construido; QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
+9. **Kiosco y narración:** congelados hasta cerrar QA de hardware.
 
 ### Decisión sobre Chan Chan y Wari 3D (actualizada el 4 de noviembre de 2026)
 

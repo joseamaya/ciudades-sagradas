@@ -1,6 +1,6 @@
 # Huacas de Moche — dossier de fuentes
 
-**Estado:** ficha en investigación; `availability: research`, `maturity: research`. Sin modelo 3D.
+**Estado:** preview 3D v0.1 desde el 7 de diciembre de 2026 (`available`, `preview`); ver `docs/remaster/huacas-de-moche/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -57,6 +57,6 @@
 
 Fuente secundaria de apoyo (coordenadas, cifras alternativas de la Huaca del Sol, marcas de adoberos): Wikipedia. Descartadas: worldhistory.org (403) y World Monuments Fund (404).
 
-## Para un futuro preview 3D
+## Alcance del preview 3D
 
-Alcance recomendado: Huaca de la Luna (Templo Viejo con su fachada norte escalonada y la plaza), un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. Los relieves policromos son la zona hero; requieren texturas propias o procedurales, nunca fotografías oficiales.
+Alcance aplicado en el preview v0.1: Huaca de la Luna (Templo Viejo con su fachada norte escalonada y la plaza), un tramo del núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. Los relieves policromos son la zona hero; requieren texturas propias o procedurales, nunca fotografías oficiales.

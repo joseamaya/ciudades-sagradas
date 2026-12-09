@@ -148,7 +148,7 @@
       "period": "600–1100 d. C.",
       "availability": "available",
       "maturity": "preview",
-      "version": "v0.2",
+      "version": "v0.3",
       "evidence": "mixed",
       "qa": "partial",
       "stops": 6,
@@ -156,31 +156,31 @@
       "models": {
         "0": {
           "path": "cities/wari/model_lod0.glb",
-          "triangles": 173494,
-          "bytes": 1700908,
+          "triangles": 153516,
+          "bytes": 1754036,
           "images": 19,
           "materials": 13,
           "primitives": 19,
-          "sha256": "521051f001385ee7a92ea8116b5eae719934e56f96c64ac47f52eab68efb2ca9",
-          "calls": 15,
+          "sha256": "91e637e91aff86ed705bc15047aaa7ddbd58d36238a28caa2058c1e8bf8b335b",
+          "calls": 17,
           "textureMB": 181.3,
-          "textureSource": "docs/qa/resultados/wari-v02-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod0.json",
-          "qaSource": "docs/qa/resultados/wari-v02-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod0.json",
-          "qaGeneratedAt": "2026-12-08T16:35:24.023Z"
+          "textureSource": "docs/qa/resultados/wari-v03-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/wari-v03-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-09T03:04:56.337Z"
         },
         "1": {
           "path": "cities/wari/model_lod1.glb",
-          "triangles": 63275,
-          "bytes": 1060420,
+          "triangles": 56474,
+          "bytes": 1070008,
           "images": 16,
           "materials": 12,
           "primitives": 15,
-          "sha256": "92f50bebc978d1d263d089b84912ff812ca1b15751e82e66b1823f7bb0b770d1",
-          "calls": 14,
+          "sha256": "5be23484ee8e5a1e1e875631f1fafbd23a17c5d44341f50a07cd4596d0bacf09",
+          "calls": 13,
           "textureMB": 85.3,
-          "textureSource": "docs/qa/resultados/wari-v02-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod1.json",
-          "qaSource": "docs/qa/resultados/wari-v02-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod1.json",
-          "qaGeneratedAt": "2026-12-08T16:35:31.520Z"
+          "textureSource": "docs/qa/resultados/wari-v03-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/wari-v03-desktop-2026-12-08/chromium-desktop-1080p_wari-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-09T03:05:03.020Z"
         }
       },
       "fallback": null

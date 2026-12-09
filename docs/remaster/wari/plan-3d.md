@@ -1,6 +1,6 @@
-# Wari — plan 3D v0.2
+# Wari — plan 3D v0.3
 
-Fecha: 4 de noviembre de 2026; v0.2 el 8 de diciembre de 2026.
+Fecha: 4 de noviembre de 2026; v0.2 y v0.3 el 8 de diciembre de 2026.
 Estado: **preview del núcleo monumental construido; QA de hardware pendiente**.
 Alcance: Vegachayoc Moqo, Capillapata, Monqachayoc y Cheqo Huasi; no las 2.000 ha del sitio.
 
@@ -60,6 +60,30 @@ blender --background --python scripts/wari/build_wari_highpoly_v0_2.py
 blender --background blender/wari/wari_highpoly_v0.2.blend \
   --python scripts/wari/build_wari_lod.py -- --lod 0 --out-blend blender/wari/wari_lod0.blend
 blender --background blender/wari/wari_highpoly_v0.2.blend \
+  --python scripts/wari/build_wari_lod.py -- --lod 1 --out-blend blender/wari/wari_lod1.blend
+blender --background blender/wari/wari_lod0.blend \
+  --python scripts/wari/export_wari_lod.py -- --out public/cities/wari/model_lod0.glb
+blender --background blender/wari/wari_lod1.blend \
+  --python scripts/wari/export_wari_lod.py -- --out public/cities/wari/model_lod1.glb --max-texture-size 1024
+```
+
+## v0.3 (8 de diciembre de 2026)
+
+Script: `scripts/wari/build_wari_highpoly_v0_3.py` (importa y reubica la v0.2), con `scripts/wari/osm_wari.py` (OpenStreetMap, ODbL, consulta Overpass del 8 de diciembre de 2026) y `scripts/wari/srtm_wari.json` (SRTM GL1 de 30 m, dominio público, vía OpenTopoData) → `blender/wari/wari_highpoly_v0.3.blend`. Marco: origen en −13,0600, −74,1995; +X este, +Y norte.
+
+- **Relieve real:** el terreno sigue SRTM (rejilla de 30 m en ±600 m y de 75 m hasta ±1,5 km): la meseta sube unos 60 m hacia el este y cae entre 100 y 170 m en quebradas al oeste y al norte. La v0.2 era una meseta inventada.
+- **Vegachayoc Moqo:** el templo en D se levanta sobre la estructura circular de OSM (way 377665706, ~10 m de radio), con el lado recto al norte y acceso único en su eje, como describen las fuentes; en la v0.2 estaba 140 m al oeste y miraba al este. La plataforma sigue siendo inferida.
+- **Monqachayoc:** el recinto hundido se abre junto al mausoleo que marca OSM. Otra estructura circular (way 377665707) se modela como un segundo templo en D erosionado y una tercera (way 944464389) como recinto circular bajo, ambos con forma inferida.
+- **Murallas:** cuatro murallas (`city_wall`) y dos muros de OSM como pirca de 9,5 y 3,4 m (alturas inferidas). OSM no indica a qué sector pertenecen.
+- **Áreas excavadas:** el contorno de las cubiertas modernas de protección (`building=roof`) se modela como muros bajos; las cubiertas no se modelan.
+- **Inferidos y reubicados:** plaza al oeste de Vegachayoc Moqo, grupos de patio dentro del gran recinto cercado del norte, terrazas al sur de Monqachayoc, Cheqo Huasi al este del núcleo (las fuentes consultadas no dan su posición) y 40 recintos de barrio en zonas de pendiente moderada sin estructuras mapeadas.
+- **Capillapata:** deja de modelarse como un tramo recto inventado; sus murallas de más de 8 m están documentadas, pero su posición no figura en las fuentes consultadas. La parada 4 pasa a «Las grandes murallas».
+
+```bash
+blender --background --python scripts/wari/build_wari_highpoly_v0_3.py
+blender --background blender/wari/wari_highpoly_v0.3.blend \
+  --python scripts/wari/build_wari_lod.py -- --lod 0 --out-blend blender/wari/wari_lod0.blend
+blender --background blender/wari/wari_highpoly_v0.3.blend \
   --python scripts/wari/build_wari_lod.py -- --lod 1 --out-blend blender/wari/wari_lod1.blend
 blender --background blender/wari/wari_lod0.blend \
   --python scripts/wari/export_wari_lod.py -- --out public/cities/wari/model_lod0.glb

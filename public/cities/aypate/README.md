@@ -1,12 +1,12 @@
 # Aypate — preview v0.4
 
 <!-- metrics:city:aypate:start -->
-**Estado canónico:** `available` · `preview` · v0.4 · evidencia mixta · QA `partial`.
+**Estado canónico:** `available` · `preview` · v0.5 · evidencia mixta · QA `partial`.
 
 | Modelo | Triángulos | Bytes | Imágenes | Draw calls |
 |---|---:|---:|---:|---:|
-| LOD0 | 209.560 | 2.139.720 | 15 | 15 |
-| LOD1 | 30.663 | 443.372 | 15 | 15 |
+| LOD0 | 219.160 | 2.114.528 | 15 | 17 |
+| LOD1 | 33.342 | 394.772 | 15 | 15 |
 <!-- metrics:city:aypate:end -->
 
 - Estado: **preview navegable**. `availability: "available"`, `maturity: "preview"`, `version: "v0.4"`, `evidence: "mixed"`, `qa: "partial"`.

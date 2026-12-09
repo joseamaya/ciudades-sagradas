@@ -12,7 +12,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 |---|---|---|---|---|---|---|
 | **Caral** | `available` | `released` · v2 | Mixta | `waived` (P2 Android) | **Técnico/visual sí; QA con excepción** | Desktop integrado 1600×900 completo: LOD0/LOD1, flags, offline, standalone y 10 min. Faltan 1080p y móvil. Cerrar o mantener `CARAL-ANDROID-GROUND-001`. |
 | **Chavín** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA móvil pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK a 60 fps; faltan 1080p y móvil. Dintel/escalera y licencia documentados en `decisiones.md`; kiosco comercial bloqueado por CC BY-NC-SA. |
-| **Aypate** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. |
+| **Aypate** | `available` | `preview` · v0.5 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. |
 | **Narihualá** | `available` | `preview` · v0.2 | Interpretativa | `partial` | **Parcial; interpretativo** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Plano de sectores bloqueado: sin fuente pública y sectorización 3/4/8 en conflicto. |
 | **Chan Chan** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An sobre su contorno de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Las ciudadelas vecinas son solo contornos de contexto. |
 | **Wari** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental sobre relieve SRTM y posiciones de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
@@ -29,7 +29,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Chavín de Huántar | 249.926 / 1.730.124 B | 42.422 / 741.056 B | 136 / 72 MB VRAM estimada | hash | `npm run validate` + QA |
 | Chan Chan | 201.426 / 2.493.324 B | 70.671 / 856.372 B | 250,7 / 74,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Wari | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 181,3 / 85,3 MB VRAM estimada | hash | `npm run validate` + QA |
-| Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
+| Aypate | 219.160 / 2.114.528 B | 33.342 / 394.772 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
 | Huacas de Moche | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Pachacamac | 211.840 / 2.973.316 B | 64.192 / 1.218.884 B | 378,7 / 154,7 MB VRAM estimada | hash | `npm run validate` + QA |
@@ -45,7 +45,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 
 - **Caral** es la referencia técnica y de cierre. Cumple el estándar con una excepción P2 aceptada; su contenido no se reabre.
 - **Chavín** cumple calidad visual y técnica para preview, pero su QA de hardware sigue abierta y el Lanzón tiene licencia CC BY-NC-SA.
-- **Aypate** cumple el gate visual/técnico con el layout y la escala de la v0.4; el desktop integrado 1600×900 ya pasó LOD0/LOD1. Faltan QA móvil/1080p. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. No se reabre geometría.
+- **Aypate** cumple el gate visual/técnico con el layout y la escala de la v0.4, que la v0.5 conserva sobre un entorno con relieve SRTM; el desktop integrado 1600×900 ya pasó LOD0/LOD1. Faltan QA móvil/1080p. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. No se reabre geometría.
 - **Narihualá** es un preview interpretativo; el desktop integrado 1600×900 ya pasó LOD0/LOD1. No se eleva artificialmente al nivel de Caral ni se inventan sectores, rampas o alturas.
 - **Chan Chan** abre el preview de Nik An: arquitectura de adobe, plaza, audiencias, depósitos y reservorio. Es una lectura de conjunto; no representa las nueve ciudadelas.
 - **Wari** abre el preview de su núcleo monumental: D-temples, Capillapata, Monqachayoc y Cheqo Huasi. No representa los barrios periféricos ni las 2.000 ha.

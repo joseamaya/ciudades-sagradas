@@ -1,6 +1,6 @@
 # Aypate — dossier de fuentes
 
-**Estado:** preview web v0.4 con high-poly; layout y escala contrastados con el plano de 2013; cotas finas cerradas como no alcanzables con fuente pública (4 nov 2026); recintos periféricos diferidos; QA de hardware pendiente.
+**Estado:** preview web v0.5 con high-poly y entorno SRTM (9 dic 2026); layout y escala contrastados con el plano de 2013; cotas finas cerradas como no alcanzables con fuente pública (4 nov 2026); recintos periféricos diferidos; QA de hardware pendiente.
 **Fecha de consulta:** 28 de octubre de 2026.
 
 ## Ficha
@@ -78,6 +78,15 @@
 - Qhapaq Ñan, *Aypate: un monumento arqueológico y una montaña cósmica donde nace el agua*: <https://qhapaqnan.cultura.pe/sites/default/files/articulos/173473673-Aypate-un-monumento-arqueolo-gico-y-una-montan-a-co-smica-donde-nace-el-agua.pdf>
 - Qhapaq Ñan, *Aypate: patrimonio cultural de la región Piura* (2015): <https://ton.sdsu.edu/aypate_ministerio_cultura_peru.pdf>
 - Sketchfab, *Puerta monumental inca de Aypate*, fjmOjeda, CC BY: <https://sketchfab.com/3d-models/puerta-monumental-inca-de-aypate-peru-53858cc105ac498ea016ceeaac67fc8c>
+
+## High-poly v0.5 — marco georreferenciado y relieve SRTM
+
+- Fuente: `blender/aypate/aypate_highpoly_v0.5.blend`; generador `scripts/aypate/build_aypate_highpoly_v0_5.py`; datos en `scripts/aypate/geo_aypate.json`.
+- Marco de escena anclado a la cuadrícula UTM 17S del plano de 2013 (±25 m) y verificado con OpenStreetMap: contorno del complejo (way 260101247), sendero del norte (way 260101249) y Cerro Aypate (node 6564905761). **Documentado** (posición) con incertidumbre de lectura.
+- Cota de la plaza ≈2.824 m según SRTM, coherente con las curvas de 2.800–2.825 m del plano; la ficha cambia de 2.920 a ≈2.820 m. **Documentado.**
+- Entorno con SRTM GL1 30 m/180 m (NASA/USGS, dominio público); la meseta, el corredor del camino y los andenes conservan el terreno de la v0.4. La meseta plana hacia el este queda 20–38 m por encima del SRTM: **interpretativo**, diferido.
+- LOD0 219.160 tris / 2.114.528 B; LOD1 33.342 tris / 394.772 B. Detalle en `docs/remaster/aypate/highpoly-v0.5.md`.
+- Atribución: © colaboradores de OpenStreetMap (ODbL); SRTM NASA/USGS.
 
 ## High-poly v0.4
 

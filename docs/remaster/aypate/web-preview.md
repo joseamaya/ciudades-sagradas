@@ -1,9 +1,11 @@
-# Aypate — preview web v0.4
+# Aypate — preview web v0.5
+
+> **9 de diciembre de 2026 — v0.5:** mismo layout; entorno con relieve SRTM, marco anclado a la cuadrícula UTM del plano de 2013 y verificado con OSM; cota ≈2.820 m. LOD0 219.160 tris / 2.114.528 B; LOD1 33.342 tris / 394.772 B. Detalle en `highpoly-v0.5.md`. Lo que sigue describe la integración v0.4.
 
 Fecha: 29 de octubre de 2026.
 Estado: **preview público controlado; high-poly con layout y escala contrastados, no reconstrucción final**.
 Modelo: `public/cities/aypate/model_lod0.glb` y `model_lod1.glb`.
-Fuente: `blender/aypate/aypate_highpoly_v0.4.blend`; los LOD se regeneran con `scripts/aypate/build_aypate_lod.py` y no se versionan.
+Fuente: `blender/aypate/aypate_highpoly_v0.5.blend` (v0.4 hasta el 9 dic 2026); los LOD se regeneran con `scripts/aypate/build_aypate_lod.py` y no se versionan.
 
 ## Qué se integró
 

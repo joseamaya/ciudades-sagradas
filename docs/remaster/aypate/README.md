@@ -1,8 +1,8 @@
 # Aypate — remaster
 
-Estado: **preview web v0.4 con high-poly navegable; escala contrastada con el plano de 2013; cotas finas cerradas como no alcanzables con fuente pública; recintos periféricos diferidos; QA de hardware pendiente**.
-Fuente: `blender/aypate/aypate_highpoly_v0.4.blend` (8,9 MB).
-LOD0: **209.560 tris / 2.139.720 B**; LOD1: **30.663 tris / 443.372 B**; 15/15 draw calls.
+Estado: **preview web v0.5 con high-poly navegable; marco georreferenciado y entorno con relieve SRTM (9 dic 2026); escala contrastada con el plano de 2013; cotas finas cerradas como no alcanzables con fuente pública; recintos periféricos diferidos; QA de hardware pendiente**.
+Fuente: `blender/aypate/aypate_highpoly_v0.5.blend`.
+LOD0: **219.160 tris / 2.114.528 B**; LOD1: **33.342 tris / 394.772 B**; 15/15 draw calls.
 Caché por hash generada en build.
 
 Aypate es un centro administrativo y ceremonial inca del siglo XV, en el bosque de neblina de Ayabaca. El high-poly modela el núcleo documentado —plaza, ushnu, kallanka, acllawasi, palacio, colcas, fuente, andenes y Qhapaq Ñan— con una composición macro basada en el levantamiento publicado de 2013; los detalles no conservados siguen siendo interpretativos. La puerta escaneada de Sketchfab se usa como referencia, no como asset del GLB.
@@ -16,13 +16,22 @@ Aypate es un centro administrativo y ceremonial inca del siglo XV, en el bosque 
 - `auditoria-plano-2013.md`: comparación y corrección del layout macro.
 - `escala.md`: tabla de dimensiones y decisiones de escala v0.4.
 - `cotas.md`: cierre documental de cotas de conjunto y límites.
+- `highpoly-v0.5.md`: marco UTM del plano de 2013, verificación con OSM y relieve SRTM.
 - Dossier de fuentes: [`../../fuentes/aypate.md`](../../fuentes/aypate.md).
 
 ## Vistas
 
-### High-poly, cámara hero
+### High-poly v0.5, vista desde el sureste
 
-![High-poly de Aypate](highpoly-v0.4-hero.webp)
+![High-poly de Aypate v0.5](highpoly-v0.5-hero.webp)
+
+### Entorno SRTM
+
+![Aypate sobre el relieve SRTM](highpoly-v0.5-entorno.webp)
+
+### High-poly v0.4, cámara hero
+
+![High-poly de Aypate v0.4](highpoly-v0.4-hero.webp)
 
 ### Plaza Inca en el visor
 

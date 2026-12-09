@@ -6,13 +6,13 @@
   "period": "Siglo XV d. C.",
   "region": "Ayabaca, Piura",
   "coordinates": {
-    "lat": -4.7078,
-    "lon": -79.5759
+    "lat": -4.7084,
+    "lon": -79.575
   },
-  "elevation": "2.920 m s. n. m.",
+  "elevation": "≈2.820 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.4",
+  "version": "v0.5",
   "evidence": "mixed",
   "qa": "partial",
   "summary": "Centro administrativo y ceremonial inca en la sierra de Piura, entre bosques de neblina. Su plaza trapezoidal, el ushnu, la kallanka y el acllawasi articulaban el Qhapaq Ñan entre el norte andino y el Cusco.",
@@ -191,10 +191,18 @@
     {
       "label": "Sketchfab — Puerta monumental inca de Aypate (referencia 3D, CC BY)",
       "url": "https://sketchfab.com/3d-models/puerta-monumental-inca-de-aypate-peru-53858cc105ac498ea016ceeaac67fc8c"
+    },
+    {
+      "label": "OpenStreetMap — contorno del Complejo Arqueológico Aypate, sendero al norte y Cerro Aypate (ODbL, consulta 9 dic 2026)",
+      "url": "https://www.openstreetmap.org/#map=17/-4.7084/-79.5750"
+    },
+    {
+      "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Preview de revisión v0.4. La Gran Plaza y la terraza monumental se ajustaron con el levantamiento topográfico y arquitectónico de 2013; la memoria de 36 sectores y las cotas finas siguen sin publicación completa. El ushnu, la kallanka y el acllawasi usan dimensiones publicadas; los recintos periféricos y los detalles no conservados son interpretativos. El high-poly no es una reconstrucción histórica final. La puerta escaneada de Sketchfab no se incorpora al GLB.",
-  "credits": "Geometría, materiales y renders propios; sin imágenes oficiales ni texturas de IA. Layout macro y dimensiones contrastados con el levantamiento de 2013 publicado en Campos Napán (2017), la ficha del Proyecto Integral Aypate y la descripción del ushnu de Campos Napán. Referencia 3D de la puerta: fjmOjeda, CC BY, no incorporada. Fuentes en docs/fuentes/aypate.md.",
+  "disclaimer": "Preview de revisión v0.5. El entorno usa el relieve SRTM de 30 m alrededor de la meseta modelada: el Cerro Aypate al oeste y las caídas hacia el norte, el este y el suroeste son reales; la meseta y el corredor del camino conservan el terreno de la v0.4. La Gran Plaza y la terraza monumental se ajustaron con el levantamiento topográfico y arquitectónico de 2013; la memoria de 36 sectores y las cotas finas siguen sin publicación completa. El ushnu, la kallanka y el acllawasi usan dimensiones publicadas; los recintos periféricos y los detalles no conservados son interpretativos. El high-poly no es una reconstrucción histórica final. La puerta escaneada de Sketchfab no se incorpora al GLB.",
+  "credits": "Geometría, materiales y renders propios; sin imágenes oficiales ni texturas de IA. Layout macro y dimensiones contrastados con el levantamiento de 2013 publicado en Campos Napán (2017), la ficha del Proyecto Integral Aypate y la descripción del ushnu de Campos Napán. Referencia 3D de la puerta: fjmOjeda, CC BY, no incorporada. Relieve: SRTM (NASA/USGS, dominio público); posición verificada con © colaboradores de OpenStreetMap (ODbL). Fuentes en docs/fuentes/aypate.md.",
   "lod": {
     "default": "auto",
     "levels": {

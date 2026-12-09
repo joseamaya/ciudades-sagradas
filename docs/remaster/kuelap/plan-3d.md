@@ -71,4 +71,36 @@ blender --background blender/kuelap/kuelap_lod1.blend \
   --python scripts/kuelap/export_kuelap_lod.py -- --out public/cities/kuelap/model_lod1.glb --max-texture-size 1024
 ```
 
-La portada es el render de `CAM-Kuelap_Hero` que hace el propio script (`KUELAP_PREVIEW`), guardado como JPEG calidad 86. La escena v0.1 (`kuelap_highpoly_v0.1.blend` y `build_kuelap_highpoly.py`) se conserva; `build_kuelap_lod.py` parte ahora de la v0.2.
+La portada es el render de `CAM-Kuelap_Hero` que hace el propio script (`KUELAP_PREVIEW`), guardado como JPEG calidad 86. La escena v0.1 (`kuelap_highpoly_v0.1.blend` y `build_kuelap_highpoly.py`) se conserva.
+
+## v0.3 (9 de diciembre de 2026): relieve SRTM
+
+La v0.3 (`scripts/kuelap/build_kuelap_highpoly_v0_3.py`) reutiliza íntegro el generador v0.2 y solo sustituye el terreno. Muralla, accesos, Pueblo Alto, casas, Torreón, Tintero y cámaras no cambian.
+
+- **Datos:** SRTM GL1 (NASA/USGS, dominio público) vía OpenTopoData. Rejilla de 30 m (±1.050 m) y de 180 m (±3,6 km), centradas 150 m al norte del origen, en `scripts/kuelap/geo_kuelap.json`. Se interpolan en bicúbica.
+- **Contraste con OSM:** la cresta del SRTM (3.010–3.035 m) corre de norte a sur bajo el contorno de la muralla, en x ≈ 0–100 m. Confirma la posición de OSM.
+- **Cota:** z = 8 (Pueblo Bajo) = 3.016 m, media SRTM sobre la plataforma; coherente con la cota publicada de c. 3.000 m.
+- **Qué cambia frente a la v0.2:**
+  - La ladera oeste cae ~350 m hacia el Utcubamba en ~600 m, con escarpes calizos.
+  - La ladera este es más suave.
+  - La loma del norte solo sube ~40 m sobre la plataforma; la v0.2 la modelaba ~110 m más alta.
+  - Al noroeste, al otro lado del valle, aparecen cerros de más de 3.300 m.
+- **Transición:** hasta 35 m de la muralla se conserva el terreno modelado de la v0.2, porque el SRTM promedia en celdas de 30 m la plataforma y los muros. Entre 35 y 160 m se funde con el SRTM. La altura de los muros sigue calculándose contra ese terreno, así que conservan sus 10–20 m.
+- **Malla:** celdas de ~13 m en el núcleo (2 × 2 km) que se ensanchan hasta ±3,5 km.
+- **Presupuesto:** LOD0 188.658 tris (1.458.248 B); LOD1 70.169 tris (788.596 B); menos que la v0.2.
+- **Límites:**
+  - Las caras de roca de los escarpes se asignan por pendiente y cara, y se ven en bloques.
+  - Más allá de ~480 m no hay vegetación.
+  - El SRTM es un modelo de superficie y no resuelve la plataforma.
+
+![Kuélap v0.3 sobre el relieve SRTM, vista desde el norte](v0.3-relieve-srtm.webp)
+
+```bash
+blender --background --python scripts/kuelap/build_kuelap_highpoly_v0_3.py
+blender --background blender/kuelap/kuelap_highpoly_v0.3.blend \
+  --python scripts/kuelap/build_kuelap_lod.py -- --lod 0 --out-blend blender/kuelap/kuelap_lod0.blend
+blender --background blender/kuelap/kuelap_highpoly_v0.3.blend \
+  --python scripts/kuelap/build_kuelap_lod.py -- --lod 1 --out-blend blender/kuelap/kuelap_lod1.blend
+```
+
+La exportación no cambia. `build_kuelap_lod.py` parte ahora de la v0.3.

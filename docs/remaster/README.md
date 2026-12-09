@@ -20,5 +20,5 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 |
 | Huacas de Moche | `available` | `preview` · v0.2 | Mixta | `partial` | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 15 / 13 |
 | Pachacamac | `available` | `preview` · v0.2 | Mixta | `partial` | 211.840 / 2.973.316 B | 64.192 / 1.218.884 B | 22 / 19 |
-| Kuélap | `available` | `preview` · v0.2 | Mixta | `partial` | 205.840 / 1.486.608 B | 75.690 / 817.156 B | 13 / 12 |
+| Kuélap | `available` | `preview` · v0.3 | Mixta | `partial` | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 13 / 12 |
 <!-- metrics:remaster-status:end -->

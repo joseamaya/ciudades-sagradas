@@ -1,11 +1,11 @@
 # Kuélap — cobertura del preview
 
-Fecha: 8 de diciembre de 2026; actualizada para la v0.2 el mismo día.
+Fecha: 8 de diciembre de 2026; actualizada para la v0.2 el mismo día y para la v0.3 (relieve SRTM) el 9 de diciembre.
 Alcance: **plataforma amurallada** de la llaqta. No se modelan las ~136 ha del complejo ni las ~420 estructuras una a una.
 
 | Elemento | Evidencia | Detalle | Estado |
 |---|---|---|---|
-| Cresta y emplazamiento | Documentado | Cresta caliza sobre el valle del Utcubamba, ~3000 m s. n. m. Forma del cerro aproximada; en la v0.2 la cresta sigue al norte hacia la cumbre de OSM (esquemática). | Terreno |
+| Cresta y emplazamiento | Documentado | Cresta caliza sobre el valle del Utcubamba, ~3000 m s. n. m. Desde la v0.3, el relieve fuera de la muralla es el SRTM de 30 m (cresta, escarpe oeste y loma norte); junto a la muralla, terreno modelado. | Terreno |
 | Muralla perimétrica | Documentado / inferido | ~600 m de largo y hasta 20 m de alto (Ministerio de Cultura); 584 × 110 m (fuente secundaria). Contorno según OSM (v0.2); talud y altura por tramo inferidos. | High-poly por tramos |
 | Accesos en embudo | Documentado / inferido | Tres: dos al este y uno al oeste; se estrechan hasta el paso de una persona. Posición y dirección según los muros de OSM (v0.2): entran en perpendicular a la muralla; ancho y pendiente inferidos. | High-poly |
 | Pueblo Bajo | Documentado / inferido | Casas circulares en ruina baja. Unas 210 en la escena frente a ~420 reales; 19 en posiciones de OSM (v0.2), el resto con diámetros de 5–8 m y posiciones inferidos. | High-poly |

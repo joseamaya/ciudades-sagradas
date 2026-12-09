@@ -368,7 +368,7 @@
       "period": "600–1570 d. C.",
       "availability": "available",
       "maturity": "preview",
-      "version": "v0.2",
+      "version": "v0.3",
       "evidence": "mixed",
       "qa": "partial",
       "stops": 6,
@@ -376,31 +376,31 @@
       "models": {
         "0": {
           "path": "cities/kuelap/model_lod0.glb",
-          "triangles": 205840,
-          "bytes": 1486608,
+          "triangles": 188658,
+          "bytes": 1458248,
           "images": 15,
           "materials": 11,
           "primitives": 14,
-          "sha256": "2dee471fe962224e710a5f4dc06a09f7a8969651d1bdc111b06c81cd3fbe186b",
+          "sha256": "cbccd27428ab7e79bbf5415bfa2ca755a7068c29980d5014e045e3275aba7856",
           "calls": 13,
           "textureMB": 192,
-          "textureSource": "docs/qa/resultados/kuelap-v02-desktop-2026-12-08/chromium-desktop-1080p_kuelap-desktop-1080-lod0.json",
-          "qaSource": "docs/qa/resultados/kuelap-v02-desktop-2026-12-08/chromium-desktop-1080p_kuelap-desktop-1080-lod0.json",
-          "qaGeneratedAt": "2026-12-08T22:38:37.388Z"
+          "textureSource": "docs/qa/resultados/kuelap-v03-desktop-2026-12-09/chromium-desktop-1080p_kuelap-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/kuelap-v03-desktop-2026-12-09/chromium-desktop-1080p_kuelap-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-09T21:48:45.140Z"
         },
         "1": {
           "path": "cities/kuelap/model_lod1.glb",
-          "triangles": 75690,
-          "bytes": 817156,
+          "triangles": 70169,
+          "bytes": 788596,
           "images": 15,
           "materials": 11,
           "primitives": 13,
-          "sha256": "e5b454e2db87d72f56de91e48aacf09bac71360c443a8fb3e7dc921de6fecf7c",
+          "sha256": "1fa379ede4a67d0580a0b52ddd6908f1105f6dd141452a8d48f5e9c333d0dc93",
           "calls": 12,
           "textureMB": 80,
-          "textureSource": "docs/qa/resultados/kuelap-v02-desktop-2026-12-08/chromium-desktop-1080p_kuelap-desktop-1080-lod1.json",
-          "qaSource": "docs/qa/resultados/kuelap-v02-desktop-2026-12-08/chromium-desktop-1080p_kuelap-desktop-1080-lod1.json",
-          "qaGeneratedAt": "2026-12-08T22:38:55.836Z"
+          "textureSource": "docs/qa/resultados/kuelap-v03-desktop-2026-12-09/chromium-desktop-1080p_kuelap-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/kuelap-v03-desktop-2026-12-09/chromium-desktop-1080p_kuelap-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-09T21:48:54.303Z"
         }
       },
       "fallback": null

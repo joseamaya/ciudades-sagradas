@@ -15,7 +15,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
 | Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
-| Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
+| Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 <!-- metrics:readme-status:end -->
 
 Las tablas de estado y métricas se generan con `npm run docs:metrics`; no editar a mano.
@@ -123,7 +123,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Wari:** preview v0.3 del núcleo monumental sobre el relieve real (SRTM); templo en D de Vegachayoc Moqo, Monqachayoc, murallas y áreas excavadas en sus posiciones de OpenStreetMap; plaza, conjuntos de patios, Cheqo Huasi y terrazas inferidos. No representa las 2.000 ha; QA de hardware pendiente.
 - **Huacas de Moche:** preview v0.2 de la fachada norte escalonada de la Huaca de la Luna con frisos propios, plaza, patio superior, núcleo urbano y la Huaca del Sol en su estado conservado, con posiciones de OpenStreetMap, sin reconstruir el volumen perdido. QA de hardware pendiente.
 - **Pachacamac:** preview v0.2 del núcleo monumental: Templo del Sol sobre su promontorio frente al mar, Templo Viejo, Templo Pintado con murales propios, Plaza de los Peregrinos, Acllawasi y dos pirámides con rampa. Posiciones relativas inferidas; QA de hardware pendiente.
-- **Kuélap:** preview v0.2 de la plataforma amurallada: muralla de hasta 20 m, tres accesos en embudo, casas circulares con frisos de rombos y zigzag, Pueblo Alto, Torreón y Tintero. Contorno, accesos, muro del Pueblo Alto y parte de las casas según OpenStreetMap (aproximados); el resto de casas, inferido; se muestra la muralla completa, sin el colapso de 2022. QA de hardware pendiente.
+- **Kuélap:** preview v0.3 de la plataforma amurallada sobre el relieve SRTM: muralla de hasta 20 m, tres accesos en embudo, casas circulares con frisos de rombos y zigzag, Pueblo Alto, Torreón y Tintero. Contorno, accesos, muro del Pueblo Alto y parte de las casas según OpenStreetMap (aproximados); el resto de casas, inferido; se muestra la muralla completa, sin el colapso de 2022. QA de hardware pendiente.
 
 Los dossieres de fuentes están en [`docs/fuentes/`](./docs/fuentes/). El estado detallado, el setup y el pipeline Blender están en [`docs/estado.md`](./docs/estado.md), [`docs/setup.md`](./docs/setup.md) y [`docs/pipeline-blender.md`](./docs/pipeline-blender.md).
 
@@ -187,7 +187,7 @@ El repo incluye un workflow de GitHub Pages en `.github/workflows/pages.yml`. Pa
 6. **Wari:** preview v0.3 del núcleo monumental construido; QA móvil/1080p y barrios periféricos pendientes.
 7. **Huacas de Moche:** preview v0.2 construido, con posiciones de OpenStreetMap; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol ni la iconografía real de los frisos.
 8. **Pachacamac:** preview v0.2 construido, con posiciones de OpenStreetMap; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
-9. **Kuélap:** preview v0.2 construido, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
+9. **Kuélap:** preview v0.3 sobre relieve SRTM, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
 10. **QA de hardware:** cerrar #71 antes de declarar cualquier ciudad `released`.
 
 Release web de Caral: [`docs/remaster/caral/release-v2.md`](./docs/remaster/caral/release-v2.md).

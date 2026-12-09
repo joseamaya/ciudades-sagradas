@@ -1,11 +1,11 @@
 """Exporta un LOD de Aypate desde su blend ensamblado.
 
 Uso:
-  blender --background blender/aypate/aypate_lod0_v04.blend \
+  blender --background blender/aypate/aypate_lod0_v05.blend \
     --python scripts/aypate/export_aypate_lod.py -- --lod 0 --out public/cities/aypate/model_lod0.glb
 
   # LOD1 móvil: texturas 1K
-  blender --background blender/aypate/aypate_lod1_v04.blend \
+  blender --background blender/aypate/aypate_lod1_v05.blend \
     --python scripts/aypate/export_aypate_lod.py -- --lod 1 --max-texture-size 1024 \
     --out public/cities/aypate/model_lod1.glb
 

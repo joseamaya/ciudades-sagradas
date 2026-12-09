@@ -1,7 +1,7 @@
 # Cobertura objetivo — Aypate
 
 Fecha: 28 de octubre de 2026.
-Estado: **preview web v0.4 con high-poly; escala contrastada con el plano de 2013; QA de hardware pendiente**.
+Estado: **preview web v0.5 con high-poly; entorno con relieve SRTM; escala contrastada con el plano de 2013; QA de hardware pendiente**.
 Estándar: **centro representativo**.
 
 | Elemento | Evidencia | Nivel objetivo | Estado | Nota |
@@ -43,6 +43,7 @@ La v0.4 conserva el desajuste macro corregido en v0.3 y ajusta la escala: ushnu 
 - [x] Plano general localizado: levantamiento de 2013 publicado en Campos 2017; no copiado al repositorio.
 - [x] Cierre de cotas de conjunto en `cotas.md`; cotas finas y memoria de 36 sectores pendientes.
 - [x] High-poly v0.4 generado y revisado.
+- [x] v0.5: marco georreferenciado (plano de 2013 + OSM) y entorno SRTM; meseta y andenes sin reabrir (ver `highpoly-v0.5.md`).
 - [x] Ushnu, kallanka, acllawasi y plaza legibles en la posición macro del plano, con escala corregida.
 - [x] Sin techos ni recintos inventados.
 - [x] Licencias y atribuciones.

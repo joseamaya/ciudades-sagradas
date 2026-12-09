@@ -11,7 +11,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Chavín de Huántar | Cultura Chavín · 1500–550 a. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Chan Chan | Reino Chimú · Siglos IX–XV d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Wari | Cultura Wari · 600–1100 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
-| Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
+| Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.5 | Mixta | Parcial |
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
 | Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
@@ -117,7 +117,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 
 - **Caral:** remaster v2 cerrado como ciudad representativa; LOD0/LOD1 con Draco y fallback v1. Queda una incidencia Android P2 de suelo y QA de hardware pendiente.
 - **Chavín de Huántar:** preview web v0.4 (pase v0.8) con la planta ajustada al plano PE-330 y a OpenStreetMap, relieve SRTM y ríos Mosna y Wacheqsa de OSM; Lanzón derivado de CyArk (CC BY-NC-SA 4.0) y Portada de las Falcónidas. No es una reconstrucción final.
-- **Aypate:** preview v0.4 con layout y escala contrastados con el plano de 2013. No se reabren dimensiones; quedan cotas finas y QA móvil/1080p.
+- **Aypate:** preview v0.5 con layout y escala contrastados con el plano de 2013, marco georreferenciado y entorno con relieve SRTM. No se reabren dimensiones; quedan cotas finas y QA móvil/1080p.
 - **Narihualá:** preview interpretativo v0.2. Montículo este y capilla desde SIGRID 2018; oeste, plaza y accesos inferidos. No es un plano arqueológico; quedan plano de sectores y QA móvil/1080p.
 - **Chan Chan:** preview v0.3 de Nik An sobre su contorno de OpenStreetMap; LOD0/LOD1, seis paradas, doble muralla, plaza y corredor con frisos de peces, aves y olas, audiencias con frisos de red, depósitos, gran huachaque y contornos de las ciudadelas vecinas. No modela el interior de las otras ciudadelas; QA de hardware pendiente.
 - **Wari:** preview v0.3 del núcleo monumental sobre el relieve real (SRTM); templo en D de Vegachayoc Moqo, Monqachayoc, murallas y áreas excavadas en sus posiciones de OpenStreetMap; plaza, conjuntos de patios, Cheqo Huasi y terrazas inferidos. No representa las 2.000 ha; QA de hardware pendiente.

@@ -8,6 +8,14 @@
 
 El piloto solo-datos del 31 de octubre de 2026 validó la ficha sin geometría. Se conserva como base de evidencia. El 4 de noviembre de 2026 se inició el preview 3D del **núcleo monumental**, no de las 2.000 ha del sitio. Ver [`docs/remaster/wari/`](../remaster/wari/README.md).
 
+## Preview 3D v0.3 — núcleo monumental
+
+- Fuente: `blender/wari/wari_highpoly_v0.3.blend` (`scripts/wari/build_wari_highpoly_v0_3.py`), con `scripts/wari/osm_wari.py` y `scripts/wari/srtm_wari.json`.
+- Relieve: SRTM GL1 de 30 m (NASA/USGS, dominio público), consultado vía OpenTopoData el 8 de diciembre de 2026.
+- OpenStreetMap (ODbL, misma fecha): puntos de Vegachayoc Moqo, Monqachayoc, dos mausoleos y la piedra «astronómica o de sacrificio»; tres estructuras circulares (`historic=ruins`); cuatro murallas y dos muros; contornos de 16 cubiertas modernas sobre áreas excavadas. OSM no nombra el sector de las murallas; esa atribución no se publica.
+- Las fichas técnicas del Ministerio de Cultura consultadas (sector B y ficha general) dan solo una coordenada UTM de referencia (zona 18 S) y ubican Sullu Cruz, Capillapata, Vegachayoc Moqo, Monqachayoc, Moraduchayoc y Cheqo Huasi en la parte baja del complejo, sin posiciones por sector. Capillapata y Cheqo Huasi siguen sin posición documentada.
+- Coordenadas de la ficha: −13,0600, −74,1995 (núcleo entre Vegachayoc Moqo y Monqachayoc); las anteriores (−13,063, −74,205) caían ~0,7 km al suroeste.
+
 ## Preview 3D v0.2 — núcleo monumental
 
 - Fuente: `blender/wari/wari_highpoly_v0.2.blend` (`scripts/wari/build_wari_highpoly_v0_2.py`).

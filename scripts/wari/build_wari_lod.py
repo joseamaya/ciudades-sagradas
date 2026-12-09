@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Wari desde el high-poly v0.2.
+"""Prepara LOD0/LOD1 de Wari desde el high-poly v0.3.
 
 Uso:
-  blender --background blender/wari/wari_highpoly_v0.2.blend \
+  blender --background blender/wari/wari_highpoly_v0.3.blend \
     --python scripts/wari/build_wari_lod.py -- --lod 0 \
     --out-blend blender/wari/wari_lod0.blend
 """
@@ -59,8 +59,8 @@ def join_layer(name, objects, lod):
     joined["layer"] = name
     joined["lod"] = int(lod)
     joined["units"] = "meters"
-    joined["source"] = "wari_highpoly_v0.2"
-    joined["evidence"] = "núcleo monumental, lectura de conjunto documentada e inferida"
+    joined["source"] = "wari_highpoly_v0.3"
+    joined["evidence"] = "núcleo monumental: terreno SRTM, posiciones de OpenStreetMap, resto inferido"
     if lod == "1":
         ratio = DECIMATE[name]
         if ratio < 1.0:

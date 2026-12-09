@@ -1,7 +1,9 @@
 # Chavín — decisión de terreno
 
 Fecha: 31 de octubre de 2026.
-Estado: **valle procedural v0.7 aceptado para preview; DEM sigue diferido**.
+Estado: **superado el 9 de diciembre de 2026 por el pase v0.8**: relieve SRTM de 30 m con la explanada y el núcleo modelados aparte (opción híbrida de abajo) y ríos de OpenStreetMap. Detalle en [`highpoly-v0.8.md`](./highpoly-v0.8.md). El resto del documento describe la decisión de la v0.7.
+
+Estado anterior: **valle procedural v0.7 aceptado para preview; DEM diferido**.
 Escena base: `blender/chavin/chavin_highpoly_v0.7.blend`.
 
 ## Decisión

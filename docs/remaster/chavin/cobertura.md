@@ -1,7 +1,7 @@
 # Cobertura objetivo — Chavín de Huántar
 
 Fecha: 27 de octubre de 2026.
-Estado: **preview web v0.3 con valle v0.7 y Lanzón escaneado v0.3; LOD0/LOD1; blockout y Portada aceptados como base**.
+Estado: **preview web v0.4 con pase v0.8 (planta PE-330/OSM, relieve SRTM) y Lanzón escaneado v0.3; LOD0/LOD1; blockout y Portada aceptados como base**.
 Estándar: **ciudad representativa**.
 
 ## Definición
@@ -18,8 +18,8 @@ La marca **Documentado** de la tabla se apoya en la ficha UNESCO 330 y/o en el M
 | Edificio A / Pirámide Mayor / “Castillo” | Documentado | Hero | Blockout | Tradicional “Templo Nuevo”; ~22,5 m + 2 m de cima |
 | Remates de cima A/B | A documentado; B inferido | Hero | Integrado v0.5 | A: +2 m sobre terraza; B volumen inferido; ambos en piedra con basa |
 | Apoyos Tier_04/Tier_02 | Inferido | Hero | Integrado v0.6 | Relleno bajo A y muros perimetrales bajo B; la galería central de B queda libre |
-| Plaza Circular Hundida / Atrio del Lanzón | Documentado | Hero | Blockout | Pavimento, gradas y escalinatas este-oeste |
-| Plazas rectangulares y atrios | Documentado | Fondo | Pendiente | Lectura de conjunto |
+| Plaza Circular Hundida / Atrio del Lanzón | Documentado | Hero | Blockout; posición v0.8 | Pavimento, gradas y escalinatas este-oeste; centro sobre el anillo de OSM |
+| Plazas rectangulares y atrios | Documentado | Fondo | Posición v0.8 | Plaza Cuadrada de 50 × 50 m en la posición de OSM y PE-330; gradas y hundimiento pendientes |
 | Galerías internas | Documentado | Hero parcial | Blockout parcial | 22 galerías / 689,70 m; una secuencia modelada en v0.5 |
 | Ventilación y drenaje | Documentado | Detalle visible | Blockout parcial | Un ducto esquemático de 0,5 m; sin red completa |
 | Lanzón | Documentado | Hero | Malla escaneada v0.3 | 4,5 m; derivado CyArk/Google Arts & Culture (CC BY-NC-SA 4.0); decimado; sin textura fotográfica |
@@ -28,9 +28,9 @@ La marca **Documentado** de la tabla se apoya en la ficha UNESCO 330 y/o en el M
 | Estela Raimondi | Documentado | Referencia | Pendiente | Museo; requiere licencia o réplica señalizada |
 | Obelisco Tello | Documentado | Referencia | Pendiente | Museo; opcional |
 | Cabezas clavas | Documentado | Props/referencia | Pendiente | No todas; selección con fuente |
-| Terrazas y plataformas | Documentado/inferido | Fondo | Base v0.7 | Blockout; el valle ya tiene explanada y taludes |
+| Terrazas y plataformas | Documentado/inferido | Fondo | Planta v0.8 | Plataformas Norte y Sur con la planta de PE-330; alturas inferidas |
 | Techos y cubiertas | Inferido | No reconstruir | Diferido | No conservados |
-| Ríos Mosna y Huachecsa | Documentado/inferido | Fondo | Base v0.7 | Mosna al este ~30 m abajo; Wacheqsa al norte; confluencia al noreste |
+| Ríos Mosna y Huachecsa | Documentado/inferido | Fondo | Trazado v0.8 | Trazado de OSM y relieve SRTM; encajonamiento de ~26 m junto al sitio inferido |
 | Vegetación de altura | Inferido | Props | Base v0.7 | 138 arbustos y 190 matas low-poly; sin árboles inventados |
 | Figuras humanas | Interpretativo | Referencia | Pendiente | Escala, no retratos |
 | Área UNESCO (14,79 ha) | Documentado | Contexto | Fuera de alta fidelidad | No se modela 1:1 |

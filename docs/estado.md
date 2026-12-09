@@ -23,7 +23,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 | Ciudad | Disponibilidad | Madurez | Evidencia | QA |
 |---|---|---|---|---|
 | Caral | `available` | `released` · v2 | Mixta | `waived` (P2 Android) |
-| Chavín de Huántar | `available` | `preview` · v0.3 | Mixta | `partial` |
+| Chavín de Huántar | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Chan Chan | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Wari | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` |
@@ -39,6 +39,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - OpenCode configurado con MCP de Blender y skills MIT en `.agents/skills/`.
 - **Caral Remaster v2** es la referencia técnica. Contenido cerrado como ciudad representativa: volúmenes y sectores principales, high-poly en Pirámide Mayor, Plaza Mayor, Anfiteatro y Altar Circular. No es un inventario 1:1 de los 32 edificios públicos.
 - **Chavín** tiene preview web v0.3 con pase de valle v0.7: LOD0 de 249.942 tris y LOD1 de 42.842 tris medidos por accessors; 19/16 draw calls; seis paradas; Mosna ~30 m abajo, Wacheqsa al norte y confluencia al noreste; Lanzón derivado del escaneo CyArk/Google Arts & Culture (CC BY-NC-SA 4.0). v0.3 es la versión pública del visor; v0.7 identifica el pase de escena, no la versión web. El blockout v0.5, el texturizado UV v0.2 y la Portada v0.2 quedan como base de revisión; el terreno es procedural.
+- **Chavín v0.4** (9 de diciembre de 2026, pase de escena v0.8): la planta se ajusta al plano PE-330 (cuatro puntos UTM) y a OpenStreetMap. El conjunto está girado 13,8°; la Plaza Circular y el Templo Antiguo se desplazan 16 m al oeste, la Plaza Cuadrada pasa a su posición real (~55 m más al este, 50 × 50 m) y se añaden las plataformas Norte y Sur de PE-330. El valle procedural y las crestas se sustituyen por el relieve SRTM y los ríos de OSM; el encajonamiento de ~26 m es inferido. Informe en [`remaster/chavin/highpoly-v0.8.md`](./remaster/chavin/highpoly-v0.8.md).
 - **Chavín** recibió un pase de iluminación el 5 de noviembre de 2026: luces de galería para el Lanzón, luces de fachada y vano para la Portada y override de mañana. Sin cambios de GLB ni hashes. Informe en [`qa/revision-iluminacion-chavin-2026-11-05.md`](./qa/revision-iluminacion-chavin-2026-11-05.md).
 - **Aypate** tiene preview web v0.4: LOD0 de 209.560 tris y LOD1 de 30.663 tris; 15/15 draw calls; seis paradas; layout macro y escala contrastados con el plano de 2013. Cierre de cotas de conjunto documentado; cotas finas cerradas como no alcanzables con fuente pública. Desktop integrado 1600×900 con LOD0/LOD1 a ~58–60 fps; QA móvil/1080p pendiente.
 - **Aypate** recibió un pase de atmósfera el 5 de noviembre de 2026: reencuadre de la Plaza Inca, niebla `8–65` y override de mañana. Sin cambios de GLB ni hashes. Informe en [`qa/revision-atmosfera-aypate-2026-11-05.md`](./qa/revision-atmosfera-aypate-2026-11-05.md).
@@ -108,7 +109,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 | Ciudad | LOD0 tris / bytes | LOD1 tris / bytes | Draw calls LOD0/LOD1 | Paradas | Caché |
 |---|---|---|---:|---:|---|
 | Caral | 230.800 / 3.277.080 B | 56.332 / 799.260 B | 45 / 31 | 6 | hash |
-| Chavín de Huántar | 249.942 / 1.741.708 B | 42.842 / 746.544 B | 19 / 16 | 6 | hash |
+| Chavín de Huántar | 249.926 / 1.730.124 B | 42.422 / 741.056 B | 19 / 16 | 6 | hash |
 | Chan Chan | 201.426 / 2.493.324 B | 70.671 / 856.372 B | 16 / 13 | 6 | hash |
 | Wari | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 17 / 13 | 6 | hash |
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 | 6 | hash |
@@ -152,7 +153,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 
 1. **QA de hardware real:** desktop integrado 1600×900 completado para las cuatro ciudades iniciales; Chan Chan y Wari tienen QA headless, no hardware real. 1080p, Android/iPhone, GPU dedicada y kiosco siguen pendientes. **No hay dispositivo móvil disponible**, así que móvil/1080p real quedan bloqueados por hardware y no se certifican con emulación. Ver [`qa-hardware.md`](./estandares/qa-hardware.md) y [`qa/README.md`](./qa/README.md).
 2. **Caral Android P2:** `CARAL-ANDROID-GROUND-001`; falta aislar con `?noground=1`/`?noshadows=1` y datos del dispositivo. No bloquea el resto del atlas.
-3. **Chavín:** QA móvil/1080p del valle v0.7. Iluminación del Lanzón y la Portada resuelta el 5 de noviembre de 2026. Dintel/escalera y licencia del Lanzón documentados en `docs/remaster/chavin/decisiones.md`; no abrir kiosco comercial con el GLB actual.
+3. **Chavín:** QA móvil/1080p del pase v0.8. Iluminación del Lanzón y la Portada resuelta el 5 de noviembre de 2026. Dintel/escalera y licencia del Lanzón documentados en `docs/remaster/chavin/decisiones.md`; no abrir kiosco comercial con el GLB actual.
 4. **Aypate:** cotas finas cerradas como no alcanzables con fuente pública (4 nov 2026); atmósfera de la Plaza Inca resuelta (5 nov 2026); recintos periféricos señalizados en la ficha y diferidos. No reabrir el layout de la v0.4.
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda del 4 de noviembre de 2026: sin plano público; la RVM solo aprueba el plano perimétrico y las fuentes discrepan entre 3, 4 y 8 sectores. Mantener el preview interpretativo y no etiquetar sectores; siguiente paso, solicitar el expediente técnico.
 6. **Chan Chan:** preview v0.3 de Nik An construido; QA de hardware pendiente. Las ciudadelas vecinas solo aparecen como contornos de contexto.
@@ -182,7 +183,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 - La diferencia de altura norte/sur del Mayor sigue pendiente de sección o DEM.
 - No hay 32/32 edificios públicos individuales de alta fidelidad en Caral: la cobertura es representativa.
 - El parpadeo de suelo en Android persiste; es una incidencia P2 abierta, no un fallo resuelto.
-- Chavín mantiene terreno procedural y la Portada conserva relieves interpretativos; no es una reconstrucción final.
+- Chavín usa relieve SRTM con encajonamiento de cauces inferido; las huellas de los edificios siguen inferidas y la Portada conserva relieves interpretativos; no es una reconstrucción final.
 - Aypate no reconstruye techos, alturas perdidas ni todos los recintos periféricos.
 - Chan Chan v0.1 es un preview de Nik An; no representa las nueve ciudadelas ni la ciudad completa. Techos, alturas, policromía y relieves son inferidos o interpretativos.
 - Wari v0.1 es un preview del núcleo monumental; no representa las 2.000 ha ni los barrios periféricos. El corte de Monqachayoc es interpretativo.
@@ -192,4 +193,4 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 
 ## Próximo paso recomendado
 
-Mantener la calidad desktop ya auditada y no declarar `released` mientras móvil/1080p/kiosco sigan sin evidencia. Chan Chan y Wari v0.1 ya están construidos. No reabrir geometría en Caral, Chavín, Aypate ni Narihualá.
+Mantener la calidad desktop ya auditada y no declarar `released` mientras móvil/1080p/kiosco sigan sin evidencia. Chan Chan y Wari v0.1 ya están construidos. No reabrir geometría en Caral, Aypate ni Narihualá sin una fuente nueva; Chavín se reabrió en diciembre de 2026 para georreferenciar la planta y el relieve.

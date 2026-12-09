@@ -6,13 +6,13 @@
   "period": "1500–550 a. C.",
   "region": "Valle del Mosna, Huari, Áncash",
   "coordinates": {
-    "lat": -9.593,
-    "lon": -77.178
+    "lat": -9.5942,
+    "lon": -77.1783
   },
   "elevation": "3180 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.3",
+  "version": "v0.4",
   "evidence": "mixed",
   "qa": "partial",
   "summary": "Chavín de Huántar fue uno de los grandes centros ceremoniales y oraculares de los Andes. En la confluencia de los ríos Mosna y Huachecsa, sus templos de piedra, galerías internas, plazas y esculturas —como el Lanzón— articularon una ideología que se expandió por buena parte del territorio andino.",
@@ -32,40 +32,41 @@
   },
   "fog": {
     "near": 40,
-    "far": 170
+    "far": 240
   },
   "minDistance": 0.1,
-  "maxDistance": 180,
+  "maxDistance": 200,
   "camera": {
     "position": [
-      32,
-      22,
-      0
+      26.4,
+      9.6,
+      12.0
     ],
     "target": [
-      7,
-      -1.2,
-      0
+      3.2,
+      0.0,
+      -2.4
     ],
-    "fov": 42
+    "fov": 37,
+    "far": 245
   },
   "tour": [
     {
       "title": "El valle del Mosna",
-      "text": "Chavín se levanta a unos 3.180 m, en la confluencia de los ríos Mosna y Huachecsa. El Mosna corre unos 30 m por debajo del conjunto; el valle y las quebradas enmarcan un centro ceremonial que articuló peregrinación, intercambio y poder ritual.",
-      "evidence": "inferred",
+      "text": "Chavín se levanta a unos 3.180 m, en la confluencia de los ríos Mosna y Huachecsa (Wacheqsa). El relieve del modelo sigue el SRTM de 30 m y los cauces siguen OpenStreetMap: el Mosna corre al este, unos 30 m por debajo del conjunto, y el Wacheqsa baja del oeste por el norte del sitio. El valle y las quebradas enmarcan un centro ceremonial que articuló peregrinación, intercambio y poder ritual.",
+      "evidence": "documented",
       "camera": {
         "position": [
-          32,
-          22,
-          0
+          26.4,
+          9.6,
+          12.0
         ],
         "target": [
-          7,
-          -1.2,
-          0
+          3.2,
+          0.0,
+          -2.4
         ],
-        "fov": 42
+        "fov": 37
       }
     },
     {
@@ -74,14 +75,14 @@
       "evidence": "documented",
       "camera": {
         "position": [
-          7.6,
+          6.304,
           4.4,
-          0.8
+          1.0
         ],
         "target": [
-          0,
+          -1.296,
           0.56,
-          -4.4
+          -4.2
         ],
         "fov": 43.6
       }
@@ -92,14 +93,14 @@
       "evidence": "documented",
       "camera": {
         "position": [
-          -0.15,
+          -1.446,
           0.4,
-          -4.96
+          -4.76
         ],
         "target": [
-          0,
+          -1.296,
           0.4,
-          -4.96
+          -4.76
         ],
         "fov": 80
       }
@@ -110,14 +111,14 @@
       "evidence": "inferred",
       "camera": {
         "position": [
-          10,
+          8.704,
           1.92,
-          -1.6
+          -1.4
         ],
         "target": [
-          0,
+          -1.296,
           0.48,
-          -4.96
+          -4.76
         ],
         "fov": 39.6
       }
@@ -142,7 +143,7 @@
     },
     {
       "title": "Mirador del conjunto",
-      "text": "Desde el mirador se leen las terrazas del Edificio A, la Plaza Circular, la Plaza Cuadrada y el valle. El terreno es procedural y la planta general sigue siendo una base de revisión.",
+      "text": "Desde el mirador se leen las terrazas del Edificio A, el Templo Antiguo con la Plaza Circular, la Plaza Cuadrada entre las plataformas Norte y Sur, y el valle. La planta general sigue el plano PE-330 del Ministerio de Cultura y OpenStreetMap; las huellas y alturas de los edificios siguen siendo inferidas.",
       "evidence": "interpretive",
       "camera": {
         "position": [
@@ -213,10 +214,22 @@
     {
       "label": "Licencia CC BY-NC-SA 4.0 — Lanzón de Chavín",
       "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "label": "Ministerio de Cultura — Plano PE-330 del Sitio Arqueológico Chavín (UTM WGS84)",
+      "url": "https://patrimoniomundial.cultura.pe/sites/default/files/pm/pdf/PE-330%20Chav%C3%ADn%20WGS84.pdf"
+    },
+    {
+      "label": "OpenStreetMap — ríos Mosna y Wacheqsa, Plaza Circular, Plaza Cuadrada y muros del sitio (ODbL, consulta 9 dic 2026)",
+      "url": "https://www.openstreetmap.org/#map=17/-9.5942/-77.1783"
+    },
+    {
+      "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Preview de revisión. Reconstrucción artística en investigación; no es una reconstrucción histórica final. El Lanzón es una adaptación geométrica del escaneo CyArk (CC BY-NC-SA 4.0), sin uso comercial sin licencia adicional; el terreno es procedural y la Portada conserva relieves interpretativos.",
-  "credits": "Geometría y texturas propias del proyecto; Lanzón derivado del escaneo 3D de CyArk / Google Arts & Culture, CC BY-NC-SA 4.0; sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview de revisión. Reconstrucción artística en investigación; no es una reconstrucción histórica final. El Lanzón es una adaptación geométrica del escaneo CyArk (CC BY-NC-SA 4.0), sin uso comercial sin licencia adicional. La planta se ajusta al plano PE-330 y a OpenStreetMap: la Plaza Circular y la Plaza Cuadrada están en su posición; las huellas y alturas de los edificios son inferidas. El relieve sigue el SRTM de 30 m y los ríos OpenStreetMap; el encajonamiento de los cauces es inferido. La Portada conserva relieves interpretativos.",
+  "credits": "Geometría y texturas propias del proyecto; Lanzón derivado del escaneo 3D de CyArk / Google Arts & Culture, CC BY-NC-SA 4.0. Planta: plano PE-330 (Ministerio de Cultura) y © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM (NASA/USGS, dominio público). Sin imágenes oficiales ni texturas de IA.",
   "lights": [
     {
       "type": "point",
@@ -225,9 +238,9 @@
       "distance": 1.0,
       "decay": 2,
       "position": [
-        -0.12,
+        -1.416,
         0.5,
-        -4.9
+        -4.7
       ]
     },
     {
@@ -237,9 +250,9 @@
       "distance": 0.9,
       "decay": 2,
       "position": [
-        -0.1,
+        -1.396,
         0.36,
-        -4.84
+        -4.64
       ]
     },
     {
@@ -249,9 +262,9 @@
       "distance": 0.8,
       "decay": 2,
       "position": [
-        -0.16,
+        -1.456,
         0.38,
-        -4.95
+        -4.75
       ]
     },
     {

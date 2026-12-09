@@ -1,7 +1,7 @@
-"""Renderiza la portada de Chavín (public/cities/chavin/hero.jpg) desde la escena high-poly v0.7.
+"""Renderiza la portada de Chavín (public/cities/chavin/hero.jpg) desde la escena high-poly v0.8.
 
 Uso:
-  blender --background blender/chavin/chavin_highpoly_v0.7.blend \
+  blender --background blender/chavin/chavin_highpoly_v0.8.blend \
     --python scripts/chavin/render_chavin_hero.py -- --out /tmp/chavin_hero.png
 
 Después se guarda como JPEG 1600x900, calidad 86. No modifica ni guarda el .blend: la
@@ -14,11 +14,11 @@ import sys
 import bpy
 from mathutils import Vector
 
-# Vista 3/4 desde el sureste: Edificio A con la Portada de las Falcónidas, la Plaza Mayor
-# en primer plano, la Plaza Circular y el Edificio D, y la sierra al fondo.
-CAMERA_POSITION = (130.0, -85.0, 26.0)
-CAMERA_TARGET = (15.0, 35.0, 11.0)
-LENS_MM = 30.0
+# Vista 3/4 desde el sureste: la Plaza Cuadrada en primer plano, el Edificio A con la Portada
+# de las Falcónidas, la Plataforma Norte (Edificio D) y la sierra real (SRTM) al fondo.
+CAMERA_POSITION = (262.0, -58.0, 40.0)
+CAMERA_TARGET = (45.0, 28.0, 9.0)
+LENS_MM = 28.0
 EXPOSURE = -1.2
 
 

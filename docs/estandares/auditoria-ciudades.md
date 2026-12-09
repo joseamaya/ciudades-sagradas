@@ -11,7 +11,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Ciudad | Disponibilidad | Madurez | Evidencia | QA | Cumple | Brecha y siguiente acción |
 |---|---|---|---|---|---|---|
 | **Caral** | `available` | `released` · v2 | Mixta | `waived` (P2 Android) | **Técnico/visual sí; QA con excepción** | Desktop integrado 1600×900 completo: LOD0/LOD1, flags, offline, standalone y 10 min. Faltan 1080p y móvil. Cerrar o mantener `CARAL-ANDROID-GROUND-001`. |
-| **Chavín** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA móvil pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK a 60 fps; faltan 1080p y móvil. Dintel/escalera y licencia documentados en `decisiones.md`; kiosco comercial bloqueado por CC BY-NC-SA. |
+| **Chavín** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA móvil pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK a 60 fps; faltan 1080p y móvil. Dintel/escalera y licencia documentados en `decisiones.md`; kiosco comercial bloqueado por CC BY-NC-SA. |
 | **Aypate** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. |
 | **Narihualá** | `available` | `preview` · v0.2 | Interpretativa | `partial` | **Parcial; interpretativo** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Plano de sectores bloqueado: sin fuente pública y sectorización 3/4/8 en conflicto. |
 | **Chan Chan** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An sobre su contorno de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Las ciudadelas vecinas son solo contornos de contexto. |
@@ -26,7 +26,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Ciudad | LOD0 tris / bytes | LOD1 tris / bytes | Texturas | Caché | Fuente |
 |---|---|---|---|---|---|
 | Caral | 230.800 / 3.277.080 B | 56.332 / 799.260 B | 373,3 / 40 MB VRAM estimada | hash | `npm run validate` + QA |
-| Chavín de Huántar | 249.942 / 1.741.708 B | 42.842 / 746.544 B | 136 / 72 MB VRAM estimada | hash | `npm run validate` + QA |
+| Chavín de Huántar | 249.926 / 1.730.124 B | 42.422 / 741.056 B | 136 / 72 MB VRAM estimada | hash | `npm run validate` + QA |
 | Chan Chan | 201.426 / 2.493.324 B | 70.671 / 856.372 B | 250,7 / 74,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Wari | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 181,3 / 85,3 MB VRAM estimada | hash | `npm run validate` + QA |
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |

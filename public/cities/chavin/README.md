@@ -1,15 +1,15 @@
-# Chavín de Huántar — preview v0.3
+# Chavín de Huántar — preview v0.4
 
 <!-- metrics:city:chavin:start -->
-**Estado canónico:** `available` · `preview` · v0.3 · evidencia mixta · QA `partial`.
+**Estado canónico:** `available` · `preview` · v0.4 · evidencia mixta · QA `partial`.
 
 | Modelo | Triángulos | Bytes | Imágenes | Draw calls |
 |---|---:|---:|---:|---:|
-| LOD0 | 249.942 | 1.741.708 | 15 | 19 |
-| LOD1 | 42.842 | 746.544 | 15 | 16 |
+| LOD0 | 249.926 | 1.730.124 | 15 | 19 |
+| LOD1 | 42.422 | 741.056 | 15 | 16 |
 <!-- metrics:city:chavin:end -->
 
-- Estado: **preview de revisión**, no remaster final. La versión pública del visor es `v0.3`; el pase de escena es `v0.7`.
+- Estado: **preview de revisión**, no remaster final. La versión pública del visor es `v0.4`; el pase de escena es `v0.8` (planta ajustada al plano PE-330 y a OpenStreetMap, relieve SRTM y ríos de OSM).
 - Portada: `hero.jpg`, render propio en vista 3/4 desde el sureste: Edificio A con la Portada de las Falcónidas, Plaza Mayor, Plaza Circular y la sierra. Se regenera con `scripts/chavin/render_chavin_hero.py`.
 - Metadatos: `city.json`.
 - Fuente Blender: `blender/chavin/chavin_highpoly_v0.7.blend`; la Portada parte de `chavin_portada_v0.2.blend`.

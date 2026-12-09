@@ -60,7 +60,7 @@
       "period": "1500–550 a. C.",
       "availability": "available",
       "maturity": "preview",
-      "version": "v0.3",
+      "version": "v0.4",
       "evidence": "mixed",
       "qa": "partial",
       "stops": 6,
@@ -68,31 +68,31 @@
       "models": {
         "0": {
           "path": "cities/chavin/model_lod0.glb",
-          "triangles": 249942,
-          "bytes": 1741708,
+          "triangles": 249926,
+          "bytes": 1730124,
           "images": 15,
           "materials": 16,
           "primitives": 18,
-          "sha256": "28d55b924b35301738a3ee7cc8e94cfe5643ef31542f3f9e2730adcc348bc348",
+          "sha256": "98f22adb8a88c297e5538fae2047ac0ae0595241f532a067017f85305ecd8c4b",
           "calls": 19,
           "textureMB": 136,
-          "textureSource": "docs/qa/resultados/desktop-review-2026-11-05/chromium-desktop-1600_chavin-desktop-1600.json",
-          "qaSource": "docs/qa/resultados/desktop-review-2026-11-05/chromium-desktop-1600_chavin-desktop-1600.json",
-          "qaGeneratedAt": "2026-11-05T18:18:32.388Z"
+          "textureSource": "docs/qa/resultados/chavin-v04-desktop-2026-12-09/chromium-desktop-1600_chavin-lod0.json",
+          "qaSource": "docs/qa/resultados/chavin-v04-desktop-2026-12-09/chromium-desktop-1600_chavin-lod0.json",
+          "qaGeneratedAt": "2026-12-09T17:57:51.024Z"
         },
         "1": {
           "path": "cities/chavin/model_lod1.glb",
-          "triangles": 42842,
-          "bytes": 746544,
+          "triangles": 42422,
+          "bytes": 741056,
           "images": 15,
           "materials": 13,
           "primitives": 15,
-          "sha256": "40fbc048cbd1409652a0a1ca121074054e40af4f516d796c51be81a324f8b91c",
+          "sha256": "e1565865786820fd648c9f2e72d98df491123a947e310bc8934b9b43bb2258dc",
           "calls": 16,
           "textureMB": 72,
-          "textureSource": "docs/qa/resultados/chavin-v07-desktop-2026-10-31/desktop.json",
-          "qaSource": "docs/qa/resultados/chavin-v07-desktop-2026-10-31/desktop.json",
-          "qaGeneratedAt": "2026-10-31T14:50:34.534Z"
+          "textureSource": "docs/qa/resultados/chavin-v04-desktop-2026-12-09/chromium-desktop-1600_chavin-lod1.json",
+          "qaSource": "docs/qa/resultados/chavin-v04-desktop-2026-12-09/chromium-desktop-1600_chavin-lod1.json",
+          "qaGeneratedAt": "2026-12-09T17:57:59.339Z"
         }
       },
       "fallback": null

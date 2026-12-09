@@ -100,7 +100,9 @@
 - Stanford, investigación de John Rick: <https://news.stanford.edu/stories/2016/04/stanford-archaeologist-traces-origins-authority-andes-peru>
 - Wikipedia, *Portada de las Falcónidas* (medidas secundarias; texto CC BY-SA 4.0): <https://es.wikipedia.org/wiki/Portada_de_las_Falc%C3%B3nidas>
 - Wikimedia Commons, *Portada de las Falcónidas* (licencia por archivo; solo referencia): <https://commons.wikimedia.org/wiki/Category:Portada_de_las_Falc%C3%B3nidas>
-- OpenStreetMap, ríos Mosna y Wacheqsa: <https://www.openstreetmap.org/copyright>. Solo cotejo de orientación; no se incorpora cartografía.
+- OpenStreetMap (ODbL, consulta del 9 de diciembre de 2026): ríos Mosna y Wacheqsa, río aguas abajo de la confluencia, Plaza Circular, Plaza Cuadrada y muros del sitio. Desde el pase v0.8 se incorporan al modelo convertidos al marco de escena (`scripts/chavin/geo_chavin.json`); antes solo servían de cotejo.
+- Ministerio de Cultura, plano PE-330 (UTM WGS84): <https://patrimoniomundial.cultura.pe/sites/default/files/pm/pdf/PE-330%20Chav%C3%ADn%20WGS84.pdf>. Sus cuatro puntos UTM fijan el marco de escena; de su planta se leen el Edificio A (~71 × 69 m, girado 13,8°), la Plaza Cuadrada y las plataformas Norte y Sur. No se copia la imagen.
+- SRTM GL1 de 30 m (NASA/USGS, dominio público), vía OpenTopoData: relieve del valle desde el pase v0.8.
 - CyArk / Google Arts & Culture, *Lanzón de Chavín* (escaneo 3D; CC BY-NC-SA 4.0): <https://storage.googleapis.com/culturalinstitute-3d-serving/manual-testing/000-PROD-DONT-DELETE/240391958/3QFU2nR_dVV9Lg/model.glb>. El GLB original no se versiona; solo se publica la malla derivada con atribución.
 
 ## Alcance de reconstrucción (Fase 0)

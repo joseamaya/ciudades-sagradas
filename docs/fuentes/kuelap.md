@@ -1,6 +1,6 @@
 # Kuélap — dossier de fuentes
 
-**Estado:** preview 3D v0.2 desde el 8 de diciembre de 2026 (v0.1 el mismo día; `available`, `preview`); ver `docs/remaster/kuelap/`.
+**Estado:** preview 3D v0.3 desde el 9 de diciembre de 2026 (relieve SRTM; v0.1 y v0.2 el 8 de diciembre; `available`, `preview`); ver `docs/remaster/kuelap/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -66,6 +66,10 @@ Medidas añadidas para el preview v0.1: Tintero como cono truncado invertido de 
 ## Recomendación previa al preview 3D
 
 Alcance recomendado: plataforma principal con la muralla, un acceso en embudo, Pueblo Alto, el Tintero y un grupo de casas circulares con frisos. Los techos cónicos se marcarían como inferidos o se omitirían. El estado de conservación del muro sur cambia en 2022–2026; documentar qué estado se representa.
+
+## Preview v0.3: relieve SRTM
+
+Desde la v0.3, el terreno fuera de la muralla es el SRTM GL1 de 30 m (NASA/USGS, dominio público). La cresta del SRTM (3.010–3.035 m) queda bajo el contorno OSM de la muralla, lo que confirma su posición. La loma del norte solo sube ~40 m sobre la plataforma, y la ladera oeste cae ~350 m hacia el Utcubamba. **Documentado** (relieve, con la resolución de 30 m); el terreno junto a la muralla sigue siendo **inferido**. Detalle en `docs/remaster/kuelap/plan-3d.md`.
 
 ## Preview v0.2: contorno y posiciones
 

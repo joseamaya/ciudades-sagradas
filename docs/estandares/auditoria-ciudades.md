@@ -33,7 +33,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
 | Huacas de Moche | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Pachacamac | 211.840 / 2.973.316 B | 64.192 / 1.218.884 B | 378,7 / 154,7 MB VRAM estimada | hash | `npm run validate` + QA |
-| Kuélap | 205.840 / 1.486.608 B | 75.690 / 817.156 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
+| Kuélap | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 <!-- metrics:auditoria-metricas:end -->
 
 - Triángulos, bytes y tablas: `npm run docs:metrics` genera `docs/metricas.json` desde los GLB y los informes QA. No editar las tablas a mano.

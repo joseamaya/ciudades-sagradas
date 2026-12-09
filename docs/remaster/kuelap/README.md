@@ -1,9 +1,11 @@
-# Kuélap — preview v0.2
+# Kuélap — preview v0.3
 
-Estado: **preview web v0.2 de la plataforma amurallada**, `availability: available`, `maturity: preview`, `qa: partial`.
-Fecha: 8 de diciembre de 2026 (v0.1 y v0.2).
+Estado: **preview web v0.3 de la plataforma amurallada sobre el relieve SRTM**, `availability: available`, `maturity: preview`, `qa: partial`.
+Fecha: 8 de diciembre de 2026 (v0.1 y v0.2); v0.3 el 9 de diciembre de 2026.
 
 ## Alcance
+
+- Relieve v0.3: fuera de la muralla, SRTM de 30 m (cresta, escarpe oeste hacia el Utcubamba y loma norte); junto a la muralla, terreno modelado. Detalle en [`plan-3d.md`](./plan-3d.md#v03-9-de-diciembre-de-2026-relieve-srtm).
 
 - Posiciones v0.2: el contorno de la muralla, el muro del Pueblo Alto, los corredores de los accesos, el Torreón, el Tintero, 19 casas circulares y la cumbre al norte se toman de OpenStreetMap (ODbL). Son contornos y marcadores aproximados, no una planimetría. Detalle en [`plan-3d.md`](./plan-3d.md#v02-8-de-diciembre-de-2026).
 - Plataforma alargada de ~584 × 110 m sobre la cresta caliza, con el contorno de OSM (ensanche oeste y punta norte), con muralla perimétrica de 10–20 m de altura según la pendiente.

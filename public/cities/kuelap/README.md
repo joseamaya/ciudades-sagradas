@@ -1,12 +1,12 @@
 # Kuélap — preview v0.2
 
 <!-- metrics:city:kuelap:start -->
-**Estado canónico:** `available` · `preview` · v0.2 · evidencia mixta · QA `partial`.
+**Estado canónico:** `available` · `preview` · v0.3 · evidencia mixta · QA `partial`.
 
 | Modelo | Triángulos | Bytes | Imágenes | Draw calls |
 |---|---:|---:|---:|---:|
-| LOD0 | 205.840 | 1.486.608 | 15 | 13 |
-| LOD1 | 75.690 | 817.156 | 15 | 12 |
+| LOD0 | 188.658 | 1.458.248 | 15 | 13 |
+| LOD1 | 70.169 | 788.596 | 15 | 12 |
 <!-- metrics:city:kuelap:end -->
 
 - Estado: **preview navegable**. `availability: "available"`, `maturity: "preview"`, `version: "v0.2"`, `evidence: "mixed"`, `qa: "partial"`.

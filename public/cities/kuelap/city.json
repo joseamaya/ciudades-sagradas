@@ -12,11 +12,11 @@
   "elevation": "c. 3000 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.2",
+  "version": "v0.3",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#7d8f6a",
-  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Este preview v0.2 sigue el contorno de la muralla, el muro del Pueblo Alto y los accesos según OpenStreetMap: una plataforma amurallada de unos 584 m de largo y hasta 20 m de alto, con tres accesos en embudo, el Pueblo Bajo con casas circulares y frisos de rombos y zigzag, el Pueblo Alto con el Torreón al norte y el Tintero al sur.",
+  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Este preview v0.3 sigue el contorno de la muralla, el muro del Pueblo Alto y los accesos según OpenStreetMap, sobre el relieve SRTM de la cresta: una plataforma amurallada de unos 584 m de largo y hasta 20 m de alto, con tres accesos en embudo, el Pueblo Bajo con casas circulares y frisos de rombos y zigzag, el Pueblo Alto con el Torreón al norte y el Tintero al sur.",
   "model": "cities/kuelap/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -54,7 +54,7 @@
   "tour": [
     {
       "title": "Ciudad sobre la cresta",
-      "text": "Kuélap ocupa la cresta caliza de un cerro sobre el valle del Utcubamba, a unos 3000 m de altitud. La plataforma amurallada mide unos 584 × 110 m y se alarga de norte a sur siguiendo el filo, con un ensanche al oeste y la punta norte. La ubicación, la altitud y las medidas son documentadas; el contorno sigue OpenStreetMap y la forma del cerro, con la cumbre al norte, es esquemática.",
+      "text": "Kuélap ocupa la cresta caliza de un cerro sobre el valle del Utcubamba, a unos 3000 m de altitud. La plataforma amurallada mide unos 584 × 110 m y se alarga de norte a sur siguiendo el filo, con un ensanche al oeste y la punta norte. La ubicación, la altitud y las medidas son documentadas; el contorno sigue OpenStreetMap y el relieve fuera de la muralla, el SRTM de 30 m: el escarpe hacia el Utcubamba al oeste y la loma que sube al norte son reales.",
       "evidence": "documented",
       "camera": {
         "position": [
@@ -211,10 +211,14 @@
     {
       "label": "OpenStreetMap — muralla, muro del Pueblo Alto, accesos, Torreón, Tintero y casas circulares (ODbL, consulta 8 dic 2026)",
       "url": "https://www.openstreetmap.org/#map=17/-6.4177/-77.9238"
+    },
+    {
+      "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Preview v0.2 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la muralla, el muro del Pueblo Alto, los accesos, el Torreón, el Tintero y 19 casas siguen OpenStreetMap, con posiciones aproximadas. El desnivel del Pueblo Alto, la altura de los muros, el ancho y la pendiente de los corredores, las demás casas y la forma del cerro son inferidos. El número de casas es menor que el real. Los frisos son dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura y DDC Amazonas, El Peruano, revista Indiana (IAI) y Andina. Contorno y posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.3 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la muralla, el muro del Pueblo Alto, los accesos, el Torreón, el Tintero y 19 casas siguen OpenStreetMap, con posiciones aproximadas. El desnivel del Pueblo Alto, la altura de los muros, el ancho y la pendiente de los corredores, y las demás casas son inferidos. Fuera de la muralla el relieve es el SRTM de 30 m (la cresta, el escarpe hacia el Utcubamba y la loma del norte); junto a la muralla se conserva el terreno modelado, porque el SRTM no resuelve muros ni plataforma. El número de casas es menor que el real. Los frisos son dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura y DDC Amazonas, El Peruano, revista Indiana (IAI) y Andina. Contorno y posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM (NASA/USGS, dominio público). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

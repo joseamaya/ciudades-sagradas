@@ -25,6 +25,13 @@ El piloto solo-datos del 31 de octubre de 2026 validó la ficha y la cobertura s
 - Frisos en relieve de red con peces, peces, aves marinas y olas: motivos documentados en Nik An, dibujo propio y sin color.
 - Recintos menores, conjuntos vecinos y litoral son inferidos o esquemáticos.
 
+## Preview 3D v0.3 — Nik An y entorno
+
+- Fuente: `blender/chan-chan/chanchan_highpoly_v0.3.blend`; datos en `scripts/chan-chan/osm_chanchan.py`.
+- De OpenStreetMap (ODbL, consulta del 8 de diciembre de 2026): contorno de Nik An («Palacio Amurallado Nik An», ~11,6 ha, eje girado 14,5° al este del norte), el huachaque, doce muros interiores del sector sur y del anexo este, los contornos de nueve ciudadelas (Uhle, Rivero, Chayhuac, Bandelier, Laberinto, Velarde, Tello, Squier y Gran Chimú), 290 muros dentro del polígono de la zona arqueológica, cuatro huacas (Toledo, Las Conchas, El Higo y una sin nombre) y la línea de costa.
+- Los contornos de OSM son aproximados y no sustituyen una planimetría arqueológica. Alturas, erosión, distancia entre muros, recintos menores del sur y la plataforma funeraria son inferidos.
+- Las coordenadas de la ficha pasan al centro de Nik An (−8,1100, −79,0746); las anteriores (−8,105, −79,075) eran el centro general del sitio.
+
 ## Ficha
 
 | Campo | Dato |
@@ -103,6 +110,7 @@ El piloto solo-datos del 31 de octubre de 2026 validó la ficha y la cobertura s
 - Mincetur / Plan COPESCO, Conjunto Nik An: <https://www.gob.pe/institucion/uicet/noticias/791282-plan-copesco-nacional-entrega-terreno-para-inicio-de-obras-en-el-conjunto-nik-an-del-complejo-arqueologico-de-chan-chan>
 - Narváez, *Chan Chan: chronology and stratigraphic contents*, Andean Past: <https://journals.maine.edu/andean_past/article/download/2677/2673>
 - DDC La Libertad, *Chan Chan: esplendor y legado*: <https://ddclalibertad.gob.pe/transparencia/pdf/LibroChanChanEsplendorlegado.pdf>
+- OpenStreetMap, contornos de Nik An, ciudadelas, muros, huacas y costa (© colaboradores de OpenStreetMap, ODbL): <https://www.openstreetmap.org/#map=16/-8.1100/-79.0746>
 
 ## Notas de reconstrucción
 

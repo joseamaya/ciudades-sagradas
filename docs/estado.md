@@ -24,7 +24,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 |---|---|---|---|---|
 | Caral | `available` | `released` · v2 | Mixta | `waived` (P2 Android) |
 | Chavín de Huántar | `available` | `preview` · v0.3 | Mixta | `partial` |
-| Chan Chan | `available` | `preview` · v0.2 | Mixta | `partial` |
+| Chan Chan | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Wari | `available` | `preview` · v0.2 | Mixta | `partial` |
 | Aypate | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` |
@@ -81,6 +81,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 - **Portada de Chavín** (8 de diciembre de 2026): la vista cenital sin cielo se sustituye por un render 3/4 desde el sureste con la Portada de las Falcónidas, las plazas y la sierra, generado con `scripts/chavin/render_chavin_hero.py`. No cambia el modelo ni la ficha.
 - **Wari v0.2** (8 de diciembre de 2026): corrige la plaza flotante, las terrazas enterradas y Capillapata a cota plana de la v0.1; asienta todos los sectores sobre el terreno, rehace los muros como pirca con derrumbe y añade plaza con patio hundido, conjuntos de patios con galerías, templo en D con plataforma, recinto hundido de Monqachayoc, galerías de dos niveles en Cheqo Huasi, terrazas con canal y 34 recintos de barrio inferidos. Informe en [`remaster/wari/plan-3d.md`](./remaster/wari/plan-3d.md).
 - **Chan Chan v0.2** (8 de diciembre de 2026): corrige la muralla perimetral de la v0.1, que quedaba flotando a 120–140 m, y la rehace como doble muralla con talud y acceso norte; añade frisos de red, peces, aves marinas y olas (dibujo propio, sin color), más depósitos y recintos menores, conjuntos vecinos y litoral esquemáticos. Informe en [`remaster/chan-chan/plan-3d.md`](./remaster/chan-chan/plan-3d.md).
+- **Chan Chan v0.3** (8 de diciembre de 2026): la doble muralla sigue el contorno de Nik An de OpenStreetMap (~206 × 436 m, la v0.2 era un rectángulo de 200 × 296 m); añade el gran huachaque, los muros del sector sur y del anexo este, un suelo a nivel 0 que corrige las salas flotantes de la v0.2, los contornos de las nueve ciudadelas vecinas, muros mapeados, cuatro huacas y la costa en su posición real. Informe en [`remaster/chan-chan/plan-3d.md`](./remaster/chan-chan/plan-3d.md#v03-8-de-diciembre-de-2026).
 - Tarjetas para compartir: `index.html` declara Open Graph y Twitter (`summary_large_image`) con la portada de Caral y URL canónica de GitHub Pages. Las rutas `#/ciudad/...` comparten la misma tarjeta porque los rastreadores ignoran el hash.
 - CI ejecuta un smoke rápido de 24 pruebas en cada PR. El deploy de Pages ejecuta `validate` + smoke completo antes de publicar: 47 pruebas con accesibilidad, cámara, ciclo de vida y fallback del visor. El nightly corre dos jobs en paralelo: Chromium desktop + mobile (~55 min) y Firefox (~8 min). Firefox corre bajo Xvfb con WebGL por software (Mesa llvmpipe), así que desde el 6 de diciembre de 2026 ejecuta las pruebas del visor 3D en lugar de saltarlas; `QA_REQUIRE_WEBGL=1` hace fallar cualquier prueba que se quede sin WebGL. `cities.spec.js` emula movimiento reducido para que los vuelos de cámara sobre LOD0 en SwiftShader no agoten el tiempo de los clics.
 
@@ -107,7 +108,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 |---|---|---|---:|---:|---|
 | Caral | 230.800 / 3.277.080 B | 56.332 / 799.260 B | 45 / 31 | 6 | hash |
 | Chavín de Huántar | 249.942 / 1.741.708 B | 42.842 / 746.544 B | 19 / 16 | 6 | hash |
-| Chan Chan | 182.500 / 1.917.704 B | 68.263 / 655.952 B | 17 / 15 | 6 | hash |
+| Chan Chan | 201.426 / 2.493.324 B | 70.671 / 856.372 B | 16 / 13 | 6 | hash |
 | Wari | 173.494 / 1.700.908 B | 63.275 / 1.060.420 B | 15 / 14 | 6 | hash |
 | Aypate | 209.560 / 2.139.720 B | 30.663 / 443.372 B | 15 / 15 | 6 | hash |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 | 6 | hash |
@@ -153,7 +154,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 3. **Chavín:** QA móvil/1080p del valle v0.7. Iluminación del Lanzón y la Portada resuelta el 5 de noviembre de 2026. Dintel/escalera y licencia del Lanzón documentados en `docs/remaster/chavin/decisiones.md`; no abrir kiosco comercial con el GLB actual.
 4. **Aypate:** cotas finas cerradas como no alcanzables con fuente pública (4 nov 2026); atmósfera de la Plaza Inca resuelta (5 nov 2026); recintos periféricos señalizados en la ficha y diferidos. No reabrir el layout de la v0.4.
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda del 4 de noviembre de 2026: sin plano público; la RVM solo aprueba el plano perimétrico y las fuentes discrepan entre 3, 4 y 8 sectores. Mantener el preview interpretativo y no etiquetar sectores; siguiente paso, solicitar el expediente técnico.
-6. **Chan Chan:** preview v0.2 de Nik An construido; QA de hardware pendiente. No se amplía a las nueve ciudadelas.
+6. **Chan Chan:** preview v0.3 de Nik An construido; QA de hardware pendiente. Las ciudadelas vecinas solo aparecen como contornos de contexto.
 7. **Wari:** preview v0.2 del núcleo monumental construido; QA de hardware pendiente. No se amplía a los barrios periféricos ni a las 2.000 ha.
 8. **Huacas de Moche:** preview v0.2 construido, con posiciones de OpenStreetMap; QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
 9. **Pachacamac:** preview v0.2 construido, con posiciones de OpenStreetMap; refinar posiciones con el levantamiento con dron de 2020; QA de hardware pendiente.

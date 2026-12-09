@@ -6,16 +6,16 @@
   "period": "Siglos IX–XV d. C.",
   "region": "Valle de Moche, Huanchaco, La Libertad",
   "coordinates": {
-    "lat": -8.105,
-    "lon": -79.075
+    "lat": -8.11,
+    "lon": -79.0746
   },
   "elevation": "Costa desértica, 0–50 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.2",
+  "version": "v0.3",
   "evidence": "mixed",
   "qa": "partial",
-  "summary": "Chan Chan fue la capital del reino Chimú y la ciudad de adobe más grande de América. Este preview se concentra en Nik An, el conjunto amurallado más conocido: su doble muralla, la plaza ceremonial con frisos de aves y olas, el corredor de peces y aves, las audiencias con frisos de red, la segunda plaza, los depósitos y el reservorio.",
+  "summary": "Chan Chan fue la capital del reino Chimú y la ciudad de adobe más grande de América. Este preview se concentra en Nik An, el conjunto amurallado más conocido, ahora sobre su contorno real: la doble muralla, la plaza ceremonial con frisos de aves y olas, el corredor de peces y aves, las audiencias, la segunda plaza, los depósitos y el gran huachaque del sur. Alrededor se ven los contornos de las ciudadelas vecinas y, en el horizonte, el mar.",
   "model": "cities/chan-chan/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -31,29 +31,29 @@
     "enabled": false
   },
   "fog": {
-    "near": 20,
-    "far": 160
+    "near": 30,
+    "far": 230
   },
   "minDistance": 0.1,
-  "maxDistance": 180,
+  "maxDistance": 200,
   "camera": {
     "position": [
-      16.8,
-      9.6,
-      -20.8
+      24.0,
+      13.6,
+      -20.0
     ],
     "target": [
-      0.0,
-      0.0,
-      -0.8
+      0.8,
+      -0.8,
+      5.6
     ],
-    "fov": 30,
-    "far": 220
+    "fov": 37,
+    "far": 320
   },
   "tour": [
     {
       "title": "Ingreso y muralla",
-      "text": "Nik An se recorre desde el norte por un acceso único que atraviesa una doble muralla de adobe de 9–12 m, con el pie cubierto por el derrumbe. La doble muralla y el acceso son documentados; la altura visible, la erosión y la distancia entre muros son una lectura de conjunto.",
+      "text": "Nik An se recorre desde el norte por un acceso único que atraviesa una doble muralla de adobe de 9–12 m, con el pie cubierto por el derrumbe. El trazado de la muralla exterior sigue el contorno de OpenStreetMap: unos 206 m de ancho al norte y 436 m de largo. La doble muralla y el acceso son documentados; la altura visible, la erosión y la distancia entre muros son una lectura de conjunto.",
       "evidence": "documented",
       "camera": {
         "position": [
@@ -142,21 +142,21 @@
       }
     },
     {
-      "title": "Reservorio y agua",
-      "text": "El reservorio rectangular formaba parte del sistema de agua del conjunto. La infraestructura hidráulica está documentada; la forma, profundidad y posición precisa de este estanque son inferidas y se presentan sin agua en movimiento.",
-      "evidence": "inferred",
+      "title": "El gran huachaque",
+      "text": "Al sur de Nik An se hunde el huachaque, un estanque excavado hasta la napa freática que daba agua al conjunto. Su forma y posición siguen OpenStreetMap; la profundidad, el nivel del agua y los totorales del borde son inferidos. Al fondo, los recintos del sector central y la segunda plaza.",
+      "evidence": "documented",
       "camera": {
         "position": [
-          -0.96,
+          -6.4,
           2.4,
           14.4
         ],
         "target": [
-          -2.0,
-          0.16,
-          8.0
+          0.0,
+          -0.16,
+          7.6
         ],
-        "fov": 30
+        "fov": 31
       }
     }
   ],
@@ -210,10 +210,14 @@
     {
       "label": "DDC La Libertad — Chan Chan: esplendor y legado",
       "url": "https://ddclalibertad.gob.pe/transparencia/pdf/LibroChanChanEsplendorlegado.pdf"
+    },
+    {
+      "label": "OpenStreetMap — contorno de Nik An, huachaque, muros, ciudadelas vecinas, huacas y costa (ODbL, consulta 8 dic 2026)",
+      "url": "https://www.openstreetmap.org/#map=16/-8.1100/-79.0746"
     }
   ],
-  "disclaimer": "Preview v0.2 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. La planta es una lectura de conjunto: doble muralla, plaza, corredor, altarcillo, audiencias, segunda plaza, depósitos, recintos menores y reservorio. Alturas, techos, colores, posición de recintos no excavados y el trazado de los recintos menores son inferidos. Los frisos son dibujo propio inspirado en motivos documentados (red, peces, aves marinas, olas), sin el color original. Los conjuntos vecinos y el litoral son esquemáticos. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales y renders propios. Fuentes: UNESCO/ICOMOS, Proyecto Especial Complejo Arqueológico Chan Chan, Mincetur/Plan COPESCO, Narváez 2016 y DDC La Libertad. Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.3 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. El contorno de Nik An, el huachaque, los muros del sector sur, los contornos de las ciudadelas vecinas, las huacas y la costa siguen OpenStreetMap; la escena está girada 14,5° para alinearse con Nik An. El interior norte (plaza, corredor, altarcillo, audiencias, segunda plaza y depósitos) sigue siendo una lectura de conjunto. Alturas, techos, colores, recintos menores, la plataforma funeraria y el estado de erosión de los conjuntos vecinos son inferidos. Los frisos son dibujo propio inspirado en motivos documentados (red, peces, aves marinas, olas), sin el color original. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales y renders propios. Fuentes: UNESCO/ICOMOS, Proyecto Especial Complejo Arqueológico Chan Chan, Mincetur/Plan COPESCO, Narváez 2016 y DDC La Libertad. Contornos y posiciones: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

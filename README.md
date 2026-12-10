@@ -14,7 +14,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.5 | Mixta | Parcial |
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
-| Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.2 | Mixta | Parcial |
+| Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 <!-- metrics:readme-status:end -->
 
@@ -122,7 +122,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Chan Chan:** preview v0.3 de Nik An sobre su contorno de OpenStreetMap; LOD0/LOD1, seis paradas, doble muralla, plaza y corredor con frisos de peces, aves y olas, audiencias con frisos de red, depósitos, gran huachaque y contornos de las ciudadelas vecinas. No modela el interior de las otras ciudadelas; QA de hardware pendiente.
 - **Wari:** preview v0.3 del núcleo monumental sobre el relieve real (SRTM); templo en D de Vegachayoc Moqo, Monqachayoc, murallas y áreas excavadas en sus posiciones de OpenStreetMap; plaza, conjuntos de patios, Cheqo Huasi y terrazas inferidos. No representa las 2.000 ha; QA de hardware pendiente.
 - **Huacas de Moche:** preview v0.2 de la fachada norte escalonada de la Huaca de la Luna con frisos propios, plaza, patio superior, núcleo urbano y la Huaca del Sol en su estado conservado, con posiciones de OpenStreetMap, sin reconstruir el volumen perdido. QA de hardware pendiente.
-- **Pachacamac:** preview v0.2 del núcleo monumental: Templo del Sol sobre su promontorio frente al mar, Templo Viejo, Templo Pintado con murales propios, Plaza de los Peregrinos, Acllawasi y dos pirámides con rampa. Posiciones relativas inferidas; QA de hardware pendiente.
+- **Pachacamac:** preview v0.3 del núcleo monumental sobre el relieve SRTM: Templo del Sol sobre su promontorio frente al mar, Templo Viejo, Templo Pintado con murales propios, Plaza de los Peregrinos, Acllawasi, calles Norte-Sur y Este-Oeste y dos pirámides con rampa. Posiciones, orientaciones y cotas de cima según el levantamiento con dron del Ministerio de Cultura (2020); plantas internas inferidas; QA de hardware pendiente.
 - **Kuélap:** preview v0.3 de la plataforma amurallada sobre el relieve SRTM: muralla de hasta 20 m, tres accesos en embudo, casas circulares con frisos de rombos y zigzag, Pueblo Alto, Torreón y Tintero. Contorno, accesos, muro del Pueblo Alto y parte de las casas según OpenStreetMap (aproximados); el resto de casas, inferido; se muestra la muralla completa, sin el colapso de 2022. QA de hardware pendiente.
 
 Los dossieres de fuentes están en [`docs/fuentes/`](./docs/fuentes/). El estado detallado, el setup y el pipeline Blender están en [`docs/estado.md`](./docs/estado.md), [`docs/setup.md`](./docs/setup.md) y [`docs/pipeline-blender.md`](./docs/pipeline-blender.md).
@@ -186,7 +186,7 @@ El repo incluye un workflow de GitHub Pages en `.github/workflows/pages.yml`. Pa
 5. **Chan Chan:** preview v0.3 de Nik An construido, con contexto de OSM; QA móvil/1080p pendiente.
 6. **Wari:** preview v0.3 del núcleo monumental construido; QA móvil/1080p y barrios periféricos pendientes.
 7. **Huacas de Moche:** preview v0.2 construido, con posiciones de OpenStreetMap; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol ni la iconografía real de los frisos.
-8. **Pachacamac:** preview v0.2 construido, con posiciones de OpenStreetMap; refinar posiciones con el levantamiento de 2020 y QA móvil/1080p.
+8. **Pachacamac:** preview v0.3 sobre relieve SRTM, con planta y orientación de los edificios leídas del levantamiento con dron de 2020 (georreferenciado sobre OSM) Pendiente: plantas internas por edificio y QA móvil/1080p.
 9. **Kuélap:** preview v0.3 sobre relieve SRTM, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
 10. **QA de hardware:** cerrar #71 antes de declarar cualquier ciudad `released`.
 

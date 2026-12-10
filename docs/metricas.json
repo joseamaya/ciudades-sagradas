@@ -104,7 +104,7 @@
       "period": "Siglos IX–XV d. C.",
       "availability": "available",
       "maturity": "preview",
-      "version": "v0.3",
+      "version": "v0.4",
       "evidence": "mixed",
       "qa": "partial",
       "stops": 6,
@@ -112,31 +112,31 @@
       "models": {
         "0": {
           "path": "cities/chan-chan/model_lod0.glb",
-          "triangles": 201426,
-          "bytes": 2493324,
+          "triangles": 189036,
+          "bytes": 2258636,
           "images": 14,
           "materials": 10,
-          "primitives": 15,
-          "sha256": "6f3519c6336d929f782d9b203a185599c590d36b59a5b9aea39a77e8c00decca",
-          "calls": 16,
+          "primitives": 14,
+          "sha256": "2f09e7b216dd05d405d30a2df0b0741811b85ae19c044b2c91552c3609c42c96",
+          "calls": 13,
           "textureMB": 250.7,
-          "textureSource": "docs/qa/resultados/chan-chan-v03-desktop-2026-12-08/chromium-desktop-1080p_chan-chan-desktop-1080-lod0.json",
-          "qaSource": "docs/qa/resultados/chan-chan-v03-desktop-2026-12-08/chromium-desktop-1080p_chan-chan-desktop-1080-lod0.json",
-          "qaGeneratedAt": "2026-12-09T01:16:57.622Z"
+          "textureSource": "docs/qa/resultados/chan-chan-v04-desktop-2026-12-10/chromium-desktop-1080p_chan-chan-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/chan-chan-v04-desktop-2026-12-10/chromium-desktop-1080p_chan-chan-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-10T19:09:58.689Z"
         },
         "1": {
           "path": "cities/chan-chan/model_lod1.glb",
-          "triangles": 70671,
-          "bytes": 856372,
+          "triangles": 66117,
+          "bytes": 863548,
           "images": 14,
           "materials": 10,
-          "primitives": 13,
-          "sha256": "2791ba6d995001ece5e89c488b5ed6450b076ababd7abdeb6e40fd3feba08fdc",
-          "calls": 13,
+          "primitives": 12,
+          "sha256": "12d74b42857c72ba967e8507fec207d2cc123fdb12ac2382452f4fce97d1f9c7",
+          "calls": 11,
           "textureMB": 74.7,
-          "textureSource": "docs/qa/resultados/chan-chan-v03-desktop-2026-12-08/chromium-desktop-1080p_chan-chan-desktop-1080-lod1.json",
-          "qaSource": "docs/qa/resultados/chan-chan-v03-desktop-2026-12-08/chromium-desktop-1080p_chan-chan-desktop-1080-lod1.json",
-          "qaGeneratedAt": "2026-12-09T01:17:08.280Z"
+          "textureSource": "docs/qa/resultados/chan-chan-v04-desktop-2026-12-10/chromium-desktop-1080p_chan-chan-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/chan-chan-v04-desktop-2026-12-10/chromium-desktop-1080p_chan-chan-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-10T19:10:06.120Z"
         }
       },
       "fallback": null

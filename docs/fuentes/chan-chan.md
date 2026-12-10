@@ -1,6 +1,6 @@
 # Chan Chan — dossier de fuentes
 
-**Estado:** preview web v0.2 de Nik An (8 de diciembre de 2026); `available`, `maturity: preview`, `qa: partial`. La ficha documental se conserva como base de evidencia.
+**Estado:** preview web v0.4 de Nik An (10 de diciembre de 2026); `available`, `maturity: preview`, `qa: partial`. La ficha documental se conserva como base de evidencia.
 **Fecha de consulta de fuentes:** 24 de octubre de 2026.
 **Actualizado:** 4 de noviembre de 2026.
 
@@ -31,6 +31,17 @@ El piloto solo-datos del 31 de octubre de 2026 validó la ficha y la cobertura s
 - De OpenStreetMap (ODbL, consulta del 8 de diciembre de 2026): contorno de Nik An («Palacio Amurallado Nik An», ~11,6 ha, eje girado 14,5° al este del norte), el huachaque, doce muros interiores del sector sur y del anexo este, los contornos de nueve ciudadelas (Uhle, Rivero, Chayhuac, Bandelier, Laberinto, Velarde, Tello, Squier y Gran Chimú), 290 muros dentro del polígono de la zona arqueológica, cuatro huacas (Toledo, Las Conchas, El Higo y una sin nombre) y la línea de costa.
 - Los contornos de OSM son aproximados y no sustituyen una planimetría arqueológica. Alturas, erosión, distancia entre muros, recintos menores del sur y la plataforma funeraria son inferidos.
 - Las coordenadas de la ficha pasan al centro de Nik An (−8,1100, −79,0746); las anteriores (−8,105, −79,075) eran el centro general del sitio.
+
+## Preview 3D v0.4 — planta medida de Nik An
+
+- Fuente: `blender/chan-chan/chanchan_highpoly_v0.4.blend`; datos en `scripts/chan-chan/geo_chanchan.json`.
+- **Levantamiento:** «Palacio Tschudi, Chan Chan, Peru», modelo fotogramétrico de PolarNick239 procesado con unas 2.000 fotos aéreas y 11.000 terrestres de CyArk (Open Heritage 3D, doi:10.26301/4h29-7e80), publicado en Zenodo con licencia CC BY 4.0 (registro 10290503). Se usa solo para medir: no se copia su malla ni su textura.
+- **Escala y encaje:** el modelo está en metros. Sus seis esquinas de muralla caen a menos de 2 m de los vértices del contorno de Nik An en OpenStreetMap con un giro de 3,6° y sin cambio de escala, lo que confirma ambas fuentes. Ancho norte ~206 m y largo ~436 m.
+- **Medido (documentado):** 735 tramos de muro vectorizados sobre el mapa de alturas (posición, grosor de coronamiento y cota de cima); suelos de cada patio sin muros a 2,5 m; plaza principal de ~64 × 70 m entre caras, con muros de ~4,5 m de espesor y ~5 m de alto, banqueta y rampa al sur; segunda plaza ~1,3 m más alta que la principal; huachaque hundido ~4 m; recinto sureste hundido ~3 m con una plataforma de ~39 × 52 m que se alza ~4 m y tiene hileras de celdas; muralla conservada a ~8 m sobre el terreno exterior.
+- **Estado conservado:** las alturas son las actuales, con las restauraciones del sitio (muros de la plaza). No se reconstruye la altura original (9–12 m en la muralla según la literatura).
+- **Inferido:** techos, agua y totorales del huachaque, retícula exacta de las celdas de la plataforma y su escalera, posición de los frisos en los muros de la plaza. El corredor de peces y aves y el altarcillo de las versiones anteriores no se identifican de forma inequívoca en la planta medida y no se modelan.
+- **Exclusiones:** techos de protección modernos (plataforma, audiencias y anexo), árboles y casetas se excluyen de la vectorización.
+- **Relieve:** SRTM 30 m (OpenTopoData, consulta del 10 de diciembre de 2026): Nik An a ~22 m s. n. m., el terreno baja hacia la costa (~5 m) y sube a ~40 m a 2 km al norte.
 
 ## Ficha
 
@@ -111,6 +122,9 @@ El piloto solo-datos del 31 de octubre de 2026 validó la ficha y la cobertura s
 - Narváez, *Chan Chan: chronology and stratigraphic contents*, Andean Past: <https://journals.maine.edu/andean_past/article/download/2677/2673>
 - DDC La Libertad, *Chan Chan: esplendor y legado*: <https://ddclalibertad.gob.pe/transparencia/pdf/LibroChanChanEsplendorlegado.pdf>
 - OpenStreetMap, contornos de Nik An, ciudadelas, muros, huacas y costa (© colaboradores de OpenStreetMap, ODbL): <https://www.openstreetmap.org/#map=16/-8.1100/-79.0746>
+- PolarNick239, *Palacio Tschudi, Chan Chan, Peru* (modelo fotogramétrico, CC BY 4.0): <https://zenodo.org/records/10290503>
+- CyArk / Open Heritage 3D, fotografías del Palacio Tschudi: <https://doi.org/10.26301/4h29-7e80>
+- SRTM 30 m vía OpenTopoData: <https://www.opentopodata.org/datasets/srtm/>
 
 ## Notas de reconstrucción
 

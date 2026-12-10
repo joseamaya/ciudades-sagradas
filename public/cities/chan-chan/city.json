@@ -9,13 +9,13 @@
     "lat": -8.11,
     "lon": -79.0746
   },
-  "elevation": "Costa desértica, 0–50 m s. n. m.",
+  "elevation": "Costa desértica; Nik An a ~22 m s. n. m. (SRTM)",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.3",
+  "version": "v0.4",
   "evidence": "mixed",
   "qa": "partial",
-  "summary": "Chan Chan fue la capital del reino Chimú y la ciudad de adobe más grande de América. Este preview se concentra en Nik An, el conjunto amurallado más conocido, ahora sobre su contorno real: la doble muralla, la plaza ceremonial con frisos de aves y olas, el corredor de peces y aves, las audiencias, la segunda plaza, los depósitos y el gran huachaque del sur. Alrededor se ven los contornos de las ciudadelas vecinas y, en el horizonte, el mar.",
+  "summary": "Chan Chan fue la capital del reino Chimú y la ciudad de adobe más grande de América. Este preview se concentra en Nik An, el conjunto amurallado más conocido, y desde la v0.4 su planta sale de medir un levantamiento fotogramétrico del sitio: la muralla, la plaza ceremonial con frisos de aves y olas, el complejo de audiencias, los depósitos del anexo este, la segunda plaza, el gran huachaque y la plataforma funeraria, cada uno en su posición y con su altura conservada. Alrededor se ven las ciudadelas vecinas sobre el relieve SRTM y, en el horizonte, el mar.",
   "model": "cities/chan-chan/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -53,110 +53,110 @@
   "tour": [
     {
       "title": "Ingreso y muralla",
-      "text": "Nik An se recorre desde el norte por un acceso único que atraviesa una doble muralla de adobe de 9–12 m, con el pie cubierto por el derrumbe. El trazado de la muralla exterior sigue el contorno de OpenStreetMap: unos 206 m de ancho al norte y 436 m de largo. La doble muralla y el acceso son documentados; la altura visible, la erosión y la distancia entre muros son una lectura de conjunto.",
+      "text": "Nik An se recorre desde el norte por un vano único en la muralla. Su trazado sigue el contorno de OpenStreetMap, que coincide con el levantamiento a menos de 2 m: unos 206 m de ancho al norte y 436 m de largo. La altura es la conservada, unos 8 m sobre el terreno exterior; la original, de 9–12 m según las fuentes, no se reconstruye.",
       "evidence": "documented",
       "camera": {
         "position": [
-          1.76,
-          0.96,
-          -16.0
+          1.6,
+          2.22,
+          -19.6
         ],
         "target": [
           0.0,
-          0.48,
-          -11.68
+          0.24,
+          -12.0
         ],
-        "fov": 30
+        "fov": 35
       }
     },
     {
       "title": "Plaza ceremonial principal",
-      "text": "La plaza principal mide unos 65 × 75 m y se abre en el sector norte. Cuatro accesos y una rampa jerarquizan el ingreso; los muros tienen unos 4 m de espesor y frisos de aves marinas y olas. La plaza es documentada; el dibujo de los frisos es propio y esquemático, sin el color original.",
+      "text": "La plaza mide unos 64 × 70 m entre las caras de sus muros, de ~4,5 m de espesor y ~5 m de alto, y al sur una banqueta y una rampa suben al nivel de las audiencias. Medidas, cotas y posición vienen del levantamiento. Los frisos de aves marinas y olas son motivos documentados en Nik An; su dibujo es propio y su posición en el muro, inferida.",
       "evidence": "documented",
       "camera": {
         "position": [
-          1.12,
-          0.48,
-          -4.64
+          -0.48,
+          0.53,
+          -5.92
         ],
         "target": [
-          -0.32,
-          0.208,
-          -8.96
+          -2.88,
+          0.15,
+          -10.24
         ],
-        "fov": 32
+        "fov": 39
       }
     },
     {
-      "title": "Corredor de peces y aves",
-      "text": "El corredor conecta la plaza con las audiencias. Sus muros llevan hileras de peces y aves marinas en relieve; aquí se dibujan como motivos propios, no como una reproducción iconográfica. Los motivos son documentados; el trazado recto del corredor y la altura de las bandas son inferidos.",
+      "title": "Audiencias y recintos del norte",
+      "text": "Al sur y al este de la plaza se apiñan patios, corredores y recintos en U, sobre un nivel más alto que la plaza. La planta, la altura conservada y el grosor de cada muro se midieron en el levantamiento; el uso de cada recinto (audiencias, culto, administración) sigue la literatura y no se muestra con techos.",
       "evidence": "documented",
       "camera": {
         "position": [
-          0.072,
-          0.128,
-          -1.68
+          4.8,
+          2.7,
+          -9.6
         ],
         "target": [
-          0.0,
-          0.152,
-          -3.68
+          2.4,
+          0.21,
+          -4.8
         ],
-        "fov": 40
+        "fov": 35
       }
     },
     {
-      "title": "Audiencias",
-      "text": "Las audiencias son recintos en U con nichos y banquetas, asociados a culto, recepción de ofrendas y administración. El friso de red con peces del muro del fondo se inspira en los motivos de Nik An; su dibujo es propio. No se inventan techos; planta y proporción son una lectura de conjunto.",
+      "title": "Depósitos del anexo este",
+      "text": "En el anexo este, hileras de pequeños recintos rodean un patio: son los depósitos, con la disposición que muestra el levantamiento. Lo que se guardaba en ellos no se conserva; la lectura como almacenes es la habitual en los palacios de Chan Chan.",
       "evidence": "documented",
       "camera": {
         "position": [
-          1.72,
-          0.288,
-          -0.48
+          9.6,
+          2.19,
+          0.8
         ],
         "target": [
-          1.44,
-          0.208,
-          -2.16
+          11.2,
+          0.06,
+          6.4
         ],
-        "fov": 36
-      }
-    },
-    {
-      "title": "Segunda plaza y depósitos",
-      "text": "La segunda plaza y los depósitos organizan el sector central. Los almacenes se distribuyen en alas rectangulares; la posición exacta de cada recinto es inferida a partir de la lectura de conjunto de Nik An.",
-      "evidence": "inferred",
-      "camera": {
-        "position": [
-          -1.76,
-          1.76,
-          5.76
-        ],
-        "target": [
-          0,
-          0.32,
-          3.04
-        ],
-        "fov": 30
+        "fov": 35
       }
     },
     {
       "title": "El gran huachaque",
-      "text": "Al sur de Nik An se hunde el huachaque, un estanque excavado hasta la napa freática que daba agua al conjunto. Su forma y posición siguen OpenStreetMap; la profundidad, el nivel del agua y los totorales del borde son inferidos. Al fondo, los recintos del sector central y la segunda plaza.",
+      "text": "El huachaque se hunde unos 4 m bajo el suelo vecino y llega a la napa freática; hoy está cubierto de totora. Su forma sigue OpenStreetMap y su profundidad, el levantamiento. El nivel del agua y los totorales son inferidos. Al fondo, la segunda plaza y el sector de audiencias.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -6.4,
-          2.4,
-          14.4
+          -1.6,
+          3.66,
+          16.0
         ],
         "target": [
-          0.0,
-          -0.16,
-          7.6
+          0.4,
+          0.1,
+          4.8
         ],
-        "fov": 31
+        "fov": 37
+      }
+    },
+    {
+      "title": "Plataforma funeraria",
+      "text": "En el recinto sureste, una plataforma de ~39 × 52 m se alza unos 4 m sobre su patio hundido, con hileras de celdas en la cima. Posición, tamaño y cotas vienen del levantamiento; la retícula exacta de las celdas y la escalera de acceso son inferidas.",
+      "evidence": "documented",
+      "camera": {
+        "position": [
+          12.0,
+          2.04,
+          12.0
+        ],
+        "target": [
+          7.6,
+          0.34,
+          16.64
+        ],
+        "fov": 35
       }
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "id": "terrain",
-      "label": "Desierto costero",
+      "label": "Desierto costero (SRTM)",
       "default": true
     },
     {
@@ -214,10 +214,22 @@
     {
       "label": "OpenStreetMap — contorno de Nik An, huachaque, muros, ciudadelas vecinas, huacas y costa (ODbL, consulta 8 dic 2026)",
       "url": "https://www.openstreetmap.org/#map=16/-8.1100/-79.0746"
+    },
+    {
+      "label": "PolarNick239 — Palacio Tschudi, Chan Chan, Peru (modelo fotogramétrico, CC BY 4.0, Zenodo)",
+      "url": "https://zenodo.org/records/10290503"
+    },
+    {
+      "label": "CyArk / Open Heritage 3D — fotografías del Palacio Tschudi",
+      "url": "https://doi.org/10.26301/4h29-7e80"
+    },
+    {
+      "label": "SRTM 30 m vía OpenTopoData (consulta 10 dic 2026)",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Preview v0.3 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. El contorno de Nik An, el huachaque, los muros del sector sur, los contornos de las ciudadelas vecinas, las huacas y la costa siguen OpenStreetMap; la escena está girada 14,5° para alinearse con Nik An. El interior norte (plaza, corredor, altarcillo, audiencias, segunda plaza y depósitos) sigue siendo una lectura de conjunto. Alturas, techos, colores, recintos menores, la plataforma funeraria y el estado de erosión de los conjuntos vecinos son inferidos. Los frisos son dibujo propio inspirado en motivos documentados (red, peces, aves marinas, olas), sin el color original. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales y renders propios. Fuentes: UNESCO/ICOMOS, Proyecto Especial Complejo Arqueológico Chan Chan, Mincetur/Plan COPESCO, Narváez 2016 y DDC La Libertad. Contornos y posiciones: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.4 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. La planta de muros, su grosor, su altura conservada y los niveles de suelo se midieron sobre un levantamiento fotogramétrico publicado (CC BY 4.0) y los muros se modelaron de nuevo: muestran el estado actual, con las restauraciones, no la altura original. El contorno de Nik An, el huachaque, las ciudadelas vecinas, las huacas y la costa siguen OpenStreetMap, y el relieve, SRTM; la escena está girada 14,5° para alinearse con Nik An. Techos, colores, el agua del huachaque, la retícula de celdas de la plataforma, la posición de los frisos y las alturas de las ciudadelas vecinas son inferidos. Los frisos son dibujo propio inspirado en motivos documentados (red, peces, aves marinas, olas), sin el color original. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales y renders propios. Planta y cotas de Nik An medidas sobre «Palacio Tschudi, Chan Chan, Peru» de PolarNick239 (CC BY 4.0), procesado con fotos de CyArk distribuidas por Open Heritage 3D. Fuentes: UNESCO/ICOMOS, Proyecto Especial Complejo Arqueológico Chan Chan, Mincetur/Plan COPESCO, Narváez 2016 y DDC La Libertad. Contornos y posiciones: © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM (NASA/USGS). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

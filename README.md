@@ -92,7 +92,7 @@ npm run qa:playwright:smoke      # gate de main/Pages: 47 pruebas, incluye cáma
 npm run qa:playwright:chromium   # suite Chromium desktop completa
 ```
 
-El build queda en `dist/`. Vite usa rutas relativas, así que funciona en GitHub Pages, Cloudflare Pages o un servidor local. El catálogo carga la aplicación base; Three.js y el visor se descargan bajo demanda al abrir una ciudad. El benchmark usa SwiftShader: sirve para comparar draw calls, triángulos, texturas y carga, **no para declarar FPS de hardware real**. La revisión Playwright cubre rutas, LOD, paradas, capas, consola y offline en Chromium/Firefox; su informe está en [`docs/qa/revision-playwright.md`](./docs/qa/revision-playwright.md).
+El build queda en `dist/`. Vite usa rutas relativas, así que funciona en GitHub Pages, Cloudflare Pages o un servidor local. El catálogo ordena las ciudades cronológicamente, con línea de tiempo, mapa del Perú y filtro por región natural (`timeline`, `coordinates` y `zone` en `index.json`); carga la aplicación base; Three.js y el visor se descargan bajo demanda al abrir una ciudad. El benchmark usa SwiftShader: sirve para comparar draw calls, triángulos, texturas y carga, **no para declarar FPS de hardware real**. La revisión Playwright cubre rutas, LOD, paradas, capas, consola y offline en Chromium/Firefox; su informe está en [`docs/qa/revision-playwright.md`](./docs/qa/revision-playwright.md).
 
 `npm run validate` comprueba la estructura de `index.json` y de cada `city.json` contra los JSON Schema de `schemas/` (campos obligatorios, tipos, enumerados y campos mal escritos), y luego estados, evidencia, coherencia índice/ficha, GLB, capas `extras.layer`, rangos de LOD, hashes y assets.
 
@@ -133,6 +133,7 @@ Los dossieres de fuentes están en [`docs/fuentes/`](./docs/fuentes/). El estado
 public/cities/<slug>/     city.json + LOD0/LOD1/fallback + portada
 src/core/                 visor, audio, cámara, luz, métricas
 src/ui/                   catálogo, ficha y semántica de estado
+src/data/                 contorno del mapa del atlas (Natural Earth, generado)
 docs/fuentes/             dossier por ciudad
 schemas/                  JSON Schema de index.json y city.json
 scripts/validate.mjs      validación de datos, GLB, hashes y assets

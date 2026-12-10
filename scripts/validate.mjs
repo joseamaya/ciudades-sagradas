@@ -57,6 +57,11 @@ for (const entry of index) {
     check(entry[field] === city[field], `${entry.id}: index.json y city.json difieren en "${field}"`);
   }
   check((entry.version ?? null) === (city.version ?? null), `${entry.id}: index.json y city.json difieren en "version"`);
+  check(
+    entry.coordinates?.lat === city.coordinates?.lat && entry.coordinates?.lon === city.coordinates?.lon,
+    `${entry.id}: index.json y city.json difieren en "coordinates"`,
+  );
+  check(!(entry.timeline?.start >= entry.timeline?.end), `${entry.id}: timeline.start debe ser anterior a timeline.end`);
   // Con la estructura rota, las comprobaciones de assets darían errores en cascada.
   if (cityErrors.length) continue;
 

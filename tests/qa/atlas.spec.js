@@ -107,11 +107,34 @@ test('ficha documental: escapa datos de city.json', async ({ page }) => {
 test('navegación: atlas a ciudad y regreso', async ({ page }) => {
   const errors = trackConsole(page);
   await page.goto('/');
-  await page.locator('a[href="#/ciudad/wari"]').click();
+  await page.locator('.city-card[href="#/ciudad/wari"]').click();
   await expect(page).toHaveURL(/#\/ciudad\/wari$/);
   await expect(page.locator('.city-heading h1')).toHaveText('Wari');
   await page.locator('.back-link').click();
   await expect(page).toHaveURL(/#\/?$/);
   await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
+  expectNoConsoleErrors(errors);
+});
+
+test('atlas: orden cronológico, línea de tiempo, mapa y filtro por región', async ({ page }) => {
+  const errors = trackConsole(page);
+  await page.goto('/');
+
+  const ids = await page.locator('.city-card').evaluateAll((cards) => cards.map((card) => card.dataset.city));
+  expect(ids[0]).toBe('caral');
+  expect(ids.at(-1)).toBe('aypate');
+  await expect(page.locator('.timeline__row')).toHaveCount(CATALOG_COUNT);
+  await expect(page.locator('.atlas-map__point')).toHaveCount(CATALOG_COUNT);
+
+  await page.locator('.city-card[data-city="wari"]').hover();
+  await expect(page.locator('.atlas-map__point[data-city="wari"]')).toHaveClass(/is-hot/);
+  await expect(page.locator('.timeline__row[data-city="wari"]')).toHaveClass(/is-hot/);
+
+  await page.getByRole('button', { name: 'Sierra' }).click();
+  await expect(page.locator('.city-card:visible')).toHaveCount(3);
+  await expect(page.locator('.atlas-filters__count')).toHaveText('3 ciudades');
+  await expect(page.locator('.atlas-map__point[data-city="caral"]')).toHaveClass(/is-dim/);
+  await page.getByRole('button', { name: 'Todas' }).click();
+  await expect(page.locator('.city-card:visible')).toHaveCount(CATALOG_COUNT);
   expectNoConsoleErrors(errors);
 });

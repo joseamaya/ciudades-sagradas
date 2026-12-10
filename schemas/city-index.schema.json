@@ -7,7 +7,7 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "name", "subtitle", "culture", "period", "yearsAgo", "region", "availability", "maturity", "evidence", "qa", "summary"],
+    "required": ["id", "name", "subtitle", "culture", "period", "yearsAgo", "region", "availability", "maturity", "evidence", "qa", "summary", "timeline", "coordinates", "zone"],
     "properties": {
       "id": { "$ref": "city.schema.json#/$defs/cityId" },
       "name": { "$ref": "city.schema.json#/$defs/text" },
@@ -24,7 +24,19 @@
       "accent": { "$ref": "city.schema.json#/$defs/hexColor" },
       "thumb": { "type": "string", "pattern": "^cities/[a-z0-9-]+/hero\\.(?:jpe?g|png|webp)$" },
       "summary": { "$ref": "city.schema.json#/$defs/text" },
-      "monogram": { "type": "string", "minLength": 1, "maxLength": 3 }
+      "monogram": { "type": "string", "minLength": 1, "maxLength": 3 },
+      "timeline": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["start", "end"],
+        "description": "Años de inicio y fin en la línea de tiempo del atlas (negativos = a. C.).",
+        "properties": {
+          "start": { "type": "integer", "minimum": -5000, "maximum": 1600 },
+          "end": { "type": "integer", "minimum": -5000, "maximum": 1600 }
+        }
+      },
+      "coordinates": { "$ref": "city.schema.json#/properties/coordinates" },
+      "zone": { "enum": ["costa", "sierra", "ceja-de-selva"], "description": "Región natural para filtrar el atlas." }
     }
   }
 }

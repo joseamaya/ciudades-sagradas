@@ -324,7 +324,7 @@
       "period": "200 a. C.–1533 d. C.",
       "availability": "available",
       "maturity": "preview",
-      "version": "v0.2",
+      "version": "v0.3",
       "evidence": "mixed",
       "qa": "partial",
       "stops": 6,
@@ -332,31 +332,31 @@
       "models": {
         "0": {
           "path": "cities/pachacamac/model_lod0.glb",
-          "triangles": 211840,
-          "bytes": 2973316,
+          "triangles": 188106,
+          "bytes": 2939220,
           "images": 29,
           "materials": 18,
           "primitives": 22,
-          "sha256": "7ee935f94ecfb53454c8c21cb1dbc75f01b4e26cfd7508467678079f26e7adeb",
-          "calls": 22,
+          "sha256": "3aeca809c6000a7bbe0e846b49868fe356f20089aab6b4264a26fc52c1382b18",
+          "calls": 23,
           "textureMB": 378.7,
-          "textureSource": "docs/qa/resultados/pachacamac-v02-desktop-2026-12-08/chromium-desktop-1080p_pachacamac-desktop-1080-lod0.json",
-          "qaSource": "docs/qa/resultados/pachacamac-v02-desktop-2026-12-08/chromium-desktop-1080p_pachacamac-desktop-1080-lod0.json",
-          "qaGeneratedAt": "2026-12-08T19:15:23.286Z"
+          "textureSource": "docs/qa/resultados/pachacamac-v03-desktop-2026-12-09/chromium-desktop-1080p_pachacamac-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/pachacamac-v03-desktop-2026-12-09/chromium-desktop-1080p_pachacamac-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-10T00:07:22.937Z"
         },
         "1": {
           "path": "cities/pachacamac/model_lod1.glb",
-          "triangles": 64192,
-          "bytes": 1218884,
+          "triangles": 56651,
+          "bytes": 1189852,
           "images": 29,
           "materials": 18,
           "primitives": 20,
-          "sha256": "7148bc90c8556a0da19a9146ab89d980f550c2842c11bac34187ae8d7cc878cc",
-          "calls": 19,
+          "sha256": "d6e26fe9ed024ba3e814371eb73a8a5d936757a6313a3c24a1c38815e1eacc97",
+          "calls": 21,
           "textureMB": 154.7,
-          "textureSource": "docs/qa/resultados/pachacamac-v02-desktop-2026-12-08/chromium-desktop-1080p_pachacamac-desktop-1080-lod1.json",
-          "qaSource": "docs/qa/resultados/pachacamac-v02-desktop-2026-12-08/chromium-desktop-1080p_pachacamac-desktop-1080-lod1.json",
-          "qaGeneratedAt": "2026-12-08T19:15:29.371Z"
+          "textureSource": "docs/qa/resultados/pachacamac-v03-desktop-2026-12-09/chromium-desktop-1080p_pachacamac-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/pachacamac-v03-desktop-2026-12-09/chromium-desktop-1080p_pachacamac-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-10T00:07:32.003Z"
         }
       },
       "fallback": null

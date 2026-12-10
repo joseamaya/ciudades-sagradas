@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Pachacamac desde el high-poly v0.2.
+"""Prepara LOD0/LOD1 de Pachacamac desde el high-poly v0.3.
 
 Uso:
-  blender --background blender/pachacamac/pachacamac_highpoly_v0.2.blend \
+  blender --background blender/pachacamac/pachacamac_highpoly_v0.3.blend \
     --python scripts/pachacamac/build_pachacamac_lod.py -- --lod 0 \
     --out-blend blender/pachacamac/pachacamac_lod0.blend
 """
@@ -60,8 +60,8 @@ def join_layer(name, objects, lod):
     joined["layer"] = name
     joined["lod"] = int(lod)
     joined["units"] = "meters"
-    joined["source"] = "pachacamac_highpoly_v0.1"
-    joined["evidence"] = "Pachacamac, núcleo monumental: lectura de conjunto documentada e inferida"
+    joined["source"] = "pachacamac_highpoly_v0.3"
+    joined["evidence"] = "Pachacamac, núcleo monumental: planta del levantamiento de 2020 y relieve SRTM; interiores inferidos"
     if lod == "1":
         ratio = DECIMATE[name]
         if ratio < 1.0:

@@ -9,14 +9,14 @@
     "lat": -12.252,
     "lon": -76.906
   },
-  "elevation": "Costa desértica, 30–80 m s. n. m. (estimado); a medio kilómetro del océano",
+  "elevation": "Costa desértica: del nivel del mar a 88 m s. n. m. en la cima del Templo del Sol (SRTM y levantamiento de 2020); a medio kilómetro del océano",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.2",
+  "version": "v0.3",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#c98a5b",
-  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta 1533. Este preview v0.2 muestra su núcleo monumental sobre la costa y el valle: el Templo del Sol sobre su promontorio frente al mar, el Templo Pintado con sus murales, el Templo Viejo, la Plaza de los Peregrinos, el Acllawasi, las murallas y dos pirámides con rampa junto a la calle Norte-Sur.",
+  "summary": "Pachacamac fue un gran santuario junto a la desembocadura del río Lurín, ocupado durante más de mil años, desde la época Lima hasta 1533. Este preview v0.3 pone su núcleo monumental sobre el relieve real de la costa y el valle (SRTM) y toma la planta, la orientación y las alturas de los edificios del levantamiento con drone del Ministerio de Cultura (2020): el Templo del Sol sobre su promontorio frente al mar, el Templo Pintado, el Templo Viejo, la Plaza de los Peregrinos, el Acllawasi, las calles Norte-Sur y Este-Oeste, tramos de muralla y dos pirámides con rampa.",
   "model": "cities/pachacamac/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -39,14 +39,14 @@
   "maxDistance": 80,
   "camera": {
     "position": [
-      21.0,
-      3.9,
-      -7.5
+      15.6,
+      4.2,
+      -3.6
     ],
     "target": [
-      -1.8,
-      0.54,
-      3.6
+      0.0,
+      1.65,
+      -0.6
     ],
     "fov": 30,
     "far": 260
@@ -54,89 +54,89 @@
   "tour": [
     {
       "title": "Santuario frente al mar",
-      "text": "Pachacamac ocupa la margen derecha del río Lurín, cerca de su desembocadura, con el mar al suroeste y el valle cultivado al este. Las murallas dividen el sitio en zonas; el Templo del Sol cierra el santuario por el sur. La costa, el río y las posiciones de los templos siguen marcadores de OpenStreetMap; el trazado de las murallas es aproximado.",
+      "text": "Pachacamac ocupa la margen derecha del río Lurín, cerca de su desembocadura, con el mar al suroeste y el valle cultivado al este. El relieve es el SRTM de 30 m. La planta de templos, calles y murallas se leyó de la planimetría general del levantamiento con drone del Ministerio de Cultura (2020), georreferenciada sobre OpenStreetMap: los muros siguen una retícula girada unos 25° respecto del norte, y el Templo del Sol cierra el santuario por el sur.",
       "evidence": "documented",
       "camera": {
         "position": [
           28.5,
-          9.0,
-          -15.6
+          9.9,
+          -16.8
         ],
         "target": [
-          -3.6,
-          0.0,
-          0.6
+          -3.0,
+          0.9,
+          -4.5
         ],
         "fov": 30
       }
     },
     {
       "title": "Templo del Sol",
-      "text": "Templo inca sobre el promontorio más alto del santuario, de unos 20 m sobre el cerro, con plataformas superpuestas y un frente oeste hacia el mar con hileras de hornacinas trapezoidales. Altura, plataformas y hornacinas son documentadas; el zócalo de piedra, la planta exacta, los recintos de la cima y el color de los enlucidos son inferidos.",
+      "text": "Templo inca sobre el promontorio más alto del santuario, con la cima a 88 m s. n. m. según el modelo de elevación del levantamiento de 2020 y unos 20 m de plataformas sobre el cerro. Su huella (~166 × 184 m) y su giro de ~40° salen del plano de 2020; el frente suroeste mira al mar con hileras de hornacinas trapezoidales. Altura, plataformas y hornacinas son documentadas; el zócalo de piedra, los recintos de la cima y el color de los enlucidos son inferidos.",
       "evidence": "documented",
       "camera": {
         "position": [
-          -6.3,
-          1.56,
-          2.85
+          -3.35,
+          2.58,
+          5.64
         ],
         "target": [
-          0.0,
-          1.49,
-          -0.15
+          0.3,
+          2.4,
+          0.42
         ],
         "fov": 34
       }
     },
     {
       "title": "Plaza de los Peregrinos",
-      "text": "Gran espacio nivelado por los incas como antesala para quienes venían a consultar el oráculo, con una doble hilera de columnas que pudo sostener un corredor techado. La plaza y las columnas son documentadas; su posición al noreste del Templo del Sol, su tamaño y el ushnu son inferidos, y el techo no se reconstruye.",
+      "text": "Gran espacio inca que servía de antesala a quienes venían a consultar el oráculo, con una doble hilera de columnas que pudo sostener un corredor techado. Se coloca sobre el patio alargado con doble hilera de pilares que registra el plano de 2020 al noroeste del Templo Pintado; esa identificación, el ancho del piso y el ushnu son inferidos, y el techo no se reconstruye.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          10.35,
-          0.93,
-          -2.1
+          -7.72,
+          1.56,
+          -6.49
         ],
         "target": [
-          6.45,
-          0.42,
-          -5.25
+          -3.75,
+          0.81,
+          -9.48
         ],
         "fov": 34
       }
     },
     {
       "title": "Templo Pintado y Templo Viejo",
-      "text": "El Templo Pintado (~100 × 50 m), al norte del Templo del Sol, tiene terrazas de casi un metro y murales en el frente noroeste. Al noreste, el Templo Viejo de época Lima mide unos 150 × 123 m y 20 m de altura y hoy está muy erosionado. Medidas y posiciones son documentadas; los murales de la escena son motivos propios.",
+      "text": "El Templo Pintado (~100 × 50 m), al norte del Templo del Sol, tiene terrazas escalonadas y murales en el frente noroeste; su cima llega a ~48 m s. n. m. Al este, el Templo Viejo de época Lima es un montículo de adobitos de ~200 m de largo y ~30 m de alto (61 m s. n. m.) sobre un afloramiento rocoso, con un recinto hundido en la plataforma este (Ministerio de Cultura, 2020). El plano y el SRTM lo sitúan ~160 m al sur del marcador de OpenStreetMap. Medidas y posiciones son documentadas; los murales de la escena son motivos propios.",
       "evidence": "interpretive",
       "camera": {
         "position": [
-          -1.35,
-          1.05,
-          -10.35
+          -3.9,
+          3.0,
+          -3.15
         ],
         "target": [
-          2.1,
-          0.48,
-          -8.4
+          3.15,
+          1.32,
+          -7.05
         ],
-        "fov": 34
+        "fov": 32
       }
     },
     {
       "title": "Acllawasi",
-      "text": "Recinto inca de las mujeres escogidas, al noroeste del santuario, con base de piedra labrada rosada bajo muros de adobe, un puquio y cisternas. Su existencia, la base de piedra y el agua son documentados; la planta, los patios y las graderías son inferidos. Tello lo reconstruyó en los años cuarenta.",
+      "text": "Recinto inca de las mujeres escogidas, al noroeste del santuario, con base de piedra labrada rosada bajo muros de adobe, un puquio y cisternas. Su existencia, su posición y su orientación (plano de 2020), la base de piedra y el agua son documentadas; la planta interna, los patios y las graderías son inferidos. Tello lo reconstruyó en los años cuarenta.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          -9.18,
-          1.37,
-          -16.83
+          -8.99,
+          1.4,
+          -18.59
         ],
         "target": [
-          -12.03,
-          0.47,
+          -12.96,
+          0.44,
           -20.1
         ],
         "fov": 34
@@ -144,18 +144,18 @@
     },
     {
       "title": "Pirámides con rampa",
-      "text": "Las pirámides con rampa del período Ychsma combinan un patio delantero, una rampa central y una plataforma con recintos. Se modelan dos, en las posiciones de las pirámides 1 y 2, con una planta tipo y la rampa de 10 × 3,4 m registrada en la pirámide III; el resto de dimensiones es inferido. Su función como palacio o templo menor se discute.",
+      "text": "Las pirámides con rampa del período Ychsma combinan un patio delantero, una rampa central y una plataforma con recintos. Se modelan dos, la 1 junto a la calle Norte-Sur y la 2 al este, en la posición y la orientación del plano de 2020, con una planta tipo y la rampa de 10 × 3,4 m registrada en la pirámide III; el resto de dimensiones es inferido. Su función como palacio o templo menor se discute.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          0.09,
-          1.23,
-          -22.44
+          -2.99,
+          1.5,
+          -22.61
         ],
         "target": [
-          -2.01,
-          0.51,
-          -18.54
+          -1.86,
+          0.72,
+          -18.21
         ],
         "fov": 34
       }
@@ -209,12 +209,20 @@
       "url": "https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol"
     },
     {
-      "label": "OpenStreetMap — costa, río Lurín y marcadores del santuario (ODbL, consulta 8 dic 2026)",
+      "label": "OpenStreetMap — costa, río Lurín, contorno del sitio y marcadores del santuario (ODbL, consulta 8 dic 2026)",
       "url": "https://www.openstreetmap.org/#map=16/-12.2580/-76.9030"
+    },
+    {
+      "label": "Ministerio de Cultura — Levantamiento arquitectónico con drone del santuario arqueológico (2020)",
+      "url": "https://pachacamac.cultura.pe/sites/default/files/item4/archivos/Levantamiento%20arquitect%C3%B3nico%20con%20drone%20del%20santuario%20arqueol%C3%B3gico%20%282020%29.pdf"
+    },
+    {
+      "label": "SRTM GL1 30 m (NASA/USGS) vía OpenTopoData — relieve de la costa y el valle del Lurín (consulta 9 dic 2026)",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Preview v0.2 del núcleo monumental; no representa las ~500 ha del santuario. Reconstrucción artística, no un levantamiento. La costa, el río Lurín y las posiciones de los templos, el Acllawasi y dos pirámides con rampa siguen marcadores aproximados de OpenStreetMap (ODbL), no una planimetría. La Plaza de los Peregrinos, el trazado de murallas y calles, la planta tipo de las pirámides, la forma del promontorio y el zócalo del Templo del Sol son inferidos. Los murales del Templo Pintado son motivos propios; los colores originales son interpretativos. Las pirámides esquemáticas no corresponden a edificios concretos. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura (Santuario y Museo Pachacamac), Eeckhout (REAA 2003), Franco y Paredes, Chungara. Posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.3 del núcleo monumental; no representa las ~500 ha del santuario. Reconstrucción artística, no un levantamiento. El relieve es el SRTM de 30 m, con explanadas bajo los edificios. Las posiciones, orientaciones y huellas del Templo del Sol, el Templo Pintado, el Templo Viejo, el Acllawasi, las pirámides con rampa 1 y 2, las calles y los tramos de muralla se leyeron de la planimetría general del levantamiento con drone del Ministerio de Cultura (2020), georreferenciada sobre OpenStreetMap (residuo ~7 m); las alturas de cima, de su modelo de elevación. Las plantas internas, la identificación de la Plaza de los Peregrinos, la planta tipo de las pirámides y el zócalo del Templo del Sol son inferidos. Los murales del Templo Pintado son motivos propios; los colores originales son interpretativos. Las pirámides esquemáticas no corresponden a edificios concretos. No se reproduce ninguna imagen oficial; sin texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura (Santuario y Museo Pachacamac; levantamiento arquitectónico con drone, 2020), Eeckhout (REAA 2003), Franco y Paredes, Chungara. Posiciones: © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM GL1 (NASA/USGS, dominio público). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

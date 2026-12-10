@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Huacas de Moche desde el high-poly v0.2.
+"""Prepara LOD0/LOD1 de Huacas de Moche desde el high-poly v0.3.
 
 Uso:
-  blender --background blender/huacas-de-moche/moche_highpoly_v0.2.blend \
+  blender --background blender/huacas-de-moche/moche_highpoly_v0.3.blend \
     --python scripts/huacas-de-moche/build_moche_lod.py -- --lod 0 \
     --out-blend blender/huacas-de-moche/moche_lod0.blend
 """
@@ -60,8 +60,8 @@ def join_layer(name, objects, lod):
     joined["layer"] = name
     joined["lod"] = int(lod)
     joined["units"] = "meters"
-    joined["source"] = "moche_highpoly_v0.2"
-    joined["evidence"] = "Huacas de Moche, lectura de conjunto documentada e inferida"
+    joined["source"] = "moche_highpoly_v0.3"
+    joined["evidence"] = "Huacas de Moche: plano general de 2015 y relieve SRTM; interiores inferidos"
     if lod == "1":
         ratio = DECIMATE[name]
         if ratio < 1.0:

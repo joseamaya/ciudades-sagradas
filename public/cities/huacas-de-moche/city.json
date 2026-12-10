@@ -9,14 +9,14 @@
     "lat": -8.132,
     "lon": -78.994
   },
-  "elevation": "Costa desértica, al pie de Cerro Blanco (altitud sin dato verificado)",
+  "elevation": "Llanura costera a unos 30–50 m s. n. m. (SRTM); la Plaza 1 de la Luna, a unos 43 m, y Cerro Blanco hasta unos 360 m",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.2",
+  "version": "v0.3",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#b5523b",
-  "summary": "Al pie de Cerro Blanco, en el valle de Moche, la Huaca de la Luna y la Huaca del Sol enmarcan un núcleo urbano de talleres, viviendas y plazas ocupado entre c. 100 y 850 d. C. Este preview v0.2 sitúa ambas huacas, Cerro Blanco y el río según OpenStreetMap: el Sol queda al noroeste de la Luna y la campiña de Moche se extiende hacia el río. Muestra la fachada norte escalonada del Templo Viejo, la plaza, el patio superior, el núcleo urbano y la Huaca del Sol tal como se conserva tras el desvío del río.",
+  "summary": "Al pie de Cerro Blanco, en el valle de Moche, la Huaca de la Luna y la Huaca del Sol enmarcan un núcleo urbano de talleres, viviendas y plazas ocupado entre c. 100 y 850 d. C. Este preview v0.3 pone el complejo sobre el relieve real (SRTM) y toma la planta del plano general publicado por el Proyecto Huacas del Sol y de la Luna (2015): la fachada norte del Templo Viejo mira a N30°E sobre una Plaza 1 de unos 170 m, el núcleo urbano agrupa los conjuntos excavados entre las avenidas del plano y la Huaca del Sol se muestra tal como se conserva tras el desvío del río.",
   "model": "cities/huacas-de-moche/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -39,125 +39,125 @@
   "maxDistance": 80,
   "camera": {
     "position": [
-      -16.8,
-      4.8,
-      -22.4
+      0.8,
+      6.0,
+      -18.8
     ],
     "target": [
-      6.0,
-      0.8,
-      0.0
+      13.2,
+      2.8,
+      6.0
     ],
-    "fov": 35,
+    "fov": 34,
     "far": 260
   },
   "tour": [
     {
       "title": "Valle de Moche y Cerro Blanco",
-      "text": "Las dos huacas y el núcleo urbano ocupan la llanura al pie de Cerro Blanco; al noroeste, la campiña de Moche baja hacia el río. La disposición general es documentada y las posiciones siguen OpenStreetMap; la forma del cerro, las chacras y el trazo de las calles son una lectura de conjunto aproximada.",
+      "text": "Las dos huacas y el núcleo urbano ocupan la llanura al pie de Cerro Blanco, que en el relieve SRTM sube hasta unos 360 m; al noroeste, la campiña de Moche baja hacia el río. El relieve es el SRTM de 30 m y la planta sigue el plano general del proyecto (2015), georreferenciado por su cuadrícula UTM. Las chacras y el acabado del cerro son una lectura de conjunto aproximada.",
       "evidence": "documented",
       "camera": {
         "position": [
-          26.0,
-          9.6,
-          10.4
+          -28.0,
+          10.4,
+          -36.0
         ],
         "target": [
-          -20.0,
-          0.0,
-          -32.0
+          20.0,
+          3.2,
+          8.0
         ],
-        "fov": 37
+        "fov": 34
       }
     },
     {
       "title": "Huaca del Sol conservada",
-      "text": "La Huaca del Sol midió unos 345 × 160 m; a inicios del siglo XVII se desvió el río contra ella y hoy se conserva cerca de un tercio. Su contorno conservado y su orientación siguen OpenStreetMap; se modela solo ese volumen, con el corte oeste erosionado. La línea a ras de suelo marca la huella original estimada, que es inferida, y la altura original no se reconstruye.",
+      "text": "La Huaca del Sol midió unos 345 × 160 m; a inicios del siglo XVII se desvió el río contra ella y hoy se conserva cerca de un tercio. Su contorno conservado sigue OpenStreetMap, que coincide con el plano de 2015 a unos 10 m; se modela solo ese volumen, con el corte oeste erosionado. La línea a ras de suelo marca la huella original estimada, que es inferida, y la altura de la escena también lo es.",
       "evidence": "documented",
       "camera": {
         "position": [
           -21.77,
-          2.4,
+          2.16,
           -16.77
         ],
         "target": [
           -12.57,
-          0.72,
+          2.0,
           -10.77
         ],
-        "fov": 33
+        "fov": 38
       }
     },
     {
       "title": "Núcleo urbano",
-      "text": "Entre ambas huacas hubo viviendas, talleres de cerámica, textiles, metal y chicha, plazas, calles y canales. Su existencia es documentada; la traza de recintos de esta escena es inferida y se muestra como muros excavados de baja altura, más arrasados hacia los bordes.",
+      "text": "Entre ambas huacas hubo viviendas, talleres de cerámica, textiles, metal y chicha, plazas, calles y canales. Los recintos se agrupan donde el plano de 2015 registra los conjuntos excavados (CA5, CA7 a CA35, CA42 y CA39/43) y siguen la orientación de su retícula; las avenidas 1, 2 y 3 siguen el plano. La posición de los conjuntos es documentada; la planta de cada recinto y la altura de los muros son inferidas.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          -4.4,
-          1.6,
-          -13.2
+          2.0,
+          3.0,
+          -5.2
         ],
         "target": [
-          1.6,
-          0.0,
-          -7.6
+          -2.0,
+          1.52,
+          -0.8
         ],
-        "fov": 31
+        "fov": 40
       }
     },
     {
       "title": "Plaza ante la Huaca de la Luna",
-      "text": "Una gran plaza se abre al pie de la fachada norte, con una rampa por el flanco este hacia la cima. La plaza y la rampa son documentadas; las dimensiones y los accesos de la escena son inferidos.",
-      "evidence": "inferred",
+      "text": "La Plaza 1 se abre al pie de la fachada norte: según el plano de 2015 se extiende unos 170 m hacia el norte-noreste y se estrecha hacia el norte. Una rampa sube a la cima por el flanco este. Plaza, orientación y rampa son documentadas; la altura de los muros, la puerta norte y el ancho al pie de la fachada son inferidos.",
+      "evidence": "documented",
       "camera": {
         "position": [
-          8.56,
-          1.2,
-          -8.2
+          8.42,
+          2.6,
+          -6.38
         ],
         "target": [
-          8,
-          0.32,
-          -2.48
+          8.0,
+          1.8,
+          -0.85
         ],
-        "fov": 29
+        "fov": 40
       }
     },
     {
       "title": "Fachada norte escalonada",
-      "text": "La fachada norte del Templo Viejo tiene unos 95 m de base, 24 m de altura y siete plataformas con relieves policromos de figuras míticas, danzantes y guerreros con prisioneros. Medidas y técnica son documentadas; los frisos de esta escena son motivos geométricos propios en la paleta moche, no una copia de la iconografía.",
+      "text": "La fachada norte del Templo Viejo tiene unos 95 m de base según el sitio oficial (el plano de 2015 da unos 75 m entre las esquinas de la plataforma I), 24 m de altura y siete plataformas con relieves policromos de figuras míticas, danzantes y guerreros con prisioneros. Los frisos de la escena son motivos geométricos propios en la paleta moche, no una copia de la iconografía.",
       "evidence": "interpretive",
       "camera": {
         "position": [
-          6.72,
-          0.2,
-          -3.36
+          7.78,
+          1.84,
+          -1.67
         ],
         "target": [
-          8.24,
-          0.44,
-          -1.92
+          7.2,
+          2.16,
+          0.54
         ],
-        "fov": 26
+        "fov": 44
       }
     },
     {
       "title": "Patio superior y afloramiento rocoso",
-      "text": "En la cima, un patio con relieves y un afloramiento rocoso integrado al templo, que imita la silueta de Cerro Blanco. Ambos son documentados; su posición exacta en la escena, la masa posterior erosionada y el Templo Nuevo esquemático al este son inferidos, y el sentido ritual de la roca es interpretativo.",
+      "text": "En la cima, un patio con relieves y un afloramiento rocoso integrado al templo, que imita la silueta de Cerro Blanco. Ambos son documentados; su posición exacta en la escena, la masa posterior erosionada (hasta el muro sur del plano) y el Templo Nuevo esquemático al este son inferidos, y el sentido ritual de la roca es interpretativo.",
       "evidence": "inferred",
       "camera": {
         "position": [
-          10.72,
-          2,
-          -2.08
+          9.48,
+          3.8,
+          1.39
         ],
         "target": [
-          8.2,
-          0.96,
-          0.24
+          6.45,
+          2.68,
+          2.23
         ],
-        "fov": 29
+        "fov": 44
       }
     }
   ],
@@ -169,7 +169,7 @@
     },
     {
       "id": "terrain",
-      "label": "Valle y Cerro Blanco",
+      "label": "Valle y Cerro Blanco (SRTM)",
       "default": true
     },
     {
@@ -203,10 +203,18 @@
     {
       "label": "OpenStreetMap — contornos de las huacas y del complejo, Cerro Blanco y río Moche (ODbL, consulta 8 dic 2026)",
       "url": "https://www.openstreetmap.org/#map=16/-8.1340/-78.9950"
+    },
+    {
+      "label": "Castillo, Uceda y March — El uso del fuego en el complejo arqueológico de las huacas del Sol y de la Luna, BIFEA 44(1), 2015 (fig. 1: plano general del complejo)",
+      "url": "https://www.redalyc.org/pdf/126/12642155003.pdf"
+    },
+    {
+      "label": "SRTM GL1 30 m (NASA/USGS) vía OpenTopoData — relieve del valle de Moche y Cerro Blanco (consulta 10 dic 2026)",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Preview v0.2. Reconstrucción artística; no es un levantamiento ni una reconstrucción histórica final. Las posiciones del Sol, la Luna, Cerro Blanco y el río Moche son marcadores aproximados tomados de OpenStreetMap, no una planimetría. Se modelan la fachada norte del Templo Viejo, la plaza, el patio superior, el núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. La traza urbana, la plaza, la posición del afloramiento, el Templo Nuevo, la altura del Sol, la forma de Cerro Blanco y las chacras son aproximadas o inferidas; los frisos son motivos propios, no la iconografía real. La función de cada huaca y el ritual son interpretativos. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Proyecto y Museo Huacas de Moche, El Peruano y Latin American Antiquity. Posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.3. Reconstrucción artística; no es un levantamiento ni una reconstrucción histórica final. El relieve es el SRTM de 30 m y la planta sigue el plano general publicado por el proyecto en 2015 (posición y orientación de la Huaca de la Luna y la Plaza 1, conjuntos del núcleo urbano y avenidas), georreferenciado por su cuadrícula; el contorno del Sol y el río siguen OpenStreetMap. Se modelan la fachada norte del Templo Viejo, la Plaza 1, el patio superior, el núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. La planta de cada recinto, la altura de los muros y del Sol, la posición del afloramiento, el Templo Nuevo y las chacras son inferidos; los frisos son motivos propios, no la iconografía real. La función de cada huaca y el ritual son interpretativos. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Proyecto y Museo Huacas de Moche; plano general del complejo en Castillo, Uceda y March (BIFEA 2015); El Peruano y Latin American Antiquity. Posiciones del Sol y del río: © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM GL1 (NASA/USGS, dominio público). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

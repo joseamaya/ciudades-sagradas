@@ -19,7 +19,7 @@ test('catálogo no descarga el visor; la ciudad sí', async ({ page }) => {
   await expect(page.locator('.city-card')).toHaveCount(CATALOG_COUNT);
   expect(requests.some((url) => url.includes(chunk))).toBe(false);
 
-  await page.locator('a[href="#/ciudad/caral"]').click();
+  await page.locator('.city-card[href="#/ciudad/caral"]').click();
   await waitForViewer(page);
   expect(requests.some((url) => url.includes(chunk))).toBe(true);
 });

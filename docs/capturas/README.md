@@ -2,8 +2,8 @@
 
 Todas las capturas de esta carpeta corresponden a **Caral Remaster v2** (LOD0/LOD1, seis paradas) salvo que se indique lo contrario.
 
-- `atlas.webp`: catálogo de ciudades en escritorio.
-- `movil-atlas.webp`: catálogo en móvil.
+- `atlas.webp`: catálogo en escritorio (1600×900): línea de tiempo, filtros, tarjetas y mapa.
+- `movil-atlas.webp`: catálogo en móvil (390×844 a ×3): portada y línea de tiempo.
 - `caral-ficha.webp`: Caral v2 con la ficha abierta.
 - `caral-limpio.webp`: Caral v2 sin interfaz (tecla H).
 - `caral-atardecer.webp` y `caral-noche.webp`: presets de luz de v2.

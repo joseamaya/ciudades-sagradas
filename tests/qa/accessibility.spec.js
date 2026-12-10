@@ -185,7 +185,7 @@ test('navegación: volver y reabrir no duplica el teclado', async ({ page }) => 
   for (let i = 0; i < 2; i += 1) {
     await page.locator('.back-link').click();
     await expect(page.locator('.city-card')).toHaveCount(cityCount);
-    await page.locator('a[href="#/ciudad/caral"]').click();
+    await page.locator('.city-card[href="#/ciudad/caral"]').click();
     await waitForViewer(page);
   }
 

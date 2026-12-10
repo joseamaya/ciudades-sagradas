@@ -15,7 +15,16 @@
     "accent": "#d9a441",
     "thumb": "cities/caral/hero.jpg",
     "summary": "Hace 5000 años, en el valle de Supe, Caral organizó plazas circulares, pirámides y conjuntos residenciales sin cerámica, sin guerra y sin metales. Es el centro urbano más antiguo de América.",
-    "monogram": "C"
+    "monogram": "C",
+    "timeline": {
+      "start": -3000,
+      "end": -1800
+    },
+    "coordinates": {
+      "lat": -10.8917,
+      "lon": -77.5214
+    },
+    "zone": "costa"
   },
   {
     "id": "chavin",
@@ -33,7 +42,16 @@
     "accent": "#b8a98f",
     "thumb": "cities/chavin/hero.jpg",
     "summary": "Centro ceremonial y oráculo en la confluencia de los ríos Mosna y Huachecsa, a 3180 m. Su templo de piedra, galerías y el Lanzón articularon el mundo Chavín. Preview v0.4 sobre la planta y el relieve reales.",
-    "monogram": "Ch"
+    "monogram": "Ch",
+    "timeline": {
+      "start": -1500,
+      "end": -550
+    },
+    "coordinates": {
+      "lat": -9.5942,
+      "lon": -77.1783
+    },
+    "zone": "sierra"
   },
   {
     "id": "chan-chan",
@@ -51,7 +69,16 @@
     "thumb": "cities/chan-chan/hero.jpg",
     "summary": "Capital del reino Chimú y ciudad de adobe más grande de América. Preview de Nik An con su planta medida en un levantamiento fotogramétrico: plaza ceremonial, audiencias, depósitos, gran huachaque, plataforma funeraria y ciudadelas vecinas.",
     "monogram": "CC",
-    "version": "v0.4"
+    "version": "v0.4",
+    "timeline": {
+      "start": 800,
+      "end": 1500
+    },
+    "coordinates": {
+      "lat": -8.11,
+      "lon": -79.0746
+    },
+    "zone": "costa"
   },
   {
     "id": "wari",
@@ -69,7 +96,16 @@
     "thumb": "cities/wari/hero.jpg",
     "summary": "Capital del primer imperio andino. Preview v0.3 del núcleo monumental sobre su relieve real: templo en D, grandes murallas, Monqachayoc, plaza y patios y Cheqo Huasi.",
     "monogram": "W",
-    "version": "v0.3"
+    "version": "v0.3",
+    "timeline": {
+      "start": 600,
+      "end": 1100
+    },
+    "coordinates": {
+      "lat": -13.06,
+      "lon": -74.1995
+    },
+    "zone": "sierra"
   },
   {
     "id": "aypate",
@@ -87,7 +123,16 @@
     "accent": "#7f9b84",
     "thumb": "cities/aypate/hero.jpg",
     "summary": "Centro administrativo y ceremonial inca en el bosque de neblina de Ayabaca. Su plaza, ushnu, kallanka y acllawasi articulaban el Qhapaq Ñan.",
-    "monogram": "Ay"
+    "monogram": "Ay",
+    "timeline": {
+      "start": 1400,
+      "end": 1532
+    },
+    "coordinates": {
+      "lat": -4.7084,
+      "lon": -79.575
+    },
+    "zone": "sierra"
   },
   {
     "id": "narihuala",
@@ -105,7 +150,16 @@
     "accent": "#c98a5a",
     "thumb": "cities/narihuala/hero.jpg",
     "summary": "Centro político y ceremonial tallán en el valle del Piura. Dos montículos de adobe, una plaza de 60 × 40 m y rampas organizan el conjunto. Preview interpretativo.",
-    "monogram": "N"
+    "monogram": "N",
+    "timeline": {
+      "start": 1000,
+      "end": 1532
+    },
+    "coordinates": {
+      "lat": -5.294477,
+      "lon": -80.687059
+    },
+    "zone": "costa"
   },
   {
     "id": "huacas-de-moche",
@@ -123,7 +177,16 @@
     "thumb": "cities/huacas-de-moche/hero.jpg",
     "summary": "Al pie de Cerro Blanco, la Huaca de la Luna y la Huaca del Sol enmarcan un núcleo urbano de talleres, viviendas y plazas. Preview de la fachada norte escalonada con frisos, la plaza, el patio superior y la Huaca del Sol conservada.",
     "monogram": "M",
-    "version": "v0.3"
+    "version": "v0.3",
+    "timeline": {
+      "start": 100,
+      "end": 850
+    },
+    "coordinates": {
+      "lat": -8.132,
+      "lon": -78.994
+    },
+    "zone": "costa"
   },
   {
     "id": "pachacamac",
@@ -141,7 +204,16 @@
     "thumb": "cities/pachacamac/hero.jpg",
     "summary": "Santuario junto a la desembocadura del Lurín, ocupado por más de mil años. Preview del núcleo monumental: Templo del Sol frente al mar, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi y dos pirámides con rampa.",
     "monogram": "P",
-    "version": "v0.3"
+    "version": "v0.3",
+    "timeline": {
+      "start": -200,
+      "end": 1533
+    },
+    "coordinates": {
+      "lat": -12.252,
+      "lon": -76.906
+    },
+    "zone": "costa"
   },
   {
     "id": "kuelap",
@@ -159,6 +231,15 @@
     "thumb": "cities/kuelap/hero.jpg",
     "summary": "Asentamiento chachapoya sobre una cresta caliza del Utcubamba, a unos 3000 m. Preview de la plataforma amurallada: muralla de hasta 20 m, accesos en embudo, casas circulares con frisos, Pueblo Alto, Torreón y Tintero.",
     "monogram": "K",
-    "version": "v0.3"
+    "version": "v0.3",
+    "timeline": {
+      "start": 600,
+      "end": 1570
+    },
+    "coordinates": {
+      "lat": -6.4177,
+      "lon": -77.9238
+    },
+    "zone": "ceja-de-selva"
   }
 ]

@@ -37,6 +37,7 @@
 - Tipografías: fuentes del sistema (Georgia, Times New Roman, sans-serif del sistema). No se distribuyen fuentes externas.
 - Three.js: MIT. Ver <https://threejs.org/>.
 - Draco (decoder de geometría): Apache 2.0. Ver <https://github.com/google/draco>.
+- Contornos del mapa del atlas: Natural Earth 1:50m Admin 0 – Countries, dominio público. Ver <https://www.naturalearthdata.com/>. Se generan con `scripts/tools/build_peru_map.py` en `src/data/peru-map.js`.
 
 ## Atribución sugerida
 

@@ -1,4 +1,4 @@
-# Chan Chan — plan 3D v0.3
+# Chan Chan — plan 3D v0.4
 
 Fecha: 4 de noviembre de 2026.
 Estado: **preview de Nik An construido; QA de hardware pendiente**.
@@ -89,3 +89,39 @@ blender --background blender/chan-chan/chanchan_lod1.blend \
 ```
 
 La construcción completa tarda unos 15–20 min en CPU: la v0.2 crea cada caja con operadores de Blender.
+
+## v0.4 (10 de diciembre de 2026)
+
+Scripts: `scripts/chan-chan/build_chanchan_highpoly_v0_4.py` (importa y modifica la v0.3) y `scripts/chan-chan/geo_chanchan.json` → `blender/chan-chan/chanchan_highpoly_v0.4.blend`.
+
+- **Fuente de la planta:** el modelo fotogramétrico «Palacio Tschudi, Chan Chan, Peru» de PolarNick239 (Zenodo 10290503, CC BY 4.0), procesado con unas 13.000 fotos aéreas y terrestres de CyArk (Open Heritage 3D). Se descarga fuera del repositorio y solo se mide: la malla y la textura del levantamiento no entran en el GLB.
+- **Medición:**
+  1. En Blender se lanza un rayo vertical cada 0,5 m sobre el modelo para obtener un mapa de alturas de ~370 × 510 m.
+  2. Las esquinas de la muralla (rectas ajustadas a la cresta) caen a < 2 m de los vértices del contorno de Nik An en OSM con un giro de 3,6° y sin cambio de escala, así que el modelo está en metros y se pasa al marco de la escena con ese giro y una traslación.
+  3. Sobre el mapa de alturas se detectan las crestas estrechas (máximos locales con caída a ambos lados en ≤ 5 m), se agrupan en tramos, se ajusta cada uno a un segmento y se fusionan los colineales. Quedan 735 tramos con posición, grosor de coronamiento y cota de cima.
+  4. Se excluyen la muralla perimetral (se modela aparte), el huachaque, los techos de protección modernos, casetas y hoyos de árboles.
+  5. El suelo de cada patio es el mapa de alturas sin muros (relleno por vecino más cercano y suavizado), a 2,5 m.
+- **Escena:** los muros se modelan de nuevo como prismas de adobe con la cota de cima medida y la base en el suelo más bajo a cada lado; los muros altos de la plaza son casi verticales. La muralla perimetral lleva su altura conservada (~8 m), no los 11,5 m inferidos de la v0.2/v0.3. Se retiran la plaza, el corredor, el altarcillo, las audiencias, los depósitos y los recintos esquemáticos de la v0.2/v0.3.
+- **Plaza principal:** ~64 × 70 m entre caras; frisos de olas y aves en las caras norte, oeste y este, alineados con los muros medidos (dibujo propio; posición inferida).
+- **Plataforma funeraria:** ~39 × 52 m, ~4 m sobre su patio hundido; 42 celdas en retícula inferida y escalera al norte (inferida).
+- **Huachaque:** suelo medido ~4 m bajo el entorno; agua y totorales inferidos.
+- **Relieve:** SRTM 30 m en una rejilla de ±2,1 km en el marco de la escena, suavizado y referido a Nik An (~22 m s. n. m. = cota 0). El mar queda a −22 m, al pie de la costa de OSM.
+- LOD0 189.036 tris; LOD1 66.117. Nueva portada y seis paradas: ingreso, plaza, audiencias, depósitos, huachaque y plataforma funeraria.
+
+![Planta medida de Nik An v0.4](./v0.4-planta.webp)
+
+![Relieve SRTM alrededor de Chan Chan](./v0.4-relieve-srtm.webp)
+
+```bash
+blender --background --python scripts/chan-chan/build_chanchan_highpoly_v0_4.py
+blender --background blender/chan-chan/chanchan_highpoly_v0.4.blend \
+  --python scripts/chan-chan/build_chanchan_lod.py -- --lod 0 --out-blend blender/chan-chan/chanchan_lod0.blend
+blender --background blender/chan-chan/chanchan_highpoly_v0.4.blend \
+  --python scripts/chan-chan/build_chanchan_lod.py -- --lod 1 --out-blend blender/chan-chan/chanchan_lod1.blend
+blender --background blender/chan-chan/chanchan_lod0.blend \
+  --python scripts/chan-chan/export_chanchan_lod.py -- --out public/cities/chan-chan/model_lod0.glb
+blender --background blender/chan-chan/chanchan_lod1.blend \
+  --python scripts/chan-chan/export_chanchan_lod.py -- --out public/cities/chan-chan/model_lod1.glb --max-texture-size 1024
+```
+
+La portada es el render de la cámara Hero (`/tmp/chanchan_highpoly_v0.4.jpg`) guardado como JPEG de calidad 86.

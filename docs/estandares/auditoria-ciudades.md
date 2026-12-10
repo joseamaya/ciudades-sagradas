@@ -14,11 +14,11 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | **Chavín** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA móvil pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK a 60 fps; faltan 1080p y móvil. Dintel/escalera y licencia documentados en `decisiones.md`; kiosco comercial bloqueado por CC BY-NC-SA. |
 | **Aypate** | `available` | `preview` · v0.5 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. |
 | **Narihualá** | `available` | `preview` · v0.2 | Interpretativa | `partial` | **Parcial; interpretativo** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Plano de sectores bloqueado: sin fuente pública y sectorización 3/4/8 en conflicto. |
-| **Chan Chan** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An sobre su contorno de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Las ciudadelas vecinas son solo contornos de contexto. |
+| **Chan Chan** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An con planta, grosor y altura conservada de los muros medidos en un levantamiento fotogramétrico (CC BY 4.0) y relieve SRTM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Las ciudadelas vecinas son solo contornos de contexto. |
 | **Wari** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental sobre relieve SRTM y posiciones de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
 | **Huacas de Moche** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. Relieve SRTM; orientación de la Luna, Plaza 1, conjuntos urbanos y avenidas del plano general de 2015; plantas de recintos inferidas. |
-| **Pachacamac** | `available` | `preview` · v0.2 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Relieve SRTM; posiciones, orientaciones y cotas de cima del levantamiento con dron de 2020; plantas internas inferidas. |
-| **Kuélap** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y muro del Pueblo Alto según OpenStreetMap (aproximados); casas en su mayoría inferidas; muralla completa sin el colapso de 2022. |
+| **Pachacamac** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Relieve SRTM; posiciones, orientaciones y cotas de cima del levantamiento con dron de 2020; plantas internas inferidas. |
+| **Kuélap** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada sobre relieve SRTM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y muro del Pueblo Alto según OpenStreetMap (aproximados); casas en su mayoría inferidas; muralla completa sin el colapso de 2022. |
 
 ## Métricas y condiciones
 
@@ -27,7 +27,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 |---|---|---|---|---|---|
 | Caral | 230.800 / 3.277.080 B | 56.332 / 799.260 B | 373,3 / 40 MB VRAM estimada | hash | `npm run validate` + QA |
 | Chavín de Huántar | 249.926 / 1.730.124 B | 42.422 / 741.056 B | 136 / 72 MB VRAM estimada | hash | `npm run validate` + QA |
-| Chan Chan | 201.426 / 2.493.324 B | 70.671 / 856.372 B | 250,7 / 74,7 MB VRAM estimada | hash | `npm run validate` + QA |
+| Chan Chan | 189.036 / 2.258.636 B | 66.117 / 863.548 B | 250,7 / 74,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Wari | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 181,3 / 85,3 MB VRAM estimada | hash | `npm run validate` + QA |
 | Aypate | 219.160 / 2.114.528 B | 33.342 / 394.772 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
@@ -47,7 +47,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 - **Chavín** cumple calidad visual y técnica para preview, pero su QA de hardware sigue abierta y el Lanzón tiene licencia CC BY-NC-SA.
 - **Aypate** cumple el gate visual/técnico con el layout y la escala de la v0.4, que la v0.5 conserva sobre un entorno con relieve SRTM; el desktop integrado 1600×900 ya pasó LOD0/LOD1. Faltan QA móvil/1080p. Cotas finas cerradas como no alcanzables; recintos periféricos diferidos. No se reabre geometría.
 - **Narihualá** es un preview interpretativo; el desktop integrado 1600×900 ya pasó LOD0/LOD1. No se eleva artificialmente al nivel de Caral ni se inventan sectores, rampas o alturas.
-- **Chan Chan** abre el preview de Nik An: arquitectura de adobe, plaza, audiencias, depósitos y reservorio. Es una lectura de conjunto; no representa las nueve ciudadelas.
+- **Chan Chan** abre el preview de Nik An: arquitectura de adobe, plaza, audiencias, depósitos, huachaque y plataforma funeraria, con la planta medida en un levantamiento desde la v0.4. No representa las nueve ciudadelas.
 - **Wari** abre el preview de su núcleo monumental: D-temples, Capillapata, Monqachayoc y Cheqo Huasi. No representa los barrios periféricos ni las 2.000 ha.
 - **Huacas de Moche** abre el preview de la Huaca de la Luna, un tramo del núcleo urbano y la Huaca del Sol conservada. Los frisos son motivos propios; el volumen perdido del Sol no se reconstruye.
 - **Pachacamac** abre el preview del núcleo monumental. Medidas documentadas de los templos y de la rampa de la pirámide III; posiciones relativas, plaza, Acllawasi y murallas inferidas.
@@ -60,11 +60,11 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 3. **Chavín:** QA móvil/1080p; dintel/escalera y licencia documentados en `decisiones.md`; no abrir kiosco comercial con el GLB actual.
 4. **Aypate:** cotas finas cerradas como no alcanzables con fuente pública; recintos periféricos diferidos, sin rehacer el layout.
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda 2026 sin plano público; la RVM solo aprueba el plano perimétrico y la sectorización 3/4/8 está en conflicto. No etiquetar sectores; solicitar el expediente técnico.
-6. **Chan Chan:** preview v0.3 de Nik An construido (contorno, huachaque y entorno de OSM); QA móvil/1080p pendiente. No modelar el interior de las otras ciudadelas sin fuentes y presupuesto.
+6. **Chan Chan:** preview v0.4 de Nik An con planta, alturas conservadas y suelos medidos en un levantamiento fotogramétrico; entorno de OSM sobre SRTM; QA móvil/1080p pendiente. No modelar el interior de las otras ciudadelas sin fuentes y presupuesto.
 7. **Wari:** preview v0.3 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
 8. **Huacas de Moche:** preview v0.3 sobre relieve SRTM, con la planta del plano general de 2015; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
 9. **Pachacamac:** preview v0.3 sobre relieve SRTM, con planta y orientación de los edificios leídas del levantamiento con dron de 2020 (georreferenciado sobre OSM) Pendiente: plantas internas por edificio y QA móvil/1080p.
-10. **Kuélap:** preview v0.2 construido, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
+10. **Kuélap:** preview v0.3 sobre relieve SRTM, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
 
 ## Criterio de actualización
 

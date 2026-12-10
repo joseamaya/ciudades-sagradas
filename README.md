@@ -9,7 +9,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 |---|---|---|---|---|---|
 | Caral | Civilización Caral · 3000–1800 a. C. | `available` | `released` · v2 | Mixta | Excepción P2 aceptada |
 | Chavín de Huántar | Cultura Chavín · 1500–550 a. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
-| Chan Chan | Reino Chimú · Siglos IX–XV d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
+| Chan Chan | Reino Chimú · Siglos IX–XV d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Wari | Cultura Wari · 600–1100 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.5 | Mixta | Parcial |
 | Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
@@ -119,7 +119,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Chavín de Huántar:** preview web v0.4 (pase v0.8) con la planta ajustada al plano PE-330 y a OpenStreetMap, relieve SRTM y ríos Mosna y Wacheqsa de OSM; Lanzón derivado de CyArk (CC BY-NC-SA 4.0) y Portada de las Falcónidas. No es una reconstrucción final.
 - **Aypate:** preview v0.5 con layout y escala contrastados con el plano de 2013, marco georreferenciado y entorno con relieve SRTM. No se reabren dimensiones; quedan cotas finas y QA móvil/1080p.
 - **Narihualá:** preview interpretativo v0.2. Montículo este y capilla desde SIGRID 2018; oeste, plaza y accesos inferidos. No es un plano arqueológico; quedan plano de sectores y QA móvil/1080p.
-- **Chan Chan:** preview v0.3 de Nik An sobre su contorno de OpenStreetMap; LOD0/LOD1, seis paradas, doble muralla, plaza y corredor con frisos de peces, aves y olas, audiencias con frisos de red, depósitos, gran huachaque y contornos de las ciudadelas vecinas. No modela el interior de las otras ciudadelas; QA de hardware pendiente.
+- **Chan Chan:** preview v0.4 de Nik An con su planta medida en un levantamiento fotogramétrico publicado (CC BY 4.0): 735 tramos de muro con su grosor y altura conservada, suelos de cada patio, plaza con frisos de aves y olas, audiencias, depósitos del anexo este, gran huachaque y plataforma funeraria; contornos de las ciudadelas vecinas sobre relieve SRTM. No modela el interior de las otras ciudadelas; QA de hardware pendiente.
 - **Wari:** preview v0.3 del núcleo monumental sobre el relieve real (SRTM); templo en D de Vegachayoc Moqo, Monqachayoc, murallas y áreas excavadas en sus posiciones de OpenStreetMap; plaza, conjuntos de patios, Cheqo Huasi y terrazas inferidos. No representa las 2.000 ha; QA de hardware pendiente.
 - **Huacas de Moche:** preview v0.3 sobre el relieve SRTM: fachada norte escalonada de la Huaca de la Luna con frisos propios, Plaza 1, patio superior, núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. Orientación de la Luna, Plaza 1, conjuntos urbanos y avenidas según el plano general publicado por el proyecto (2015); plantas de recintos inferidas. QA de hardware pendiente.
 - **Pachacamac:** preview v0.3 del núcleo monumental sobre el relieve SRTM: Templo del Sol sobre su promontorio frente al mar, Templo Viejo, Templo Pintado con murales propios, Plaza de los Peregrinos, Acllawasi, calles Norte-Sur y Este-Oeste y dos pirámides con rampa. Posiciones, orientaciones y cotas de cima según el levantamiento con dron del Ministerio de Cultura (2020); plantas internas inferidas; QA de hardware pendiente.
@@ -183,7 +183,7 @@ El repo incluye un workflow de GitHub Pages en `.github/workflows/pages.yml`. Pa
 2. **Chavín:** QA móvil/1080p del valle v0.7, decidir dintel/escalera y revisar la licencia CC BY-NC-SA del Lanzón antes de cualquier uso comercial.
 3. **Aypate:** QA de hardware y cotas finas; no reabrir el layout de la v0.4.
 4. **Narihualá:** plano arqueológico de sectores y cotas finas; mantener el carácter interpretativo.
-5. **Chan Chan:** preview v0.3 de Nik An construido, con contexto de OSM; QA móvil/1080p pendiente.
+5. **Chan Chan:** preview v0.4 de Nik An con planta medida en un levantamiento y relieve SRTM; QA móvil/1080p pendiente.
 6. **Wari:** preview v0.3 del núcleo monumental construido; QA móvil/1080p y barrios periféricos pendientes.
 7. **Huacas de Moche:** preview v0.3 sobre relieve SRTM, con la planta del plano general de 2015 georreferenciado por su cuadrícula UTM; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol ni la iconografía real de los frisos.
 8. **Pachacamac:** preview v0.3 sobre relieve SRTM, con planta y orientación de los edificios leídas del levantamiento con dron de 2020 (georreferenciado sobre OSM) Pendiente: plantas internas por edificio y QA móvil/1080p.

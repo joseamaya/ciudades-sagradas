@@ -1,6 +1,6 @@
 # Huacas de Moche — dossier de fuentes
 
-**Estado:** preview 3D v0.2 desde el 8 de diciembre de 2026 (v0.1 el 7 de diciembre; `available`, `preview`); ver `docs/remaster/huacas-de-moche/`.
+**Estado:** preview 3D v0.3 desde el 10 de diciembre de 2026 (v0.1 el 7 y v0.2 el 8 de diciembre; `available`, `preview`); ver `docs/remaster/huacas-de-moche/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -12,7 +12,7 @@
 | Período | Ocupación moche c. 100–850 d. C.; ocupación posterior hasta c. 1500 | documentado |
 | Ubicación | Distrito de Moche (la resolución de 2026 incluye Laredo), provincia de Trujillo, región La Libertad | documentado |
 | Coordenadas | −8,132, −78,994 | aproximadas (fuente secundaria) |
-| Altitud | Sin dato verificado | no se publica |
+| Altitud | Llanura a ~30–50 m s. n. m.; Plaza 1 de la Luna a ~43 m; Cerro Blanco hasta ~360 m | SRTM 30 m (medido; suaviza los montículos) |
 | Extensión | 103,48 ha de la zona monumental (expediente técnico de 2010); actualización catastral en trámite de ~434 ha | documentado; la ampliación no está aprobada |
 | Huaca del Sol | ~345 × 160 m y ~40 m de altura original; ~140 millones de adobes (sitio oficial). Otras fuentes: ~50 m de altura original y más de 130 millones de adobes | estimaciones |
 | Huaca de la Luna | Fachada norte del Templo Viejo: ~95 m de base, ~24 m de altura, siete plataformas escalonadas | documentado |
@@ -64,4 +64,15 @@ Alcance aplicado en el preview v0.1: Huaca de la Luna (Templo Viejo con su facha
 
 ## Preview v0.2: posiciones
 
-Desde la v0.2, la escena sitúa el contorno conservado de la Huaca del Sol, el contorno del complejo, la cumbre de Cerro Blanco y el curso del río Moche según OpenStreetMap. Las posiciones son coherentes con la descripción del sitio: el Sol a unos 600 m al noroeste de la Luna, la Luna al pie de Cerro Blanco y el río a 1,5–2 km al noroeste, con la campiña de Moche entre ambos. OSM también marca el museo de sitio y la boletería, que no se modelan. No sustituye una planimetría publicada.
+Desde la v0.2, la escena sitúa el contorno conservado de la Huaca del Sol, el contorno del complejo, la cumbre de Cerro Blanco y el curso del río Moche según OpenStreetMap. Las posiciones son coherentes con la descripción del sitio: el Sol a unos 600 m al noroeste de la Luna, la Luna al pie de Cerro Blanco y el río a 1,5–2 km al noroeste, con la campiña de Moche entre ambos. OSM también marca el museo de sitio y la boletería, que no se modelan. No sustituye una planimetría publicada; desde la v0.3 se usa la del proyecto (ver abajo).
+
+## Preview v0.3: plano general de 2015 y relieve SRTM
+
+Fuente: Castillo Luján, F., Uceda Castillo, S. y March, R. J. (2015). [*El uso del fuego en el complejo arqueológico de las huacas del Sol y de la Luna, Perú*](https://www.redalyc.org/pdf/126/12642155003.pdf). *Bulletin de l'Institut français d'études andines* 44(1), fig. 1: «Plano general del Complejo Arqueológico Huacas del Sol y de la Luna». El plano trae cuadrícula UTM rotulada cada 100 m, norte y escala gráfica de 200 m. Solo se leen coordenadas; no se reproduce la figura.
+
+- **Georreferenciación (documentado):** por la cuadrícula UTM 17S; la escala gráfica confirma la escala al 0,5 %. El datum es WGS84: el contorno conservado de la Huaca del Sol en OpenStreetMap cae a ≤10 m del polígono del plano (con PSAD56 el desfase sería de cientos de metros) y el abultamiento del SRTM cae sobre la plataforma I.
+- **Huaca de la Luna (documentado):** la plataforma I es un cuadrilátero con su borde norte girado ~30°; la fachada mira a N30°E. El plano da ~75 m entre las esquinas de ese borde; el sitio oficial da ~95 m de base para la fachada. La escena conserva los 95 m, centrados en el eje del plano (**discrepancia abierta**: puede deberse a la fase representada o a cómo se mide la base).
+- **Plaza 1 (documentado / inferido):** se extiende ~170 m al norte-noreste de la fachada y se estrecha hacia el norte (borde este oblicuo). La altura de los muros y la puerta norte son inferidas.
+- **Núcleo urbano (documentado / inferido):** el plano registra los conjuntos arquitectónicos excavados CA5, CA7, CA9, CA17, CA21, CA27, CA30, CA35, CA42 y CA39/43 y las avenidas 1, 2 y 3 (líneas discontinuas). La escena agrupa recintos donde están esos conjuntos y con la orientación de su retícula (~21°); la planta de cada recinto es inferida. Los muros largos entre el Sol y el CA42 no se modelan.
+- **Huaca del Sol:** se mantiene el contorno OSM, coherente con el plano. La altura conservada sigue siendo inferida: el SRTM la registra a ~48 m s. n. m. sobre una llanura de ~30 m, pero promedia celdas de 30 m y subestima los montículos (en la Luna da ~64 m).
+- **Relieve:** SRTM GL1 de 30 m vía OpenTopoData (dominio público), en `scripts/huacas-de-moche/geo_moche.json`. Sustituye el Cerro Blanco esquemático de la v0.2; su cumbre (~360 m) cae a unos 30 m del marcador OSM.

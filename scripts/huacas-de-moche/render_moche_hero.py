@@ -1,7 +1,7 @@
-"""Renderiza la portada de Huacas de Moche (hero.jpg) desde la escena v0.2.
+"""Renderiza la portada de Huacas de Moche (hero.jpg) desde la escena v0.3.
 
 Uso:
-  blender --background blender/huacas-de-moche/moche_highpoly_v0.2.blend \
+  blender --background blender/huacas-de-moche/moche_highpoly_v0.3.blend \
     --python scripts/huacas-de-moche/render_moche_hero.py -- /tmp/moche_hero.png
 
 Después se guarda como JPEG 1600x900 calidad 86 en public/cities/huacas-de-moche/hero.jpg.

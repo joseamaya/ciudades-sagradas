@@ -280,7 +280,7 @@
       "period": "100–850 d. C.",
       "availability": "available",
       "maturity": "preview",
-      "version": "v0.2",
+      "version": "v0.3",
       "evidence": "mixed",
       "qa": "partial",
       "stops": 6,
@@ -288,31 +288,31 @@
       "models": {
         "0": {
           "path": "cities/huacas-de-moche/model_lod0.glb",
-          "triangles": 180946,
-          "bytes": 2572944,
+          "triangles": 153532,
+          "bytes": 2550088,
           "images": 17,
           "materials": 14,
           "primitives": 18,
-          "sha256": "9d0059bb30f96391cc04432e6ebd9361cde71be1c481d80164e4618c0fc8ba27",
-          "calls": 15,
+          "sha256": "9a46db56759f615e202aab73ef217eb924de23b658ae576111c744e3e3e1395f",
+          "calls": 18,
           "textureMB": 314.7,
-          "textureSource": "docs/qa/resultados/huacas-de-moche-v02-desktop-2026-12-08/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod0.json",
-          "qaSource": "docs/qa/resultados/huacas-de-moche-v02-desktop-2026-12-08/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod0.json",
-          "qaGeneratedAt": "2026-12-08T20:32:00.316Z"
+          "textureSource": "docs/qa/resultados/huacas-de-moche-v03-desktop-2026-12-10/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/huacas-de-moche-v03-desktop-2026-12-10/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-10T15:06:11.969Z"
         },
         "1": {
           "path": "cities/huacas-de-moche/model_lod1.glb",
-          "triangles": 52638,
-          "bytes": 778648,
+          "triangles": 45883,
+          "bytes": 768560,
           "images": 17,
           "materials": 13,
           "primitives": 14,
-          "sha256": "34e2bb6cf057c37d3a43cff1233d059646b5302d7a58e1b4dacafe819223c998",
-          "calls": 13,
+          "sha256": "55c47ef29b7fc4dff6adfbf63cea87a8d91ffa7afe06d04cea7c3603476c8897",
+          "calls": 15,
           "textureMB": 90.7,
-          "textureSource": "docs/qa/resultados/huacas-de-moche-v02-desktop-2026-12-08/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod1.json",
-          "qaSource": "docs/qa/resultados/huacas-de-moche-v02-desktop-2026-12-08/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod1.json",
-          "qaGeneratedAt": "2026-12-08T20:32:07.819Z"
+          "textureSource": "docs/qa/resultados/huacas-de-moche-v03-desktop-2026-12-10/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/huacas-de-moche-v03-desktop-2026-12-10/chromium-desktop-1080p_huacas-de-moche-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-10T15:06:18.766Z"
         }
       },
       "fallback": null

@@ -1,4 +1,4 @@
-# Huacas de Moche — plan 3D v0.1
+# Huacas de Moche — plan 3D v0.3
 
 Fecha: 7 de diciembre de 2026.
 Estado: **preview construido; QA de hardware pendiente**.
@@ -79,4 +79,38 @@ blender --background blender/huacas-de-moche/moche_highpoly_v0.2.blend \
   --python scripts/huacas-de-moche/render_moche_hero.py -- /tmp/moche_hero.png
 ```
 
-La escena v0.1 (`moche_highpoly_v0.1.blend` y `build_moche_highpoly.py`) se conserva; `build_moche_lod.py` parte ahora de la v0.2.
+La escena v0.1 (`moche_highpoly_v0.1.blend` y `build_moche_highpoly.py`) se conserva; desde la v0.3, `build_moche_lod.py` parte de la v0.3.
+
+## v0.3 (10 de diciembre de 2026)
+
+Script: `scripts/huacas-de-moche/build_moche_highpoly_v0_3.py` → `blender/huacas-de-moche/moche_highpoly_v0.3.blend`. Reutiliza materiales, frisos, río, recintos y la Huaca de la Luna de la v0.1/v0.2; datos en `scripts/huacas-de-moche/geo_moche.json`. Se conserva el marco de la v0.2 (local OSM + (200, 10) m).
+
+- **Fuente de planta:** plano general del complejo en Castillo, Uceda y March (BIFEA 44(1), 2015, fig. 1), georreferenciado por su cuadrícula UTM 17S WGS84 (escala comprobada con la barra de 200 m). Se leyeron coordenadas; no se reproduce la figura. Detalle en [`docs/fuentes/huacas-de-moche.md`](../../fuentes/huacas-de-moche.md#preview-v03-plano-general-de-2015-y-relieve-srtm).
+- **Terreno:** SRTM de 30 m (±1,6 km) y 225 m (±4,5 km), bicúbico, en cota absoluta; malla de 11 m en el núcleo y anillos más gruesos hasta 4,4 km. Explanadas bajo la Luna y la Plaza 1 (43 m) y bajo la huella estimada del Sol (31 m). Cerro Blanco sale del SRTM (~360 m); la v0.2 lo modelaba con lóbulos esquemáticos. La textura funde sus bordes a arenal liso para que el terreno exterior no muestre franjas.
+- **Huaca de la Luna:** se construye como en la v0.1 y se gira −30° con la fachada centrada en el punto medio del borde norte de la plataforma I del plano. La base se mantiene en 95 m (el plano da ~75 m; ver dossier). La masa posterior se recorta a ~110 m tras la fachada, hasta el muro sur del plano.
+- **Plaza 1:** losa trapezoidal según el plano (~170 m hacia N30°E; borde este oblicuo hasta ~55 m de ancho al norte), muros de 3 m y puerta norte inferida.
+- **Núcleo urbano:** recintos de la v0.2 girados −21°, agrupados en los conjuntos del plano (banda CA7–CA35, CA21, CA42 y CA39/43, CA5 y restos dispersos al sur y al oeste) más un recinto mayor al oeste de la Luna; avenidas 1, 2 y 3 pintadas en el terreno con muros bajos discontinuos.
+- **Huaca del Sol:** mismo volumen conservado y huella estimada que la v0.2, apoyado en la explanada; su contorno OSM coincide con el plano a ≤10 m.
+- **Cámaras:** nueva portada desde el noroeste con la Luna, la Plaza 1, el núcleo urbano y Cerro Blanco; paradas recalculadas en cota absoluta.
+- LOD0 153.532 tris; LOD1 45.883 (la v0.2 tenía 180.946 y 52.638).
+- **Límites:** plantas de recintos, altura de muros, altura del Sol y Templo Nuevo inferidos; discrepancia abierta en la base de la fachada; los muros largos entre el Sol y el CA42 no se modelan.
+
+![Planta del modelo v0.3, vista cenital](./v0.3-planta.webp)
+
+![Vista general v0.3 sobre el relieve SRTM](./v0.3-relieve-srtm.webp)
+
+```bash
+blender --background --python scripts/huacas-de-moche/build_moche_highpoly_v0_3.py
+blender --background blender/huacas-de-moche/moche_highpoly_v0.3.blend \
+  --python scripts/huacas-de-moche/build_moche_lod.py -- --lod 0 --out-blend blender/huacas-de-moche/moche_lod0.blend
+blender --background blender/huacas-de-moche/moche_highpoly_v0.3.blend \
+  --python scripts/huacas-de-moche/build_moche_lod.py -- --lod 1 --out-blend blender/huacas-de-moche/moche_lod1.blend
+blender --background blender/huacas-de-moche/moche_lod0.blend \
+  --python scripts/huacas-de-moche/export_moche_lod.py -- --out public/cities/huacas-de-moche/model_lod0.glb
+blender --background blender/huacas-de-moche/moche_lod1.blend \
+  --python scripts/huacas-de-moche/export_moche_lod.py -- --out public/cities/huacas-de-moche/model_lod1.glb --max-texture-size 1024
+blender --background blender/huacas-de-moche/moche_highpoly_v0.3.blend \
+  --python scripts/huacas-de-moche/render_moche_hero.py -- /tmp/moche_hero.png
+```
+
+La portada se guarda como JPEG 1600×900, calidad 86.

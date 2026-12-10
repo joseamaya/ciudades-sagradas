@@ -16,7 +16,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | **Narihualá** | `available` | `preview` · v0.2 | Interpretativa | `partial` | **Parcial; interpretativo** | Desktop integrado 1600×900 LOD0/LOD1 OK; faltan 1080p y móvil. Plano de sectores bloqueado: sin fuente pública y sectorización 3/4/8 en conflicto. |
 | **Chan Chan** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An sobre su contorno de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Las ciudadelas vecinas son solo contornos de contexto. |
 | **Wari** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental sobre relieve SRTM y posiciones de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
-| **Huacas de Moche** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. Posiciones de OpenStreetMap (aproximadas). |
+| **Huacas de Moche** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. Relieve SRTM; orientación de la Luna, Plaza 1, conjuntos urbanos y avenidas del plano general de 2015; plantas de recintos inferidas. |
 | **Pachacamac** | `available` | `preview` · v0.2 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Relieve SRTM; posiciones, orientaciones y cotas de cima del levantamiento con dron de 2020; plantas internas inferidas. |
 | **Kuélap** | `available` | `preview` · v0.1 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y muro del Pueblo Alto según OpenStreetMap (aproximados); casas en su mayoría inferidas; muralla completa sin el colapso de 2022. |
 
@@ -31,7 +31,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Wari | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 181,3 / 85,3 MB VRAM estimada | hash | `npm run validate` + QA |
 | Aypate | 219.160 / 2.114.528 B | 33.342 / 394.772 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 | Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
-| Huacas de Moche | 180.946 / 2.572.944 B | 52.638 / 778.648 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
+| Huacas de Moche | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Pachacamac | 188.106 / 2.939.220 B | 56.651 / 1.189.852 B | 378,7 / 154,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Kuélap | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 <!-- metrics:auditoria-metricas:end -->
@@ -62,7 +62,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda 2026 sin plano público; la RVM solo aprueba el plano perimétrico y la sectorización 3/4/8 está en conflicto. No etiquetar sectores; solicitar el expediente técnico.
 6. **Chan Chan:** preview v0.3 de Nik An construido (contorno, huachaque y entorno de OSM); QA móvil/1080p pendiente. No modelar el interior de las otras ciudadelas sin fuentes y presupuesto.
 7. **Wari:** preview v0.3 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
-8. **Huacas de Moche:** preview v0.2 construido, con posiciones de OpenStreetMap; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
+8. **Huacas de Moche:** preview v0.3 sobre relieve SRTM, con la planta del plano general de 2015; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
 9. **Pachacamac:** preview v0.3 sobre relieve SRTM, con planta y orientación de los edificios leídas del levantamiento con dron de 2020 (georreferenciado sobre OSM) Pendiente: plantas internas por edificio y QA móvil/1080p.
 10. **Kuélap:** preview v0.2 construido, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
 

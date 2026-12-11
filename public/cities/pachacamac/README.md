@@ -3,10 +3,10 @@
 <!-- metrics:city:pachacamac:start -->
 **Estado canónico:** `available` · `preview` · v0.4 · evidencia mixta · QA `partial`.
 
-| Modelo | Triángulos | Bytes | Imágenes | Primitivas |
+| Modelo | Triángulos | Bytes | Imágenes | Draw calls |
 |---|---:|---:|---:|---:|
-| LOD0 | 159.942 | 2.498.296 | 24 | 16 |
-| LOD1 | 58.940 | 1.044.252 | 24 | 15 |
+| LOD0 | 159.942 | 2.498.296 | 24 | 17 |
+| LOD1 | 58.940 | 1.044.252 | 24 | 16 |
 <!-- metrics:city:pachacamac:end -->
 
 - Estado: **preview navegable**. `availability: "available"`, `maturity: "preview"`, `version: "v0.4"`, `evidence: "mixed"`, `qa: "partial"`.

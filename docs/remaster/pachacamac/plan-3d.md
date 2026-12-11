@@ -34,7 +34,7 @@ blender --background blender/pachacamac/pachacamac_lod1.blend \
 
 ## Siguiente versión
 
-- Consultar el levantamiento con dron del Ministerio de Cultura (2020) y ajustar posiciones y dimensiones.
+- Contrastar el detalle de las trazas con nuevas planimetrías o alzados publicados; no inventar alturas ni elementos no medidos.
 - QA de hardware real (#71).
 
 ## Criterios de aceptación
@@ -116,7 +116,7 @@ Script: `scripts/pachacamac/build_pachacamac_highpoly_v0_4.py` → `blender/pach
 - **Cambios de rigor:** se retiran las hornacinas repetidas, el recinto superior y la escalinata este no verificada del Templo del Sol; los motivos murales, pedestales, patios y rampas tipo del Templo Pintado; los patios, graderías, puquio y cisternas esquemáticos del Acllawasi; y los patios, postes y depósitos tipo de las pirámides con rampa. La descripción de la rampa y el recinto del Templo Viejo se conserva como evidencia textual, con geometría simplificada.
 - **Alturas:** los MDE publicados dan máximos de Sol 88 m, Pintado 48,1 m, Viejo 61 m, pirámide 1 35,8 m y pirámide 2 49,5 m. Las tres primeras informan el volumen general; para las pirámides se usa como apoyo la cota baja del MDE, sin reconstruir el desnivel ni la elevación de las plataformas.
 - **Resultado:** high-poly 159.942 triángulos (ciudad 62.252; terreno 86.808; props 10.450; escala 432). LOD0 159.942 tris / 2.498.296 bytes; LOD1 58.940 tris / 1.044.252 bytes; ambos GLB usan Draco y tienen 24 imágenes. El render de comprobación se generó en `/tmp/pachacamac_highpoly_v0.4.jpg`; la portada actualizada es `public/cities/pachacamac/hero.jpg`.
-- **Validación:** `npm run validate`, `npm run build` y `npm test` correctos (34 tests). Benchmark SwiftShader y QA Playwright pendientes de completar; no se declara `released` sin QA de hardware.
+- **Validación:** `npm run validate`, `npm run build` y `npm test` correctos (34 tests). Benchmark `npm run bench -- --city pachacamac --qa` completo: LOD0 17 calls / 159.942 tris / 4,7 fps y LOD1 16 calls / 58.940 tris / 6,0 fps en SwiftShader, móvil automático 14 calls / 58.940 tris / 16,5 fps, más las seis paradas, luces, fallback sin LOD0, offline, panel móvil y kiosco; sin errores de consola salvo el 404 esperado al bloquear LOD0. QA Playwright Chromium 1600×900: 126/126 pruebas. Informe en `docs/qa/resultados/pachacamac-v04-desktop-2026-12-11/`. Las cifras son SwiftShader, no GPU física; QA de hardware real pendiente y no se declara `released`.
 
 ```bash
 blender --background --python scripts/pachacamac/build_pachacamac_highpoly_v0_4.py

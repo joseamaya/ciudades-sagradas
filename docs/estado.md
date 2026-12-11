@@ -15,7 +15,7 @@ Cada ciudad declara cuatro ejes independientes:
 | `evidence` | `documented`, `mixed`, `interpretive`, `not-applicable` | Nivel general de evidencia de la reconstrucción. |
 | `qa` | `passed`, `partial`, `pending`, `waived`, `not-applicable` | Estado de la QA en hardware real. |
 
-Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o `interpretive`. La UI lo muestra con etiquetas discretas y una leyenda.
+Cada parada del recorrido declara además `evidence`: `documented`, `inferred`, `interpretive` o `mixed`. La UI lo muestra con etiquetas discretas y una leyenda.
 
 ## Estado actual
 
@@ -31,10 +31,17 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred` o
 | Huacas de Moche | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Pachacamac | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Kuélap | `available` | `preview` · v0.3 | Mixta | `partial` |
+| Áspero | `research` | `research` | No aplica | No aplica |
+| Chankillo | `research` | `research` | No aplica | No aplica |
+| El Brujo | `research` | `research` | No aplica | No aplica |
+| Túcume | `research` | `research` | No aplica | No aplica |
+| Marcahuamachuco | `research` | `research` | No aplica | No aplica |
 <!-- metrics:estado-status:end -->
 
 ## Hecho
 
+- El catálogo distingue tipologías de sitio (ciudad, asentamiento urbano, centro ceremonial, santuario, observatorio, complejo funerario, entre otras) y combina filtros por tipo y región; ya no presenta todas las entradas como ciudades.
+- Las nueve escenas navegables enlazan cada parada a fuentes concretas mediante `sourceIds`. La evidencia de parada admite `mixed` cuando una forma documentada incluye detalles inferidos o interpretativos. Cinco candidaturas (Áspero, Chankillo, El Brujo, Túcume y Marcahuamachuco) entran como fichas `research`, sin modelos.
 - Repositorio independiente con Vite + Three.js.
 - OpenCode configurado con MCP de Blender y skills MIT en `.agents/skills/`.
 - **Caral Remaster v2** es la referencia técnica. Contenido cerrado como ciudad representativa: volúmenes y sectores principales, high-poly en Pirámide Mayor, Plaza Mayor, Anfiteatro y Altar Circular. No es un inventario 1:1 de los 32 edificios públicos.
@@ -193,7 +200,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 - Wari v0.1 es un preview del núcleo monumental; no representa las 2.000 ha ni los barrios periféricos. El corte de Monqachayoc es interpretativo.
 - Narihualá no tiene plano arqueológico de sectores; su sectorización I–III no se asigna.
 - Wari no está en la Lista del Patrimonio Mundial; su ficha se basa en Ministerio de Cultura y academia.
-- La caché del service worker no usa LRU: el catálogo actual acota los GLB a las seis ciudades con modelo × LOD0/LOD1 más el fallback v1 (≈13 modelos). Se añadirá poda si crece el catálogo.
+- La caché del service worker no usa LRU: el catálogo actual carga hasta las nueve ciudades con modelo × LOD0/LOD1 más el fallback v1 de Caral (≈19 modelos). Se añadirá poda si crece el catálogo.
 
 ## Próximo paso recomendado
 

@@ -38,12 +38,12 @@
   "maxDistance": 200,
   "camera": {
     "position": [
-      -16.0,
+      -16,
       9.25,
-      20.0
+      20
     ],
     "target": [
-      2.0,
+      2,
       -0.16,
       -4.4
     ],
@@ -59,20 +59,25 @@
         "position": [
           20.8,
           13.65,
-          24.0
+          24
         ],
         "target": [
-          0.0,
+          0,
           0.16,
           -3.2
         ],
         "fov": 37
-      }
+      },
+      "sourceIds": [
+        "mincetur-complejo-arqueologico-wari-ficha-1125",
+        "openstreetmap-vegachayoc-moqo-monqachayoc-mausoleos-es",
+        "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
+      ]
     },
     {
       "title": "Templo en D de Vegachayoc Moqo",
       "text": "El templo en D es una de las formas diagnósticas de Wari. Aquí se levanta sobre la estructura circular que OpenStreetMap marca en Vegachayoc Moqo, con el lado recto al norte y un único acceso en su eje, como describen las fuentes. El muro curvo con nichos y el altar se apoyan en las descripciones; la altura de los muros, la plataforma y la cubierta son inferidas.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           3.37,
@@ -85,7 +90,13 @@
           -7.3
         ],
         "fov": 33
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-museo-de-sitio-wari",
+        "mincetur-complejo-arqueologico-wari-ficha-1125",
+        "the-metropolitan-museum-of-art-wari-imperial-art",
+        "revistas-ipgh-wari-urbanization-open-access"
+      ]
     },
     {
       "title": "Plaza y patio hundido",
@@ -103,17 +114,21 @@
           -3.52
         ],
         "fov": 37
-      }
+      },
+      "sourceIds": [
+        "revistas-ipgh-wari-urbanization-open-access",
+        "openstreetmap-vegachayoc-moqo-monqachayoc-mausoleos-es"
+      ]
     },
     {
       "title": "Las grandes murallas",
       "text": "Los sectores de Wari se cierran con murallas de pirca que en Capillapata conservan más de 8 m de altura. Los tramos del modelo siguen las murallas mapeadas en OpenStreetMap, que no indica a qué sector pertenecen; su altura y derrumbe son inferidos. Dentro del gran recinto del norte se ubican, como hipótesis, conjuntos de patios rodeados de galerías.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           3.2,
           1.7,
-          -12.0
+          -12
         ],
         "target": [
           11.2,
@@ -121,12 +136,17 @@
           -17.6
         ],
         "fov": 35
-      }
+      },
+      "sourceIds": [
+        "mincetur-complejo-arqueologico-wari-ficha-1125",
+        "openstreetmap-vegachayoc-moqo-monqachayoc-mausoleos-es",
+        "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
+      ]
     },
     {
       "title": "Monqachayoc: mausoleo y galerías",
       "text": "Monqachayoc se asocia a mausoleos y galerías subterráneas. El recinto hundido se abre junto al mausoleo que marca OpenStreetMap, rodeado por la huella de las áreas excavadas; la profundidad, el mausoleo de losas y el interior son interpretativos.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           1.04,
@@ -139,12 +159,17 @@
           5.92
         ],
         "fov": 33
-      }
+      },
+      "sourceIds": [
+        "mincetur-complejo-arqueologico-wari-ficha-1125",
+        "openstreetmap-vegachayoc-moqo-monqachayoc-mausoleos-es",
+        "ministerio-de-cultura-museo-de-sitio-wari"
+      ]
     },
     {
       "title": "Cheqo Huasi y el valle",
       "text": "Cheqo Huasi reúne galerías de dos niveles con filas de nichos y ménsulas de piedra. La arquitectura está documentada, pero las fuentes consultadas no dan su posición: aquí se ubica al este del núcleo como hipótesis, igual que el número de galerías y su altura.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           13.28,
@@ -157,7 +182,12 @@
           -4.16
         ],
         "fov": 33
-      }
+      },
+      "sourceIds": [
+        "mincetur-complejo-arqueologico-wari-ficha-1125",
+        "the-metropolitan-museum-of-art-wari-imperial-art",
+        "revistas-ipgh-wari-urbanization-open-access"
+      ]
     }
   ],
   "layers": [
@@ -185,39 +215,48 @@
   "sources": [
     {
       "label": "Ministerio de Cultura — Museo de Sitio Wari",
-      "url": "https://museos.cultura.pe/museos/museo-de-sitio-wari"
+      "url": "https://museos.cultura.pe/museos/museo-de-sitio-wari",
+      "id": "ministerio-de-cultura-museo-de-sitio-wari"
     },
     {
       "label": "Mincetur — Complejo Arqueológico Wari (ficha 1125)",
-      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=1125"
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=1125",
+      "id": "mincetur-complejo-arqueologico-wari-ficha-1125"
     },
     {
       "label": "Ministerio de Cultura — acciones en el Complejo Arqueológico Wari (2025)",
-      "url": "https://www.gob.pe/institucion/cultura/noticias/1307463-ministerio-de-cultura-rinde-homenaje-a-luis-guillermo-lumbreras-y-anuncia-acciones-de-recuperacion-del-patrimonio-en-ayacucho"
+      "url": "https://www.gob.pe/institucion/cultura/noticias/1307463-ministerio-de-cultura-rinde-homenaje-a-luis-guillermo-lumbreras-y-anuncia-acciones-de-recuperacion-del-patrimonio-en-ayacucho",
+      "id": "ministerio-de-cultura-acciones-en-el-complejo-arqueolo"
     },
     {
       "label": "Ministerio de Cultura — proyecto de conservación de Wari (2022)",
-      "url": "https://www.gob.pe/institucion/cultura/noticias/641571-ayacucho-ministerio-de-cultura-impulsa-proyecto-para-mejorar-y-conservar-el-complejo-arqueologico-wari"
+      "url": "https://www.gob.pe/institucion/cultura/noticias/641571-ayacucho-ministerio-de-cultura-impulsa-proyecto-para-mejorar-y-conservar-el-complejo-arqueologico-wari",
+      "id": "ministerio-de-cultura-proyecto-de-conservacion-de-wari"
     },
     {
       "label": "The Metropolitan Museum of Art — Wari Imperial Art",
-      "url": "https://www.metmuseum.org/essays/wari-imperial-art"
+      "url": "https://www.metmuseum.org/essays/wari-imperial-art",
+      "id": "the-metropolitan-museum-of-art-wari-imperial-art"
     },
     {
       "label": "Revistas IPGH — Wari urbanization (open access)",
-      "url": "https://www.revistasipgh.org/index.php/rearam/article/download/6051/6812"
+      "url": "https://www.revistasipgh.org/index.php/rearam/article/download/6051/6812",
+      "id": "revistas-ipgh-wari-urbanization-open-access"
     },
     {
       "label": "PROMPERÚ/Mincul — guía práctica Ayacucho–Wari",
-      "url": "https://cdn.www.gob.pe/uploads/document/file/5534841/4924195-ayacucho_gppv_espanol.pdf"
+      "url": "https://cdn.www.gob.pe/uploads/document/file/5534841/4924195-ayacucho_gppv_espanol.pdf",
+      "id": "promperu-mincul-guia-practica-ayacucho-wari"
     },
     {
       "label": "OpenStreetMap — Vegachayoc Moqo, Monqachayoc, mausoleos, estructuras circulares, murallas y áreas excavadas (ODbL, consulta 8 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=17/-13.0600/-74.1995"
+      "url": "https://www.openstreetmap.org/#map=17/-13.0600/-74.1995",
+      "id": "openstreetmap-vegachayoc-moqo-monqachayoc-mausoleos-es"
     },
     {
       "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
     }
   ],
   "disclaimer": "Preview v0.3 del núcleo monumental de Wari. Reconstrucción artística; no representa las 2.000 ha del sitio ni una reconstrucción histórica final. El relieve sigue el modelo SRTM de 30 m. Las posiciones del templo en D de Vegachayoc Moqo, de Monqachayoc, de otras dos estructuras circulares, de las murallas y de las áreas excavadas siguen OpenStreetMap, que no nombra el sector de cada muralla. La plaza, los grupos de patio, Cheqo Huasi, las terrazas y los barrios son inferidos y se ubican donde no chocan con lo mapeado. Alturas, cubiertas, enlucidos, número de galerías y profundidad de Monqachayoc son inferidos o interpretativos. Sin imágenes oficiales ni texturas de IA.",
@@ -226,5 +265,9 @@
     "fill": 0.45,
     "hemiIntensity": 0.3,
     "envIntensity": 0.7
-  }
+  },
+  "siteTypes": [
+    "city",
+    "administrative-center"
+  ]
 }

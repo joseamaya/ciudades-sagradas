@@ -1,0 +1,46 @@
+{
+  "id": "tucume",
+  "name": "Túcume",
+  "subtitle": "El complejo de las pirámides de Lambayeque",
+  "culture": "Lambayeque/Sicán · Chimú · Inca",
+  "period": "Ca. siglo X–1532 d. C.",
+  "region": "Valle de La Leche, Lambayeque",
+  "siteTypes": [
+    "monumental-complex",
+    "urban-settlement"
+  ],
+  "coordinates": {
+    "lat": -6.51559,
+    "lon": -79.84487
+  },
+  "elevation": "Aprox. 80 m s. n. m.",
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "summary": "Complejo urbano y monumental de Lambayeque/Sicán organizado alrededor del Cerro La Raya o Purgatorio. Huaca Larga y Huaca Las Balsas permiten estudiar escalas y programas arquitectónicos distintos.",
+  "sources": [
+    {
+      "id": "mincetur-tucume",
+      "label": "Mincetur — Complejo Arqueológico Túcume (ficha 3792)",
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=3792"
+    },
+    {
+      "id": "heyerdahl-sandweiss-narvaez-1995",
+      "label": "Heyerdahl, Sandweiss y Narváez — Pyramids of Túcume (1995), registro bibliográfico",
+      "url": "https://search.lib.uiowa.edu/primo-explore/fulldisplay?adaptor=Local%20Search%20Engine&context=L&docid=01IOWA_ALMA21474220070002771&lang=en_US"
+    },
+    {
+      "id": "narvaez-2019-tucume",
+      "label": "Narváez — investigación arqueológica sobre Túcume (Chungara, 2019)",
+      "url": "https://chungara.cl/Vols/2019/51-2/010-L_NARVAEZ.pdf"
+    },
+    {
+      "id": "mincul-las-balsas-2026",
+      "label": "Ministerio de Cultura — intervención de emergencia en Huaca Las Balsas",
+      "url": "https://www.gob.pe/institucion/cultura/noticias/1338803-ministerio-de-cultura-anuncia-intervencion-de-emergencia-en-huaca-las-balsas-de-tucume-ante-amenaza-de-intensas-lluvias-en-lambayeque"
+    }
+  ],
+  "disclaimer": "Ficha de investigación, no reconstrucción 3D. La cifra de huacas y la secuencia de ocupación deben contrastarse por sector. Gran parte del complejo no está excavada; la monografía con planimetría detallada requiere consulta bibliográfica y autorización antes de reutilizar figuras. No extrapolar un edificio excavado al conjunto entero.",
+  "credits": "Referencias consultadas el 11 de diciembre de 2026. La ubicación del catálogo es aproximada; no se reutilizan planos, fotografías ni materiales gráficos."
+}

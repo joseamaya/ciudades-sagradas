@@ -10,7 +10,7 @@ test('atlas: catálogo completo, aviso de preview y badges', async ({ page }, te
   await expect(page.locator('.catalog__notice')).toContainText('Preview público');
   await expect(page.locator('.catalog__notice')).toContainText('Caral v2 es la referencia');
   await expect(page.locator('.catalog__notice')).toContainText('La QA de hardware está en curso');
-  await expect(page.locator('.catalog__stats')).toContainText(`${CATALOG_COUNT} ciudades`);
+  await expect(page.locator('.catalog__stats')).toContainText(`${CATALOG_COUNT} sitios`);
   await expect(page.locator('.catalog__stats')).toContainText('5000');
   await expect(page.locator('.city-card__status')).toHaveCount(CATALOG_COUNT);
   await expect(page.locator('.city-card .badge')).toHaveCount(CATALOG_COUNT);
@@ -131,10 +131,33 @@ test('atlas: orden cronológico, línea de tiempo, mapa y filtro por región', a
   await expect(page.locator('.timeline__row[data-city="wari"]')).toHaveClass(/is-hot/);
 
   await page.getByRole('button', { name: 'Sierra' }).click();
-  await expect(page.locator('.city-card:visible')).toHaveCount(3);
-  await expect(page.locator('.atlas-filters__count')).toHaveText('3 ciudades');
+  await expect(page.locator('.city-card:visible')).toHaveCount(4);
+  await expect(page.locator('.atlas-filters__count')).toHaveText('4 sitios');
   await expect(page.locator('.atlas-map__point[data-city="caral"]')).toHaveClass(/is-dim/);
   await page.getByRole('button', { name: 'Todas' }).click();
   await expect(page.locator('.city-card:visible')).toHaveCount(CATALOG_COUNT);
   expectNoConsoleErrors(errors);
+});
+
+test('atlas: filtra por tipología y combina con región', async ({ page }) => {
+  await page.goto('/');
+  const typeFilter = page.locator('[data-site-type-filter]');
+  await typeFilter.selectOption('observatory');
+  await expect(page.locator('.city-card:visible')).toHaveCount(1);
+  await expect(page.locator('.city-card:visible h2')).toHaveText('Chankillo');
+  await page.getByRole('button', { name: 'Costa' }).click();
+  await expect(page.locator('.city-card:visible')).toHaveCount(1);
+  await typeFilter.selectOption('');
+  await page.getByRole('button', { name: 'Todas' }).click();
+  await expect(page.locator('.city-card:visible')).toHaveCount(CATALOG_COUNT);
+});
+
+test('recorrido: las fuentes enlazadas corresponden a la parada activa', async ({ page }) => {
+  await page.goto('/?lod=1#/ciudad/caral');
+  await expect(page.locator('#tour-sources a')).not.toHaveCount(0);
+  const firstSource = await page.locator('#tour-sources a').first().getAttribute('href');
+  await page.locator('#tour-next').click();
+  await expect(page.locator('#tour-title')).toContainText('Pirámide Mayor');
+  const nextSources = await page.locator('#tour-sources a').evaluateAll((links) => links.map((link) => link.href));
+  expect(nextSources).not.toContain(firstSource);
 });

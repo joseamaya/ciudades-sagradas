@@ -58,12 +58,27 @@ for (const entry of index) {
   }
   check((entry.version ?? null) === (city.version ?? null), `${entry.id}: index.json y city.json difieren en "version"`);
   check(
+    JSON.stringify(entry.siteTypes) === JSON.stringify(city.siteTypes),
+    `${entry.id}: index.json y city.json difieren en "siteTypes"`,
+  );
+  check(
     entry.coordinates?.lat === city.coordinates?.lat && entry.coordinates?.lon === city.coordinates?.lon,
     `${entry.id}: index.json y city.json difieren en "coordinates"`,
   );
   check(!(entry.timeline?.start >= entry.timeline?.end), `${entry.id}: timeline.start debe ser anterior a timeline.end`);
   // Con la estructura rota, las comprobaciones de assets darían errores en cascada.
   if (cityErrors.length) continue;
+
+  const sourceIds = new Set();
+  for (const source of city.sources || []) {
+    check(!sourceIds.has(source.id), `${entry.id}: id de fuente duplicado "${source.id}"`);
+    sourceIds.add(source.id);
+  }
+  for (const [stopIndex, stop] of (city.tour || []).entries()) {
+    for (const sourceId of stop.sourceIds || []) {
+      check(sourceIds.has(sourceId), `${entry.id}: tour[${stopIndex}] referencia fuente inexistente "${sourceId}"`);
+    }
+  }
 
   const dossier = `docs/fuentes/${entry.id}.md`;
   check(existsSync(path.join(root, dossier)), `${entry.id}: falta el dossier ${dossier}`);

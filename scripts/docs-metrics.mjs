@@ -158,6 +158,7 @@ async function collectCities() {
       id: entry.id,
       name: entry.name,
       culture: entry.culture,
+      siteTypes: entry.siteTypes,
       period: entry.period,
       availability: entry.availability,
       maturity: entry.maturity,
@@ -338,6 +339,7 @@ async function buildOutputs() {
     buildRemasterStatus(cities),
   );
   for (const city of cities) {
+    if (city.availability !== 'available') continue;
     const file = `public/cities/${city.id}/README.md`;
     files[file] = replaceBlock(
       await readFile(path.join(root, file), 'utf8'),

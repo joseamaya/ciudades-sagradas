@@ -40,13 +40,13 @@
   "camera": {
     "position": [
       0.8,
-      6.0,
+      6,
       -18.8
     ],
     "target": [
       13.2,
       2.8,
-      6.0
+      6
     ],
     "fov": 34,
     "far": 260
@@ -55,25 +55,30 @@
     {
       "title": "Valle de Moche y Cerro Blanco",
       "text": "Las dos huacas y el núcleo urbano ocupan la llanura al pie de Cerro Blanco, que en el relieve SRTM sube hasta unos 360 m; al noroeste, la campiña de Moche baja hacia el río. El relieve es el SRTM de 30 m y la planta sigue el plano general del proyecto (2015), georreferenciado por su cuadrícula UTM. Las chacras y el acabado del cerro son una lectura de conjunto aproximada.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
-          -28.0,
+          -28,
           10.4,
-          -36.0
+          -36
         ],
         "target": [
-          20.0,
+          20,
           3.2,
-          8.0
+          8
         ],
         "fov": 34
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-contornos-de-las-huacas-y-del-complejo-c",
+        "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo",
+        "srtm-gl1-30-m-nasa-usgs-via-opentopodata-relieve-del-v"
+      ]
     },
     {
       "title": "Huaca del Sol conservada",
       "text": "La Huaca del Sol midió unos 345 × 160 m; a inicios del siglo XVII se desvió el río contra ella y hoy se conserva cerca de un tercio. Su contorno conservado sigue OpenStreetMap, que coincide con el plano de 2015 a unos 10 m; se modela solo ese volumen, con el corte oeste erosionado. La línea a ras de suelo marca la huella original estimada, que es inferida, y la altura de la escena también lo es.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -21.77,
@@ -82,34 +87,43 @@
         ],
         "target": [
           -12.57,
-          2.0,
+          2,
           -10.77
         ],
         "fov": 38
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-contornos-de-las-huacas-y-del-complejo-c",
+        "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo",
+        "el-peruano-rd-000039-2026-dsfl-dgpa-vmpcic-mc-declarat"
+      ]
     },
     {
       "title": "Núcleo urbano",
       "text": "Entre ambas huacas hubo viviendas, talleres de cerámica, textiles, metal y chicha, plazas, calles y canales. Los recintos se agrupan donde el plano de 2015 registra los conjuntos excavados (CA5, CA7 a CA35, CA42 y CA39/43) y siguen la orientación de su retícula; las avenidas 1, 2 y 3 siguen el plano. La posición de los conjuntos es documentada; la planta de cada recinto y la altura de los muros son inferidas.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
-          2.0,
-          3.0,
+          2,
+          3,
           -5.2
         ],
         "target": [
-          -2.0,
+          -2,
           1.52,
           -0.8
         ],
         "fov": 40
-      }
+      },
+      "sourceIds": [
+        "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo",
+        "uceda-et-al-climate-and-social-changes-latin-american"
+      ]
     },
     {
       "title": "Plaza ante la Huaca de la Luna",
       "text": "La Plaza 1 se abre al pie de la fachada norte: según el plano de 2015 se extiende unos 170 m hacia el norte-noreste y se estrecha hacia el norte. Una rampa sube a la cima por el flanco este. Plaza, orientación y rampa son documentadas; la altura de los muros, la puerta norte y el ancho al pie de la fachada son inferidos.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           8.42,
@@ -117,12 +131,15 @@
           -6.38
         ],
         "target": [
-          8.0,
+          8,
           1.8,
           -0.85
         ],
         "fov": 40
-      }
+      },
+      "sourceIds": [
+        "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo"
+      ]
     },
     {
       "title": "Fachada norte escalonada",
@@ -140,12 +157,17 @@
           0.54
         ],
         "fov": 44
-      }
+      },
+      "sourceIds": [
+        "huacas-de-moche-sitio-oficial-del-complejo",
+        "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo",
+        "uceda-et-al-climate-and-social-changes-latin-american"
+      ]
     },
     {
       "title": "Patio superior y afloramiento rocoso",
       "text": "En la cima, un patio con relieves y un afloramiento rocoso integrado al templo, que imita la silueta de Cerro Blanco. Ambos son documentados; su posición exacta en la escena, la masa posterior erosionada (hasta el muro sur del plano) y el Templo Nuevo esquemático al este son inferidos, y el sentido ritual de la roca es interpretativo.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           9.48,
@@ -158,7 +180,12 @@
           2.23
         ],
         "fov": 44
-      }
+      },
+      "sourceIds": [
+        "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo",
+        "uceda-et-al-climate-and-social-changes-latin-american",
+        "el-peruano-rd-000039-2026-dsfl-dgpa-vmpcic-mc-declarat"
+      ]
     }
   ],
   "layers": [
@@ -186,31 +213,38 @@
   "sources": [
     {
       "label": "Huacas de Moche — sitio oficial del complejo",
-      "url": "https://huacasdemoche.pe/huacas-de-moche/"
+      "url": "https://huacasdemoche.pe/huacas-de-moche/",
+      "id": "huacas-de-moche-sitio-oficial-del-complejo"
     },
     {
       "label": "Huacas de Moche — Museo de Sitio Santiago Uceda Castillo",
-      "url": "https://huacasdemoche.pe/museo/"
+      "url": "https://huacasdemoche.pe/museo/",
+      "id": "huacas-de-moche-museo-de-sitio-santiago-uceda-castillo"
     },
     {
       "label": "El Peruano — RD 000039-2026-DSFL-DGPA-VMPCIC/MC (declaratorias y expediente técnico)",
-      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2569768-1"
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2569768-1",
+      "id": "el-peruano-rd-000039-2026-dsfl-dgpa-vmpcic-mc-declarat"
     },
     {
       "label": "Uceda et al. — Climate and social changes, Latin American Antiquity 32(4), 2021",
-      "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE"
+      "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE",
+      "id": "uceda-et-al-climate-and-social-changes-latin-american"
     },
     {
       "label": "OpenStreetMap — contornos de las huacas y del complejo, Cerro Blanco y río Moche (ODbL, consulta 8 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=16/-8.1340/-78.9950"
+      "url": "https://www.openstreetmap.org/#map=16/-8.1340/-78.9950",
+      "id": "openstreetmap-contornos-de-las-huacas-y-del-complejo-c"
     },
     {
       "label": "Castillo, Uceda y March — El uso del fuego en el complejo arqueológico de las huacas del Sol y de la Luna, BIFEA 44(1), 2015 (fig. 1: plano general del complejo)",
-      "url": "https://www.redalyc.org/pdf/126/12642155003.pdf"
+      "url": "https://www.redalyc.org/pdf/126/12642155003.pdf",
+      "id": "castillo-uceda-y-march-el-uso-del-fuego-en-el-complejo"
     },
     {
       "label": "SRTM GL1 30 m (NASA/USGS) vía OpenTopoData — relieve del valle de Moche y Cerro Blanco (consulta 10 dic 2026)",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-gl1-30-m-nasa-usgs-via-opentopodata-relieve-del-v"
     }
   ],
   "disclaimer": "Preview v0.3. Reconstrucción artística; no es un levantamiento ni una reconstrucción histórica final. El relieve es el SRTM de 30 m y la planta sigue el plano general publicado por el proyecto en 2015 (posición y orientación de la Huaca de la Luna y la Plaza 1, conjuntos del núcleo urbano y avenidas), georreferenciado por su cuadrícula; el contorno del Sol y el río siguen OpenStreetMap. Se modelan la fachada norte del Templo Viejo, la Plaza 1, el patio superior, el núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. La planta de cada recinto, la altura de los muros y del Sol, la posición del afloramiento, el Templo Nuevo y las chacras son inferidos; los frisos son motivos propios, no la iconografía real. La función de cada huaca y el ritual son interpretativos. Sin imágenes oficiales ni texturas de IA.",
@@ -219,5 +253,9 @@
     "fill": 0.42,
     "hemiIntensity": 0.26,
     "envIntensity": 0.7
-  }
+  },
+  "siteTypes": [
+    "urban-settlement",
+    "ceremonial-center"
+  ]
 }

@@ -58,7 +58,11 @@
           0
         ],
         "fov": 28
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-rvm-n-000084-2023-vmpcic-mc",
+        "mincetur-complejo-arqueologico-monumental-narihuala-fi"
+      ]
     },
     {
       "title": "El montículo oeste",
@@ -76,12 +80,17 @@
           -0.4
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "cenepred-sigrid-ortomosaico-narihuala-campina-y-pedreg",
+        "cenepred-sigrid-modelo-digital-del-terreno-2018",
+        "fernandez-villegas-la-huaca-narihuala-bifea-1990"
+      ]
     },
     {
       "title": "La plaza central",
       "text": "La plaza de 60 × 40 m se reconstruye como espacio de encuentro entre los montículos. Los muros bajos y los accesos son inferencias a partir de Mincetur y la RVM; no hay un borde arqueológico legible en la ortofoto. Las rampas documentadas no se modelan por falta de cotas y se sustituyen por escalinatas apoyadas.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -1.2,
@@ -94,7 +103,12 @@
           -0.8
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-rvm-n-000084-2023-vmpcic-mc",
+        "mincetur-complejo-arqueologico-monumental-narihuala-fi",
+        "fernandez-villegas-la-huaca-narihuala-bifea-1990"
+      ]
     },
     {
       "title": "Accesos y corredores",
@@ -112,7 +126,11 @@
           -0.4
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "mincetur-complejo-arqueologico-monumental-narihuala-fi",
+        "fernandez-villegas-la-huaca-narihuala-bifea-1990"
+      ]
     },
     {
       "title": "El montículo este",
@@ -130,7 +148,12 @@
           -0.8
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "cenepred-sigrid-ortomosaico-narihuala-campina-y-pedreg",
+        "cenepred-sigrid-modelo-digital-del-terreno-2018",
+        "mincetur-complejo-arqueologico-monumental-narihuala-fi"
+      ]
     },
     {
       "title": "Mirador del valle",
@@ -148,7 +171,12 @@
           0
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "cenepred-sigrid-ortomosaico-narihuala-campina-y-pedreg",
+        "cenepred-sigrid-modelo-digital-del-terreno-2018",
+        "mincetur-complejo-arqueologico-monumental-narihuala-fi"
+      ]
     }
   ],
   "layers": [
@@ -181,23 +209,28 @@
   "sources": [
     {
       "label": "CENEPRED/SIGRID — ortomosaico Narihualá, Campiña y Pedregal (2018)",
-      "url": "https://sigrid.cenepred.gob.pe/sigridv3/documento/6778"
+      "url": "https://sigrid.cenepred.gob.pe/sigridv3/documento/6778",
+      "id": "cenepred-sigrid-ortomosaico-narihuala-campina-y-pedreg"
     },
     {
       "label": "CENEPRED/SIGRID — modelo digital del terreno (2018)",
-      "url": "https://sigrid.cenepred.gob.pe/sigridv3/documento/6779"
+      "url": "https://sigrid.cenepred.gob.pe/sigridv3/documento/6779",
+      "id": "cenepred-sigrid-modelo-digital-del-terreno-2018"
     },
     {
       "label": "Ministerio de Cultura — RVM N.º 000084-2023-VMPCIC/MC",
-      "url": "https://cdn.www.gob.pe/uploads/document/file/4403434/RVM%20N%C2%B0%200084-2023-VMPCIC-MC.pdf"
+      "url": "https://cdn.www.gob.pe/uploads/document/file/4403434/RVM%20N%C2%B0%200084-2023-VMPCIC-MC.pdf",
+      "id": "ministerio-de-cultura-rvm-n-000084-2023-vmpcic-mc"
     },
     {
       "label": "Mincetur — Complejo Arqueológico Monumental Narihualá (ficha 364)",
-      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=364"
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=364",
+      "id": "mincetur-complejo-arqueologico-monumental-narihuala-fi"
     },
     {
       "label": "Fernández Villegas — La huaca Narihualá (BIFEA, 1990)",
-      "url": "https://www.persee.fr/doc/bifea_0303-7495_1990_num_19_1_1001"
+      "url": "https://www.persee.fr/doc/bifea_0303-7495_1990_num_19_1_1001",
+      "id": "fernandez-villegas-la-huaca-narihuala-bifea-1990"
     }
   ],
   "disclaimer": "Preview interpretativo v0.2. El montículo este y la capilla se apoyan en la ortofoto y el DTM libres de SIGRID 2018; el montículo oeste, la plaza de 60 × 40 m, los accesos y los recintos interiores son inferencias documentadas; las rampas documentadas no se modelan y se usan escalinatas apoyadas, no un levantamiento arqueológico. La sectorización I–III no se resuelve porque RVM y Mincetur no coinciden. La capilla republicana está en la capa later, desactivada por defecto. No es una reconstrucción histórica final.",
@@ -217,5 +250,9 @@
     "texture": "sand"
   },
   "minDistance": 0.1,
-  "maxDistance": 180
+  "maxDistance": 180,
+  "siteTypes": [
+    "political-center",
+    "ceremonial-center"
+  ]
 }

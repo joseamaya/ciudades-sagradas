@@ -40,11 +40,11 @@
     "position": [
       26.4,
       9.6,
-      12.0
+      12
     ],
     "target": [
       3.2,
-      0.0,
+      0,
       -2.4
     ],
     "fov": 37,
@@ -59,15 +59,20 @@
         "position": [
           26.4,
           9.6,
-          12.0
+          12
         ],
         "target": [
           3.2,
-          0.0,
+          0,
           -2.4
         ],
         "fov": 37
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-plano-pe-330-del-sitio-arqueolog",
+        "openstreetmap-rios-mosna-y-wacheqsa-plaza-circular-pla",
+        "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
+      ]
     },
     {
       "title": "Plaza Circular y atrio",
@@ -77,7 +82,7 @@
         "position": [
           6.304,
           4.4,
-          1.0
+          1
         ],
         "target": [
           -1.296,
@@ -85,7 +90,12 @@
           -4.2
         ],
         "fov": 43.6
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-plano-pe-330-del-sitio-arqueolog",
+        "ministerio-de-cultura-patrimonio-mundial-sitio-arqueol",
+        "unesco-chavin-archaeological-site-n-330"
+      ]
     },
     {
       "title": "El Lanzón",
@@ -103,7 +113,12 @@
           -4.76
         ],
         "fov": 80
-      }
+      },
+      "sourceIds": [
+        "cyark-google-arts-culture-modelo-3d-del-lanzon-open-he",
+        "licencia-cc-by-nc-sa-4-0-lanzon-de-chavin",
+        "museo-nacional-chavin"
+      ]
     },
     {
       "title": "Galería y ventilación",
@@ -121,12 +136,16 @@
           -4.76
         ],
         "fov": 39.6
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-patrimonio-mundial-sitio-arqueol",
+        "ministerio-de-cultura-plano-pe-330-del-sitio-arqueolog"
+      ]
     },
     {
       "title": "Portada de las Falcónidas",
       "text": "La portada se abre en el frontis este del Edificio A. Dos columnas circulares de 2,30 m, jambas trilíticas y un friso partido en dos enmarcan el acceso; las tallas de esta versión son una lectura geométrica, no una reproducción iconográfica. El dintel no se reconstruye por falta de evidencia y la escalera se limita a un escalón inferido.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           3.376,
@@ -136,10 +155,15 @@
         "target": [
           2.84,
           0.4,
-          0.0
+          0
         ],
         "fov": 28
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-plano-pe-330-del-sitio-arqueolog",
+        "ministerio-de-cultura-patrimonio-mundial-sitio-arqueol",
+        "unesco-chavin-archaeological-site-n-330"
+      ]
     },
     {
       "title": "Mirador del conjunto",
@@ -157,7 +181,12 @@
           -2.4
         ],
         "fov": 35
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-plano-pe-330-del-sitio-arqueolog",
+        "openstreetmap-rios-mosna-y-wacheqsa-plaza-circular-pla",
+        "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
+      ]
     }
   ],
   "layers": [
@@ -185,47 +214,58 @@
   "sources": [
     {
       "label": "UNESCO — Chavín (Archaeological Site) (n.º 330)",
-      "url": "https://whc.unesco.org/en/list/330/"
+      "url": "https://whc.unesco.org/en/list/330/",
+      "id": "unesco-chavin-archaeological-site-n-330"
     },
     {
       "label": "UNESCO — documentos, evaluación ICOMOS 1985 y misión 1999",
-      "url": "https://whc.unesco.org/en/list/330/documents"
+      "url": "https://whc.unesco.org/en/list/330/documents",
+      "id": "unesco-documentos-evaluacion-icomos-1985-y-mision-1999"
     },
     {
       "label": "Ministerio de Cultura — Patrimonio Mundial: Sitio Arqueológico Chavín",
-      "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/sitio-arqueol%C3%B3gico-chav%C3%ADn"
+      "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/sitio-arqueol%C3%B3gico-chav%C3%ADn",
+      "id": "ministerio-de-cultura-patrimonio-mundial-sitio-arqueol"
     },
     {
       "label": "Museo Nacional Chavín",
-      "url": "https://museos.cultura.pe/museos/museo-nacional-chav%C3%ADn"
+      "url": "https://museos.cultura.pe/museos/museo-nacional-chav%C3%ADn",
+      "id": "museo-nacional-chavin"
     },
     {
       "label": "MNAAHP — sala Chavín",
-      "url": "https://mnaahp.cultura.pe/exposiciones/salas-permanentes/chavin"
+      "url": "https://mnaahp.cultura.pe/exposiciones/salas-permanentes/chavin",
+      "id": "mnaahp-sala-chavin"
     },
     {
       "label": "Stanford — Chavín de Huántar research",
-      "url": "https://news.stanford.edu/stories/2016/04/stanford-archaeologist-traces-origins-authority-andes-peru"
+      "url": "https://news.stanford.edu/stories/2016/04/stanford-archaeologist-traces-origins-authority-andes-peru",
+      "id": "stanford-chavin-de-huantar-research"
     },
     {
       "label": "CyArk / Google Arts & Culture — modelo 3D del Lanzón (Open Heritage)",
-      "url": "https://storage.googleapis.com/culturalinstitute-3d-serving/manual-testing/000-PROD-DONT-DELETE/240391958/3QFU2nR_dVV9Lg/model.glb"
+      "url": "https://storage.googleapis.com/culturalinstitute-3d-serving/manual-testing/000-PROD-DONT-DELETE/240391958/3QFU2nR_dVV9Lg/model.glb",
+      "id": "cyark-google-arts-culture-modelo-3d-del-lanzon-open-he"
     },
     {
       "label": "Licencia CC BY-NC-SA 4.0 — Lanzón de Chavín",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "id": "licencia-cc-by-nc-sa-4-0-lanzon-de-chavin"
     },
     {
       "label": "Ministerio de Cultura — Plano PE-330 del Sitio Arqueológico Chavín (UTM WGS84)",
-      "url": "https://patrimoniomundial.cultura.pe/sites/default/files/pm/pdf/PE-330%20Chav%C3%ADn%20WGS84.pdf"
+      "url": "https://patrimoniomundial.cultura.pe/sites/default/files/pm/pdf/PE-330%20Chav%C3%ADn%20WGS84.pdf",
+      "id": "ministerio-de-cultura-plano-pe-330-del-sitio-arqueolog"
     },
     {
       "label": "OpenStreetMap — ríos Mosna y Wacheqsa, Plaza Circular, Plaza Cuadrada y muros del sitio (ODbL, consulta 9 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=17/-9.5942/-77.1783"
+      "url": "https://www.openstreetmap.org/#map=17/-9.5942/-77.1783",
+      "id": "openstreetmap-rios-mosna-y-wacheqsa-plaza-circular-pla"
     },
     {
       "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
     }
   ],
   "disclaimer": "Preview de revisión. Reconstrucción artística en investigación; no es una reconstrucción histórica final. El Lanzón es una adaptación geométrica del escaneo CyArk (CC BY-NC-SA 4.0), sin uso comercial sin licencia adicional. La planta se ajusta al plano PE-330 y a OpenStreetMap: la Plaza Circular y la Plaza Cuadrada están en su posición; las huellas y alturas de los edificios son inferidas. El relieve sigue el SRTM de 30 m y los ríos OpenStreetMap; el encajonamiento de los cauces es inferido. La Portada conserva relieves interpretativos.",
@@ -235,7 +275,7 @@
       "type": "point",
       "color": "#ffe1bd",
       "intensity": 0.12,
-      "distance": 1.0,
+      "distance": 1,
       "decay": 2,
       "position": [
         -1.416,
@@ -275,7 +315,7 @@
       "decay": 2,
       "position": [
         2.8,
-        1.0,
+        1,
         -0.5
       ]
     },
@@ -318,5 +358,9 @@
       "hemiIntensity": 0.3,
       "envIntensity": 0.5
     }
-  }
+  },
+  "siteTypes": [
+    "ceremonial-center",
+    "sanctuary"
+  ]
 }

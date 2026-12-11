@@ -1,6 +1,6 @@
 import { MAP, NEIGHBOURS, PERU, project } from '../data/peru-map.js';
 import { escapeAttr, escapeHtml, safeAccent, safeHeroPath } from './escape.js';
-import { maturityLabel, statusBadges } from './status.js';
+import { maturityLabel, siteTypeLabels, statusBadges, SITE_TYPE_LABELS } from './status.js';
 
 const ZONES = [
   { id: 'costa', label: 'Costa' },
@@ -16,6 +16,7 @@ const TIME_TICKS = [-3000, -2000, -1000, 1, 500, 1000, 1500];
 
 // Etiquetas del mapa: desplazamiento (en unidades del SVG) para que no se pisen.
 const LABEL_OFFSETS = {
+  aspero: { dx: -12, dy: 24, anchor: 'end' },
   'chan-chan': { dx: -12, dy: -6, anchor: 'end' },
   'huacas-de-moche': { dx: 12, dy: 14, anchor: 'start' },
   narihuala: { dx: 0, dy: 26, anchor: 'middle' },
@@ -109,6 +110,8 @@ function renderCard(city, number) {
   const accent = escapeAttr(safeAccent(city.accent));
   const thumb = safeHeroPath(city.thumb);
   const monogram = escapeHtml(city.monogram || String(city.name).slice(0, 1));
+  const siteTypes = siteTypeLabels(city.siteTypes);
+  const typeData = escapeAttr((city.siteTypes || []).join('|'));
   const media = thumb
     ? `<div class="city-card__media" style="background-image:url('${escapeAttr(thumb)}')"></div>`
     : `<div class="city-card__media city-card__media--empty" style="--accent:${accent}">
@@ -117,7 +120,7 @@ function renderCard(city, number) {
        </div>`;
   return `
     <a class="city-card${isAvailable ? ' city-card--available' : ''}" href="#/ciudad/${escapeAttr(city.id)}"
-       data-city="${escapeAttr(city.id)}" data-zone="${escapeAttr(city.zone || '')}" style="--accent:${accent}"
+       data-city="${escapeAttr(city.id)}" data-zone="${escapeAttr(city.zone || '')}" data-site-types="${typeData}" style="--accent:${accent}"
        aria-label="${escapeAttr(`${city.name}: ${city.subtitle}`)}">
       <div class="city-card__frame">
         ${media}
@@ -130,6 +133,7 @@ function renderCard(city, number) {
         </div>
         <h2>${escapeHtml(city.name)}</h2>
         <p class="city-card__subtitle">${escapeHtml(city.subtitle)}</p>
+        <p class="city-card__type">${escapeHtml(siteTypes.join(' · '))}</p>
         <p class="city-card__period">${escapeHtml(city.period)}</p>
         <p class="city-card__summary">${escapeHtml(city.summary)}</p>
         <div class="city-card__foot">
@@ -148,7 +152,7 @@ function renderTimeline(cities) {
       const width = Math.max(0.8, (timePosition(city.timeline.end) - timePosition(city.timeline.start)) * 100);
       return `
         <a class="timeline__row" href="#/ciudad/${escapeAttr(city.id)}" tabindex="-1"
-           data-city="${escapeAttr(city.id)}" data-zone="${escapeAttr(city.zone || '')}"
+           data-city="${escapeAttr(city.id)}" data-zone="${escapeAttr(city.zone || '')}" data-site-types="${escapeAttr((city.siteTypes || []).join('|'))}"
            style="--accent:${escapeAttr(safeAccent(city.accent))}">
           <span class="timeline__label"><b>${pad(i + 1)}</b> ${escapeHtml(city.name)}</span>
           <span class="timeline__track">
@@ -183,7 +187,7 @@ function renderMap(cities) {
       const o = LABEL_OFFSETS[city.id] || { dx: 12, dy: 6, anchor: 'start' };
       return `
         <a class="atlas-map__point" href="#/ciudad/${escapeAttr(city.id)}" tabindex="-1"
-           data-city="${escapeAttr(city.id)}" data-zone="${escapeAttr(city.zone || '')}"
+           data-city="${escapeAttr(city.id)}" data-zone="${escapeAttr(city.zone || '')}" data-site-types="${escapeAttr((city.siteTypes || []).join('|'))}"
            style="--accent:${escapeAttr(safeAccent(city.accent))}">
           <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="12" class="atlas-map__halo"></circle>
           <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.5" class="atlas-map__dot"></circle>
@@ -196,7 +200,7 @@ function renderMap(cities) {
   return `
     <aside class="atlas-map" aria-labelledby="map-title">
       <h2 id="map-title" class="eyebrow">Mapa</h2>
-      <svg viewBox="0 0 ${MAP.width} ${MAP.height}" role="img" aria-label="Mapa del Perú con la ubicación de las ciudades del atlas">
+      <svg viewBox="0 0 ${MAP.width} ${MAP.height}" role="img" aria-label="Mapa del Perú con la ubicación de los sitios del atlas">
         <g class="atlas-map__neighbours">${neighbours}</g>
         <path class="atlas-map__peru" d="${PERU}"></path>
         <text class="atlas-map__sea" x="40" y="640">Océano</text>
@@ -224,25 +228,35 @@ function bindInteractions(root) {
     el.addEventListener('blur', () => setHot(null));
   }
 
-  const buttons = root.querySelectorAll('.atlas-filters button');
+  const buttons = root.querySelectorAll('.atlas-filters [data-zone]');
   const count = root.querySelector('.atlas-filters__count');
+  const typeFilter = root.querySelector('[data-site-type-filter]');
+  let selectedZone = '';
+  const updateFilters = () => {
+    const selectedType = typeFilter?.value || '';
+    let visible = 0;
+    for (const el of root.querySelectorAll('.city-card, .timeline__row, .atlas-map__point')) {
+      const zoneMatch = !selectedZone || el.dataset.zone === selectedZone;
+      const types = (el.dataset.siteTypes || '').split('|').filter(Boolean);
+      const typeMatch = !selectedType || types.includes(selectedType);
+      const match = zoneMatch && typeMatch;
+      if (el.classList.contains('city-card')) {
+        el.hidden = !match;
+        if (match) visible += 1;
+      } else {
+        el.classList.toggle('is-dim', !match);
+      }
+    }
+    if (count) count.textContent = `${visible} ${visible === 1 ? 'sitio' : 'sitios'}`;
+  };
   for (const button of buttons) {
     button.addEventListener('click', () => {
-      const zone = button.dataset.zone;
+      selectedZone = button.dataset.zone;
       for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
-      let visible = 0;
-      for (const el of root.querySelectorAll('[data-zone]')) {
-        const match = !zone || el.dataset.zone === zone;
-        if (el.classList.contains('city-card')) {
-          el.hidden = !match;
-          if (match) visible += 1;
-        } else {
-          el.classList.toggle('is-dim', !match);
-        }
-      }
-      if (count) count.textContent = `${visible} ${visible === 1 ? 'ciudad' : 'ciudades'}`;
+      updateFilters();
     });
   }
+  typeFilter?.addEventListener('change', updateFilters);
 }
 
 export function renderCatalog(root, cities, { onPrefetch } = {}) {
@@ -255,7 +269,7 @@ export function renderCatalog(root, cities, { onPrefetch } = {}) {
   const cards = ordered.map((city, i) => renderCard(city, i + 1)).join('');
 
   const stats = [
-    `<span><strong>${cities.length}</strong> ciudades</span>`,
+    `<span><strong>${cities.length}</strong> sitios</span>`,
     `<span><strong>${withModel}</strong> con modelo 3D</span>`,
     oldestYears
       ? `<span><strong>${oldestYears.toLocaleString('es')}</strong> años</span>`
@@ -265,11 +279,21 @@ export function renderCatalog(root, cities, { onPrefetch } = {}) {
     .join('');
 
   const zones = ZONES.filter((zone) => cities.some((city) => city.zone === zone.id));
+  const siteTypes = [...new Set(cities.flatMap((city) => city.siteTypes || []))]
+    .sort((a, b) => (SITE_TYPE_LABELS[a] || a).localeCompare(SITE_TYPE_LABELS[b] || b, 'es'));
   const filters = `
-    <div class="atlas-filters" role="group" aria-label="Filtrar por región natural">
-      <button type="button" data-zone="" aria-pressed="true">Todas</button>
-      ${zones.map((zone) => `<button type="button" data-zone="${zone.id}" aria-pressed="false">${zone.label}</button>`).join('')}
-      <span class="atlas-filters__count" aria-live="polite">${cities.length} ciudades</span>
+    <div class="atlas-filters" aria-label="Filtros del atlas">
+      <div class="atlas-filters__group" role="group" aria-label="Filtrar por región natural">
+        <button type="button" data-zone="" aria-pressed="true">Todas</button>
+        ${zones.map((zone) => `<button type="button" data-zone="${zone.id}" aria-pressed="false">${zone.label}</button>`).join('')}
+      </div>
+      <label class="atlas-filters__type">Tipología
+        <select data-site-type-filter>
+          <option value="">Todos los tipos</option>
+          ${siteTypes.map((type) => `<option value="${escapeAttr(type)}">${escapeHtml(SITE_TYPE_LABELS[type] || type)}</option>`).join('')}
+        </select>
+      </label>
+      <span class="atlas-filters__count" aria-live="polite">${cities.length} sitios</span>
       <span class="atlas-filters__hint">Ordenadas de la más antigua a la más reciente</span>
     </div>`;
 
@@ -281,7 +305,7 @@ export function renderCatalog(root, cities, { onPrefetch } = {}) {
           <h1>Ciudades<br /><em>Sagradas</em></h1>
         </div>
         <div class="catalog__intro">
-          <p class="lede">Reconstrucciones 3D de los grandes centros ceremoniales y ciudades del Perú prehispánico.</p>
+          <p class="lede">Ciudades, santuarios y otros sitios del Perú antiguo, estudiados desde su arquitectura y sus fuentes.</p>
           <p>Un atlas para mirar de cerca la arquitectura, el paisaje y la memoria de sociedades que transformaron los Andes. Cada ficha distingue lo documentado de lo interpretado.</p>
           <div class="catalog__stats">${stats}</div>
           <p class="catalog__notice">${escapeHtml(catalogNotice(cities))}</p>

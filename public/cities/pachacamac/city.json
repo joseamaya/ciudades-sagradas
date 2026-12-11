@@ -44,7 +44,7 @@
       -3.6
     ],
     "target": [
-      0.0,
+      0,
       1.65,
       -0.6
     ],
@@ -55,7 +55,7 @@
     {
       "title": "Santuario frente al mar",
       "text": "Pachacamac ocupa la margen derecha del río Lurín, cerca de su desembocadura, con el mar al suroeste y el valle cultivado al este. El relieve es el SRTM de 30 m. La planta de templos, calles y murallas se leyó de la planimetría general del levantamiento con drone del Ministerio de Cultura (2020), georreferenciada sobre OpenStreetMap: los muros siguen una retícula girada unos 25° respecto del norte, y el Templo del Sol cierra el santuario por el sur.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           28.5,
@@ -63,17 +63,22 @@
           -16.8
         ],
         "target": [
-          -3.0,
+          -3,
           0.9,
           -4.5
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar",
+        "ministerio-de-cultura-levantamiento-arquitectonico-con",
+        "srtm-gl1-30-m-nasa-usgs-via-opentopodata-relieve-de-la"
+      ]
     },
     {
       "title": "Templo del Sol",
       "text": "Templo inca sobre el promontorio más alto del santuario, con la cima a 88 m s. n. m. según el modelo de elevación del levantamiento de 2020 y unos 20 m de plataformas sobre el cerro. Su huella (~166 × 184 m) y su giro de ~40° salen del plano de 2020; el frente suroeste mira al mar con hileras de hornacinas trapezoidales. Altura, plataformas y hornacinas son documentadas; el zócalo de piedra, los recintos de la cima y el color de los enlucidos son inferidos.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -3.35,
@@ -86,7 +91,11 @@
           0.42
         ],
         "fov": 34
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar",
+        "ministerio-de-cultura-conservacion-del-templo-del-sol"
+      ]
     },
     {
       "title": "Plaza de los Peregrinos",
@@ -104,16 +113,21 @@
           -9.48
         ],
         "fov": 34
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar",
+        "eeckhout-diseno-arquitectonico-y-formas-de-poder-en-pa",
+        "ministerio-de-cultura-triptico-del-santuario-2022"
+      ]
     },
     {
       "title": "Templo Pintado y Templo Viejo",
       "text": "El Templo Pintado (~100 × 50 m), al norte del Templo del Sol, tiene terrazas escalonadas y murales en el frente noroeste; su cima llega a ~48 m s. n. m. Al este, el Templo Viejo de época Lima es un montículo de adobitos de ~200 m de largo y ~30 m de alto (61 m s. n. m.) sobre un afloramiento rocoso, con un recinto hundido en la plataforma este (Ministerio de Cultura, 2020). El plano y el SRTM lo sitúan ~160 m al sur del marcador de OpenStreetMap. Medidas y posiciones son documentadas; los murales de la escena son motivos propios.",
-      "evidence": "interpretive",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -3.9,
-          3.0,
+          3,
           -3.15
         ],
         "target": [
@@ -122,12 +136,17 @@
           -7.05
         ],
         "fov": 32
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar",
+        "eeckhout-diseno-arquitectonico-y-formas-de-poder-en-pa",
+        "ministerio-de-cultura-santuario-arqueologico-de-pachac"
+      ]
     },
     {
       "title": "Acllawasi",
       "text": "Recinto inca de las mujeres escogidas, al noroeste del santuario, con base de piedra labrada rosada bajo muros de adobe, un puquio y cisternas. Su existencia, su posición y su orientación (plano de 2020), la base de piedra y el agua son documentadas; la planta interna, los patios y las graderías son inferidos. Tello lo reconstruyó en los años cuarenta.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -8.99,
@@ -140,7 +159,12 @@
           -20.1
         ],
         "fov": 34
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar",
+        "ministerio-de-cultura-santuario-arqueologico-de-pachac",
+        "pozzi-escot-y-uceda-el-museo-pachacamac-en-el-siglo-xx"
+      ]
     },
     {
       "title": "Pirámides con rampa",
@@ -158,7 +182,12 @@
           -18.21
         ],
         "fov": 34
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar",
+        "eeckhout-diseno-arquitectonico-y-formas-de-poder-en-pa",
+        "ministerio-de-cultura-triptico-del-santuario-2022"
+      ]
     }
   ],
   "layers": [
@@ -186,39 +215,48 @@
   "sources": [
     {
       "label": "Ministerio de Cultura — Santuario Arqueológico de Pachacamac",
-      "url": "https://pachacamac.cultura.pe/bienvenidos-al-santuario-arqueologico-de-pachacamac"
+      "url": "https://pachacamac.cultura.pe/bienvenidos-al-santuario-arqueologico-de-pachacamac",
+      "id": "ministerio-de-cultura-santuario-arqueologico-de-pachac"
     },
     {
       "label": "Ministerio de Cultura — Museo Pachacamac",
-      "url": "https://pachacamac.cultura.pe/museo-pachacamac"
+      "url": "https://pachacamac.cultura.pe/museo-pachacamac",
+      "id": "ministerio-de-cultura-museo-pachacamac"
     },
     {
       "label": "Ministerio de Cultura — tríptico del santuario (2022)",
-      "url": "https://pachacamac.cultura.pe/sites/default/files/item2/archivos/Triptico%202022_espa%C3%B1ol.pdf"
+      "url": "https://pachacamac.cultura.pe/sites/default/files/item2/archivos/Triptico%202022_espa%C3%B1ol.pdf",
+      "id": "ministerio-de-cultura-triptico-del-santuario-2022"
     },
     {
       "label": "Pozzi-Escot y Uceda — El Museo Pachacamac en el siglo XXI, Chungara 51(2), 2019",
-      "url": "https://www.chungara.cl/Vols/2019/51-2/008-POZZI_ESCOT_Y_UCEDA.pdf"
+      "url": "https://www.chungara.cl/Vols/2019/51-2/008-POZZI_ESCOT_Y_UCEDA.pdf",
+      "id": "pozzi-escot-y-uceda-el-museo-pachacamac-en-el-siglo-xx"
     },
     {
       "label": "Eeckhout — Diseño arquitectónico y formas de poder en Pachacamac, REAA (UCM)",
-      "url": "https://revistas.ucm.es/index.php/REAA/article/download/REAA0303110017A/23584/24745"
+      "url": "https://revistas.ucm.es/index.php/REAA/article/download/REAA0303110017A/23584/24745",
+      "id": "eeckhout-diseno-arquitectonico-y-formas-de-poder-en-pa"
     },
     {
       "label": "Ministerio de Cultura — Conservación del Templo del Sol",
-      "url": "https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol"
+      "url": "https://mnaahp.cultura.pe/santuario-arqueologico/conservacion/templo-del-sol",
+      "id": "ministerio-de-cultura-conservacion-del-templo-del-sol"
     },
     {
       "label": "OpenStreetMap — costa, río Lurín, contorno del sitio y marcadores del santuario (ODbL, consulta 8 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=16/-12.2580/-76.9030"
+      "url": "https://www.openstreetmap.org/#map=16/-12.2580/-76.9030",
+      "id": "openstreetmap-costa-rio-lurin-contorno-del-sitio-y-mar"
     },
     {
       "label": "Ministerio de Cultura — Levantamiento arquitectónico con drone del santuario arqueológico (2020)",
-      "url": "https://pachacamac.cultura.pe/sites/default/files/item4/archivos/Levantamiento%20arquitect%C3%B3nico%20con%20drone%20del%20santuario%20arqueol%C3%B3gico%20%282020%29.pdf"
+      "url": "https://pachacamac.cultura.pe/sites/default/files/item4/archivos/Levantamiento%20arquitect%C3%B3nico%20con%20drone%20del%20santuario%20arqueol%C3%B3gico%20%282020%29.pdf",
+      "id": "ministerio-de-cultura-levantamiento-arquitectonico-con"
     },
     {
       "label": "SRTM GL1 30 m (NASA/USGS) vía OpenTopoData — relieve de la costa y el valle del Lurín (consulta 9 dic 2026)",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-gl1-30-m-nasa-usgs-via-opentopodata-relieve-de-la"
     }
   ],
   "disclaimer": "Preview v0.3 del núcleo monumental; no representa las ~500 ha del santuario. Reconstrucción artística, no un levantamiento. El relieve es el SRTM de 30 m, con explanadas bajo los edificios. Las posiciones, orientaciones y huellas del Templo del Sol, el Templo Pintado, el Templo Viejo, el Acllawasi, las pirámides con rampa 1 y 2, las calles y los tramos de muralla se leyeron de la planimetría general del levantamiento con drone del Ministerio de Cultura (2020), georreferenciada sobre OpenStreetMap (residuo ~7 m); las alturas de cima, de su modelo de elevación. Las plantas internas, la identificación de la Plaza de los Peregrinos, la planta tipo de las pirámides y el zócalo del Templo del Sol son inferidos. Los murales del Templo Pintado son motivos propios; los colores originales son interpretativos. Las pirámides esquemáticas no corresponden a edificios concretos. No se reproduce ninguna imagen oficial; sin texturas de IA.",
@@ -227,5 +265,9 @@
     "fill": 0.42,
     "hemiIntensity": 0.26,
     "envIntensity": 0.7
-  }
+  },
+  "siteTypes": [
+    "sanctuary",
+    "ceremonial-center"
+  ]
 }

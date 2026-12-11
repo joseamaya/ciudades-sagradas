@@ -26,7 +26,7 @@
   },
   "fallbackModel": "cities/caral/model.glb",
   "scale": 0.08,
-  "verticalScale": 1.0,
+  "verticalScale": 1,
   "ground": {
     "enabled": true,
     "y": -0.36,
@@ -62,7 +62,12 @@
           -7.96
         ],
         "fov": 25.4
-      }
+      },
+      "sourceIds": [
+        "unesco-ciudad-sagrada-de-caral-supe-n-1269",
+        "ministerio-de-cultura-patrimonio-mundial-caral-supe",
+        "zona-arqueologica-caral-unidad-ejecutora-003"
+      ]
     },
     {
       "title": "La Pirámide Mayor",
@@ -80,7 +85,12 @@
           -12.8
         ],
         "fov": 32
-      }
+      },
+      "sourceIds": [
+        "unesco-expediente-de-nominacion-y-evaluacion-icomos",
+        "ministerio-de-cultura-patrimonio-mundial-caral-supe",
+        "shady-solis-et-al-dating-caral-science-2001"
+      ]
     },
     {
       "title": "Plaza circular y fuego sagrado",
@@ -98,7 +108,12 @@
           -5
         ],
         "fov": 36
-      }
+      },
+      "sourceIds": [
+        "unesco-expediente-de-nominacion-y-evaluacion-icomos",
+        "ministerio-de-cultura-patrimonio-mundial-caral-supe",
+        "zona-arqueologica-caral-unidad-ejecutora-003"
+      ]
     },
     {
       "title": "El valle del Supe",
@@ -116,7 +131,11 @@
           0
         ],
         "fov": 45
-      }
+      },
+      "sourceIds": [
+        "zona-arqueologica-caral-unidad-ejecutora-003",
+        "shady-solis-et-al-dating-caral-science-2001"
+      ]
     },
     {
       "title": "El conjunto del Anfiteatro",
@@ -134,7 +153,12 @@
           26.4
         ],
         "fov": 38
-      }
+      },
+      "sourceIds": [
+        "unesco-expediente-de-nominacion-y-evaluacion-icomos",
+        "ministerio-de-cultura-patrimonio-mundial-caral-supe",
+        "zona-arqueologica-caral-unidad-ejecutora-003"
+      ]
     },
     {
       "title": "El Altar Circular",
@@ -152,7 +176,11 @@
           24
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-patrimonio-mundial-caral-supe",
+        "zona-arqueologica-caral-unidad-ejecutora-003"
+      ]
     }
   ],
   "layers": [
@@ -180,25 +208,34 @@
   "sources": [
     {
       "label": "UNESCO — Ciudad Sagrada de Caral-Supe (n.º 1269)",
-      "url": "https://whc.unesco.org/en/list/1269/"
+      "url": "https://whc.unesco.org/en/list/1269/",
+      "id": "unesco-ciudad-sagrada-de-caral-supe-n-1269"
     },
     {
       "label": "UNESCO — expediente de nominación y evaluación ICOMOS",
-      "url": "https://whc.unesco.org/en/list/1269/documents"
+      "url": "https://whc.unesco.org/en/list/1269/documents",
+      "id": "unesco-expediente-de-nominacion-y-evaluacion-icomos"
     },
     {
       "label": "Ministerio de Cultura — Patrimonio Mundial: Caral-Supe",
-      "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/ciudad-sagrada-de-caral-supe"
+      "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/ciudad-sagrada-de-caral-supe",
+      "id": "ministerio-de-cultura-patrimonio-mundial-caral-supe"
     },
     {
       "label": "Zona Arqueológica Caral — Unidad Ejecutora 003",
-      "url": "https://www.zonacaral.gob.pe/"
+      "url": "https://www.zonacaral.gob.pe/",
+      "id": "zona-arqueologica-caral-unidad-ejecutora-003"
     },
     {
       "label": "Shady Solís et al., Dating Caral (Science, 2001)",
-      "url": "https://www.science.org/doi/10.1126/science.1059519"
+      "url": "https://www.science.org/doi/10.1126/science.1059519",
+      "id": "shady-solis-et-al-dating-caral-science-2001"
     }
   ],
   "disclaimer": "Reconstrucción artística basada en evidencia arqueológica. Formas, colores y actividades son interpretaciones, no registros históricos.",
-  "credits": "Remaster v2 con LOD0 high-poly y LOD1 horneado con atlas 512, ambos con Draco. Fallback v1 sin Draco. Materiales procedurales en arquitectura, plazas, suelo, roca, vegetación, adobe, totora y madera. Sin texturas de IA."
+  "credits": "Remaster v2 con LOD0 high-poly y LOD1 horneado con atlas 512, ambos con Draco. Fallback v1 sin Draco. Materiales procedurales en arquitectura, plazas, suelo, roca, vegetación, adobe, totora y madera. Sin texturas de IA.",
+  "siteTypes": [
+    "city",
+    "ceremonial-center"
+  ]
 }

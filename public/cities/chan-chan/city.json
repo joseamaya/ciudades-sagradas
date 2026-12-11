@@ -38,9 +38,9 @@
   "maxDistance": 200,
   "camera": {
     "position": [
-      24.0,
+      24,
       13.6,
-      -20.0
+      -20
     ],
     "target": [
       0.8,
@@ -62,17 +62,22 @@
           -19.6
         ],
         "target": [
-          0.0,
+          0,
           0.24,
-          -12.0
+          -12
         ],
         "fov": 35
-      }
+      },
+      "sourceIds": [
+        "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot",
+        "openstreetmap-contorno-de-nik-an-huachaque-muros-ciuda",
+        "srtm-30-m-via-opentopodata-consulta-10-dic-2026"
+      ]
     },
     {
       "title": "Plaza ceremonial principal",
       "text": "La plaza mide unos 64 × 70 m entre las caras de sus muros, de ~4,5 m de espesor y ~5 m de alto, y al sur una banqueta y una rampa suben al nivel de las audiencias. Medidas, cotas y posición vienen del levantamiento. Los frisos de aves marinas y olas son motivos documentados en Nik An; su dibujo es propio y su posición en el muro, inferida.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -0.48,
@@ -85,12 +90,17 @@
           -10.24
         ],
         "fov": 39
-      }
+      },
+      "sourceIds": [
+        "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot",
+        "cyark-open-heritage-3d-fotografias-del-palacio-tschudi",
+        "narvaez-chan-chan-chronology-and-stratigraphic-content"
+      ]
     },
     {
       "title": "Audiencias y recintos del norte",
       "text": "Al sur y al este de la plaza se apiñan patios, corredores y recintos en U, sobre un nivel más alto que la plaza. La planta, la altura conservada y el grosor de cada muro se midieron en el levantamiento; el uso de cada recinto (audiencias, culto, administración) sigue la literatura y no se muestra con techos.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           4.8,
@@ -103,12 +113,16 @@
           -4.8
         ],
         "fov": 35
-      }
+      },
+      "sourceIds": [
+        "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot",
+        "narvaez-chan-chan-chronology-and-stratigraphic-content"
+      ]
     },
     {
       "title": "Depósitos del anexo este",
       "text": "En el anexo este, hileras de pequeños recintos rodean un patio: son los depósitos, con la disposición que muestra el levantamiento. Lo que se guardaba en ellos no se conserva; la lectura como almacenes es la habitual en los palacios de Chan Chan.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           9.6,
@@ -121,17 +135,21 @@
           6.4
         ],
         "fov": 35
-      }
+      },
+      "sourceIds": [
+        "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot",
+        "narvaez-chan-chan-chronology-and-stratigraphic-content"
+      ]
     },
     {
       "title": "El gran huachaque",
       "text": "El huachaque se hunde unos 4 m bajo el suelo vecino y llega a la napa freática; hoy está cubierto de totora. Su forma sigue OpenStreetMap y su profundidad, el levantamiento. El nivel del agua y los totorales son inferidos. Al fondo, la segunda plaza y el sector de audiencias.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -1.6,
           3.66,
-          16.0
+          16
         ],
         "target": [
           0.4,
@@ -139,17 +157,22 @@
           4.8
         ],
         "fov": 37
-      }
+      },
+      "sourceIds": [
+        "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot",
+        "openstreetmap-contorno-de-nik-an-huachaque-muros-ciuda",
+        "srtm-30-m-via-opentopodata-consulta-10-dic-2026"
+      ]
     },
     {
       "title": "Plataforma funeraria",
       "text": "En el recinto sureste, una plataforma de ~39 × 52 m se alza unos 4 m sobre su patio hundido, con hileras de celdas en la cima. Posición, tamaño y cotas vienen del levantamiento; la retícula exacta de las celdas y la escalera de acceso son inferidas.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
-          12.0,
+          12,
           2.04,
-          12.0
+          12
         ],
         "target": [
           7.6,
@@ -157,7 +180,12 @@
           16.64
         ],
         "fov": 35
-      }
+      },
+      "sourceIds": [
+        "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot",
+        "narvaez-chan-chan-chronology-and-stratigraphic-content",
+        "unesco-chan-chan-archaeological-zone-n-366"
+      ]
     }
   ],
   "layers": [
@@ -185,47 +213,58 @@
   "sources": [
     {
       "label": "UNESCO — Chan Chan Archaeological Zone (n.º 366)",
-      "url": "https://whc.unesco.org/en/list/366/"
+      "url": "https://whc.unesco.org/en/list/366/",
+      "id": "unesco-chan-chan-archaeological-zone-n-366"
     },
     {
       "label": "ICOMOS — evaluación 1986",
-      "url": "https://whc.unesco.org/document/153276"
+      "url": "https://whc.unesco.org/document/153276",
+      "id": "icomos-evaluacion-1986"
     },
     {
       "label": "Proyecto Especial Complejo Arqueológico Chan Chan",
-      "url": "https://chanchan.gob.pe/"
+      "url": "https://chanchan.gob.pe/",
+      "id": "proyecto-especial-complejo-arqueologico-chan-chan"
     },
     {
       "label": "Ministerio de Cultura — Museo de Sitio de Chan Chan",
-      "url": "https://museos.cultura.pe/museos/museo-de-sitio-de-chan-chan"
+      "url": "https://museos.cultura.pe/museos/museo-de-sitio-de-chan-chan",
+      "id": "ministerio-de-cultura-museo-de-sitio-de-chan-chan"
     },
     {
       "label": "Mincetur / Plan COPESCO — Conjunto Nik An",
-      "url": "https://www.gob.pe/institucion/uicet/noticias/791282-plan-copesco-nacional-entrega-terreno-para-inicio-de-obras-en-el-conjunto-nik-an-del-complejo-arqueologico-de-chan-chan"
+      "url": "https://www.gob.pe/institucion/uicet/noticias/791282-plan-copesco-nacional-entrega-terreno-para-inicio-de-obras-en-el-conjunto-nik-an-del-complejo-arqueologico-de-chan-chan",
+      "id": "mincetur-plan-copesco-conjunto-nik-an"
     },
     {
       "label": "Narváez, Chan Chan: chronology and stratigraphic contents (Andean Past)",
-      "url": "https://journals.maine.edu/andean_past/article/download/2677/2673"
+      "url": "https://journals.maine.edu/andean_past/article/download/2677/2673",
+      "id": "narvaez-chan-chan-chronology-and-stratigraphic-content"
     },
     {
       "label": "DDC La Libertad — Chan Chan: esplendor y legado",
-      "url": "https://ddclalibertad.gob.pe/transparencia/pdf/LibroChanChanEsplendorlegado.pdf"
+      "url": "https://ddclalibertad.gob.pe/transparencia/pdf/LibroChanChanEsplendorlegado.pdf",
+      "id": "ddc-la-libertad-chan-chan-esplendor-y-legado"
     },
     {
       "label": "OpenStreetMap — contorno de Nik An, huachaque, muros, ciudadelas vecinas, huacas y costa (ODbL, consulta 8 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=16/-8.1100/-79.0746"
+      "url": "https://www.openstreetmap.org/#map=16/-8.1100/-79.0746",
+      "id": "openstreetmap-contorno-de-nik-an-huachaque-muros-ciuda"
     },
     {
       "label": "PolarNick239 — Palacio Tschudi, Chan Chan, Peru (modelo fotogramétrico, CC BY 4.0, Zenodo)",
-      "url": "https://zenodo.org/records/10290503"
+      "url": "https://zenodo.org/records/10290503",
+      "id": "polarnick239-palacio-tschudi-chan-chan-peru-modelo-fot"
     },
     {
       "label": "CyArk / Open Heritage 3D — fotografías del Palacio Tschudi",
-      "url": "https://doi.org/10.26301/4h29-7e80"
+      "url": "https://doi.org/10.26301/4h29-7e80",
+      "id": "cyark-open-heritage-3d-fotografias-del-palacio-tschudi"
     },
     {
       "label": "SRTM 30 m vía OpenTopoData (consulta 10 dic 2026)",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-30-m-via-opentopodata-consulta-10-dic-2026"
     }
   ],
   "disclaimer": "Preview v0.4 de Nik An. Reconstrucción artística; no es la ciudad completa ni una reconstrucción histórica final. La planta de muros, su grosor, su altura conservada y los niveles de suelo se midieron sobre un levantamiento fotogramétrico publicado (CC BY 4.0) y los muros se modelaron de nuevo: muestran el estado actual, con las restauraciones, no la altura original. El contorno de Nik An, el huachaque, las ciudadelas vecinas, las huacas y la costa siguen OpenStreetMap, y el relieve, SRTM; la escena está girada 14,5° para alinearse con Nik An. Techos, colores, el agua del huachaque, la retícula de celdas de la plataforma, la posición de los frisos y las alturas de las ciudadelas vecinas son inferidos. Los frisos son dibujo propio inspirado en motivos documentados (red, peces, aves marinas, olas), sin el color original. Sin imágenes oficiales ni texturas de IA.",
@@ -234,5 +273,9 @@
     "fill": 0.42,
     "hemiIntensity": 0.26,
     "envIntensity": 0.7
-  }
+  },
+  "siteTypes": [
+    "city",
+    "administrative-center"
+  ]
 }

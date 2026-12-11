@@ -21,8 +21,8 @@
   "camera": {
     "position": [
       16.8,
-      8.0,
-      21.0
+      8,
+      21
     ],
     "target": [
       2.4,
@@ -34,13 +34,13 @@
   "tour": [
     {
       "title": "Aypate desde el Qhapaq Ñan",
-      "text": "La llagta se lee sobre la terraza monumental, entre el bosque de neblina y el Qhapaq Ñan. La Gran Plaza, el ushnu al este y la kallanka al oeste organizan el conjunto; el camino principal conserva 8 m de ancho y el ramal alterno 6 m.",
+      "text": "La llaqta se lee sobre la terraza monumental, entre el bosque de neblina y el Qhapaq Ñan. La Gran Plaza, el ushnu al este y la kallanka al oeste organizan el conjunto; el camino principal conserva 8 m de ancho y el ramal alterno 6 m.",
       "evidence": "documented",
       "camera": {
         "position": [
           16.8,
-          8.0,
-          21.0
+          8,
+          21
         ],
         "target": [
           2.4,
@@ -48,7 +48,12 @@
           0.4
         ],
         "fov": 36
-      }
+      },
+      "sourceIds": [
+        "qhapaq-nan-proyecto-integral-aypate",
+        "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d",
+        "openstreetmap-contorno-del-complejo-arqueologico-aypat"
+      ]
     },
     {
       "title": "La Plaza Inca",
@@ -56,17 +61,20 @@
       "evidence": "documented",
       "camera": {
         "position": [
-          2.0,
+          2,
           2.2,
           4.5
         ],
         "target": [
           6.5,
           0.4,
-          -2.0
+          -2
         ],
         "fov": 32
-      }
+      },
+      "sourceIds": [
+        "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d"
+      ]
     },
     {
       "title": "El Ushnu",
@@ -74,7 +82,7 @@
       "evidence": "documented",
       "camera": {
         "position": [
-          6.0,
+          6,
           0.96,
           -1.2
         ],
@@ -84,7 +92,11 @@
           -3.6
         ],
         "fov": 26
-      }
+      },
+      "sourceIds": [
+        "qhapaq-nan-proyecto-integral-aypate",
+        "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d"
+      ]
     },
     {
       "title": "La Kallanka",
@@ -102,7 +114,11 @@
           -1.6
         ],
         "fov": 34
-      }
+      },
+      "sourceIds": [
+        "qhapaq-nan-proyecto-integral-aypate",
+        "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d"
+      ]
     },
     {
       "title": "El Acllawasi",
@@ -112,7 +128,7 @@
         "position": [
           0,
           1.28,
-          6.0
+          6
         ],
         "target": [
           0,
@@ -120,12 +136,17 @@
           10.8
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "qhapaq-nan-proyecto-integral-aypate",
+        "mincetur-complejo-arqueologico-de-aypate-ficha-374",
+        "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d"
+      ]
     },
     {
       "title": "La fuente ritual",
       "text": "La fuente Inca es una estructura hundida de rocas labradas, con seis hornacinas, un conducto de agua y una poza. El agua y el cerro articulan la lectura ritual; la escalera y los recintos inmediatos quedan marcados como inferidos.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           10.8,
@@ -138,7 +159,12 @@
           -1.6
         ],
         "fov": 26
-      }
+      },
+      "sourceIds": [
+        "qhapaq-nan-proyecto-integral-aypate",
+        "mincetur-complejo-arqueologico-de-aypate-ficha-374",
+        "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d"
+      ]
     }
   ],
   "layers": [
@@ -166,39 +192,48 @@
   "sources": [
     {
       "label": "Qhapaq Ñan — Proyecto Integral Aypate",
-      "url": "https://qhapaqnan.cultura.pe/proyectosdesitio/proyecto-integral-aypate"
+      "url": "https://qhapaqnan.cultura.pe/proyectosdesitio/proyecto-integral-aypate",
+      "id": "qhapaq-nan-proyecto-integral-aypate"
     },
     {
       "label": "Mincetur — Complejo Arqueológico de Aypate (ficha 374)",
-      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=374"
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=374",
+      "id": "mincetur-complejo-arqueologico-de-aypate-ficha-374"
     },
     {
       "label": "Revista de Investigación Científica Aypate — UNF (2022)",
-      "url": "https://revistas.unf.edu.pe/aypate/article/view/7"
+      "url": "https://revistas.unf.edu.pe/aypate/article/view/7",
+      "id": "revista-de-investigacion-cientifica-aypate-unf-2022"
     },
     {
       "label": "Ministerio de Cultura — investigaciones en Aypate (2014)",
-      "url": "https://www.gob.pe/institucion/cultura/noticias/47292-ministerio-de-cultura-brindo-exposicion-sobre-las-investigaciones-en-la-zona-arqueologica-de-aypate"
+      "url": "https://www.gob.pe/institucion/cultura/noticias/47292-ministerio-de-cultura-brindo-exposicion-sobre-las-investigaciones-en-la-zona-arqueologica-de-aypate",
+      "id": "ministerio-de-cultura-investigaciones-en-aypate-2014"
     },
     {
       "label": "Campos Napán — Dominando el paisaje sagrado (2017), plano de 2013",
-      "url": "https://revistas.cultura.gob.pe/index.php/cuadernosqn/article/view/499"
+      "url": "https://revistas.cultura.gob.pe/index.php/cuadernosqn/article/view/499",
+      "id": "campos-napan-dominando-el-paisaje-sagrado-2017-plano-d"
     },
     {
       "label": "UNESCO — Qhapaq Ñan, Andean Road System (n.º 1459)",
-      "url": "https://whc.unesco.org/en/list/1459/"
+      "url": "https://whc.unesco.org/en/list/1459/",
+      "id": "unesco-qhapaq-nan-andean-road-system-n-1459"
     },
     {
       "label": "Sketchfab — Puerta monumental inca de Aypate (referencia 3D, CC BY)",
-      "url": "https://sketchfab.com/3d-models/puerta-monumental-inca-de-aypate-peru-53858cc105ac498ea016ceeaac67fc8c"
+      "url": "https://sketchfab.com/3d-models/puerta-monumental-inca-de-aypate-peru-53858cc105ac498ea016ceeaac67fc8c",
+      "id": "sketchfab-puerta-monumental-inca-de-aypate-referencia"
     },
     {
       "label": "OpenStreetMap — contorno del Complejo Arqueológico Aypate, sendero al norte y Cerro Aypate (ODbL, consulta 9 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=17/-4.7084/-79.5750"
+      "url": "https://www.openstreetmap.org/#map=17/-4.7084/-79.5750",
+      "id": "openstreetmap-contorno-del-complejo-arqueologico-aypat"
     },
     {
       "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
     }
   ],
   "disclaimer": "Preview de revisión v0.5. El entorno usa el relieve SRTM de 30 m alrededor de la meseta modelada: el Cerro Aypate al oeste y las caídas hacia el norte, el este y el suroeste son reales; la meseta y el corredor del camino conservan el terreno de la v0.4. La Gran Plaza y la terraza monumental se ajustaron con el levantamiento topográfico y arquitectónico de 2013; la memoria de 36 sectores y las cotas finas siguen sin publicación completa. El ushnu, la kallanka y el acllawasi usan dimensiones publicadas; los recintos periféricos y los detalles no conservados son interpretativos. El high-poly no es una reconstrucción histórica final. La puerta escaneada de Sketchfab no se incorpora al GLB.",
@@ -232,5 +267,9 @@
     }
   },
   "minDistance": 0.1,
-  "maxDistance": 180
+  "maxDistance": 180,
+  "siteTypes": [
+    "administrative-center",
+    "ceremonial-center"
+  ]
 }

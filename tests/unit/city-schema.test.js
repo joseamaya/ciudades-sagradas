@@ -7,7 +7,7 @@ const readJson = (file) => JSON.parse(readFileSync(new URL(`../../public/cities/
 const index = readJson('index.json');
 const caral = () => readJson('caral/city.json');
 
-test('city schema: el catálogo y todas las ciudades publicadas son válidos', () => {
+test('city schema: el catálogo y todas las fichas son válidos', () => {
   assert.deepEqual(checkIndexSchema(index), []);
   for (const entry of index) {
     assert.deepEqual(checkCitySchema(readJson(`${entry.id}/city.json`)), [], entry.id);
@@ -57,12 +57,13 @@ test('city schema: una ficha en investigación no declara modelo', () => {
     culture: 'Lima, Ychsma e Inca',
     period: '200–1533 d. C.',
     region: 'Lima',
+    siteTypes: ['sanctuary'],
     availability: 'research',
     maturity: 'research',
     evidence: 'mixed',
     qa: 'not-applicable',
     summary: 'Ficha en investigación.',
-    sources: [{ label: 'Fuente', url: 'https://example.com' }],
+    sources: [{ id: 'fuente', label: 'Fuente', url: 'https://example.com' }],
     model: 'cities/pachacamac/model.glb',
   };
   assert.deepEqual(checkCitySchema(city), [

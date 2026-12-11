@@ -230,9 +230,9 @@
     "qa": "partial",
     "accent": "#c98a5b",
     "thumb": "cities/pachacamac/hero.jpg",
-    "summary": "Santuario junto a la desembocadura del Lurín, ocupado por más de mil años. Preview del núcleo monumental: Templo del Sol frente al mar, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi y dos pirámides con rampa.",
+    "summary": "Santuario junto a la desembocadura del Lurín, ocupado por más de mil años. Preview del núcleo monumental con trazas arquitectónicas simplificadas del levantamiento de 2020 para seis edificios; los alzados de muros siguen siendo esquemáticos.",
     "monogram": "P",
-    "version": "v0.3",
+    "version": "v0.4",
     "timeline": {
       "start": -200,
       "end": 1533

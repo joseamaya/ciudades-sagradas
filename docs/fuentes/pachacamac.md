@@ -1,6 +1,6 @@
 # Pachacamac — dossier de fuentes
 
-**Estado:** preview 3D v0.2 desde el 8 de diciembre de 2026 (v0.1 el 7 de diciembre; `available`, `preview`); ver `docs/remaster/pachacamac/`.
+**Estado:** preview 3D v0.4 (11 de diciembre de 2026; `available`, `preview`, `qa: partial`); versiones anteriores documentadas en `docs/remaster/pachacamac/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -82,3 +82,13 @@ Fuente: Ministerio de Cultura, [*Levantamiento arquitectónico con drone del san
 - **Pirámides con rampa 1 y 2:** MDE de 28,3–35,8 m y 38,1–49,5 m; posición y orientación del plano (la 1, al oeste de la calle Norte-Sur).
 - **Plaza de los Peregrinos (inferido):** el plano registra al noroeste del Templo Pintado un patio alargado (~230 × 70 m) con doble hilera de pilares; se identifica con la plaza descrita en fuentes secundarias. La lámina de la calle Este-Oeste confirma que la ruta desde el oeste llevaba al Templo de Pachacamac y a la Plaza de los Peregrinos cruzando la calle Norte-Sur.
 - **Relieve:** SRTM GL1 de 30 m vía OpenTopoData (dominio público), en `scripts/pachacamac/geo_pachacamac.json`. El SRTM coincide en orden de magnitud con el MDE (cima del Sol 79–82 m en SRTM, que promedia la cima del templo).
+
+## Preview v0.4: planimetría por edificio
+
+Se añaden trazas simplificadas leídas de las láminas de planimetría del mismo levantamiento de 2020: Templo del Sol (hoja impresa 17), Templo Pintado (21), pirámide con rampa 1 (55), pirámide con rampa 2 (59), Acllawasi (91) y Templo Viejo (95). La planimetría general (p. 105) mantiene la georreferenciación, centros y orientaciones de v0.3.
+
+- La clase visual de los muros sigue la leyenda de la fuente (definido/expuesto, erosionado o proyectado); las trazas son una lectura simplificada y no una digitalización métrica exhaustiva. No se copia ni se incorpora ninguna imagen oficial.
+- Las hojas no documentan alzados de cada muro: sus alturas y espesores 3D son esquemáticos, no datos arqueológicos. Las cotas superiores del Templo del Sol, Templo Pintado y Templo Viejo informan sus volúmenes generales; para las pirámides con rampa se conservan las cotas bajas del MDE como apoyo, sin reconstruir el desnivel hasta la cima.
+- Se retiran elementos añadidos por tipología cuando las láminas no los sostienen: escalinata este y recintos superiores del Templo del Sol; iconografía mural, pedestales, patios y rampas tipo del Templo Pintado; patios, graderías, puquio y cisternas recreados en el Acllawasi; rampas, patios, postes y depósitos extrapolados a las pirámides 1 y 2 desde otros edificios.
+- El Templo Viejo mantiene el volumen erosionado y la descripción textual de rampa al este y recinto hundido, pero su microrelieve se esquematiza. La Plaza de los Peregrinos sigue identificada de forma hipotética.
+- QA de hardware real pendiente; no se declara `released`.

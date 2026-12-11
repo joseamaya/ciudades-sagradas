@@ -17,7 +17,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | **Chan Chan** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview de Nik An con planta, grosor y altura conservada de los muros medidos en un levantamiento fotogramétrico (CC BY 4.0) y relieve SRTM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Las ciudadelas vecinas son solo contornos de contexto. |
 | **Wari** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Preview del núcleo monumental sobre relieve SRTM y posiciones de OSM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. No representa las 2.000 ha. |
 | **Huacas de Moche** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Fachada norte de la Luna, plaza, cima, núcleo urbano y Sol conservado; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Frisos propios, no iconografía real. Relieve SRTM; orientación de la Luna, Plaza 1, conjuntos urbanos y avenidas del plano general de 2015; plantas de recintos inferidas. |
-| **Pachacamac** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Relieve SRTM; posiciones, orientaciones y cotas de cima del levantamiento con dron de 2020; plantas internas inferidas. |
+| **Pachacamac** | `available` | `preview` · v0.4 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Núcleo monumental; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Relieve SRTM; planta general y trazas simplificadas por edificio del levantamiento de 2020; altura de muros esquemática y plaza hipotética. |
 | **Kuélap** | `available` | `preview` · v0.3 | Mixta | `partial` | **Visual/técnico sí; QA pendiente** | Plataforma amurallada sobre relieve SRTM; LOD0/LOD1, seis paradas. QA headless 1600×900 y 1080p emulado; falta hardware real. Contorno, accesos y muro del Pueblo Alto según OpenStreetMap (aproximados); casas en su mayoría inferidas; muralla completa sin el colapso de 2022. |
 
 ## Métricas y condiciones
@@ -32,7 +32,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Aypate | 219.160 / 2.114.528 B | 33.342 / 394.772 B | 160 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 | Narihualá | 117.420 / 1.352.368 B | 25.347 / 405.668 B | 96 / 48 MB VRAM estimada | hash | `npm run validate` + QA |
 | Huacas de Moche | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
-| Pachacamac | 188.106 / 2.939.220 B | 56.651 / 1.189.852 B | 378,7 / 154,7 MB VRAM estimada | hash | `npm run validate` + QA |
+| Pachacamac | 159.942 / 2.498.296 B | 58.940 / 1.044.252 B | 320 / 128 MB VRAM estimada | hash | `npm run validate` + QA |
 | Kuélap | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
 <!-- metrics:auditoria-metricas:end -->
 
@@ -50,7 +50,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 - **Chan Chan** abre el preview de Nik An: arquitectura de adobe, plaza, audiencias, depósitos, huachaque y plataforma funeraria, con la planta medida en un levantamiento desde la v0.4. No representa las nueve ciudadelas.
 - **Wari** abre el preview de su núcleo monumental: D-temples, Capillapata, Monqachayoc y Cheqo Huasi. No representa los barrios periféricos ni las 2.000 ha.
 - **Huacas de Moche** abre el preview de la Huaca de la Luna, un tramo del núcleo urbano y la Huaca del Sol conservada. Los frisos son motivos propios; el volumen perdido del Sol no se reconstruye.
-- **Pachacamac** abre el preview del núcleo monumental. Medidas documentadas de los templos y de la rampa de la pirámide III; posiciones relativas, plaza, Acllawasi y murallas inferidas.
+- **Pachacamac** abre el preview del núcleo monumental. La planta general y las trazas por edificio se leen del levantamiento de 2020; las alturas y espesores de muro son esquemáticos y la Plaza de los Peregrinos sigue siendo una identificación hipotética.
 - **Kuélap** abre el preview de la plataforma amurallada. Medidas documentadas de la muralla, el Tintero, el Torreón y el muro del Pueblo Alto; contorno, accesos y casas inferidos.
 
 ## Orden de trabajo
@@ -63,7 +63,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 6. **Chan Chan:** preview v0.4 de Nik An con planta, alturas conservadas y suelos medidos en un levantamiento fotogramétrico; entorno de OSM sobre SRTM; QA móvil/1080p pendiente. No modelar el interior de las otras ciudadelas sin fuentes y presupuesto.
 7. **Wari:** preview v0.3 del núcleo monumental construido; QA móvil/1080p pendiente. No ampliar a los 2.000 ha sin fuentes y presupuesto.
 8. **Huacas de Moche:** preview v0.3 sobre relieve SRTM, con la planta del plano general de 2015; QA móvil/1080p pendiente. No reconstruir el volumen perdido del Sol.
-9. **Pachacamac:** preview v0.3 sobre relieve SRTM, con planta y orientación de los edificios leídas del levantamiento con dron de 2020 (georreferenciado sobre OSM) Pendiente: plantas internas por edificio y QA móvil/1080p.
+9. **Pachacamac:** preview v0.4 sobre relieve SRTM, con planta general y trazas simplificadas por edificio del levantamiento con dron de 2020 (georreferenciado sobre OSM). Pendiente: QA de hardware y contraste de detalle con nuevas planimetrías.
 10. **Kuélap:** preview v0.3 sobre relieve SRTM, con contorno y accesos de OpenStreetMap; contrastar con una planimetría publicada y QA móvil/1080p.
 
 ## Criterio de actualización

@@ -1,8 +1,8 @@
-# Pachacamac — plan 3D v0.3
+# Pachacamac — plan 3D v0.4
 
-Fecha: 7 de diciembre de 2026; v0.2 el 8 de diciembre de 2026.
+Fecha: 7 de diciembre de 2026; v0.2 el 8 de diciembre; v0.3 el 9 de diciembre; v0.4 el 11 de diciembre de 2026.
 Estado: **preview construido; QA de hardware pendiente**.
-Alcance: núcleo monumental (Templo del Sol, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi, primera muralla, calle Norte-Sur y una pirámide con rampa).
+Alcance: núcleo monumental (Templo del Sol, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi, primera muralla, calle Norte-Sur y pirámides con rampa 1 y 2).
 
 ## Fuentes y medidas usadas
 
@@ -30,11 +30,11 @@ blender --background blender/pachacamac/pachacamac_lod1.blend \
 - Reutiliza utilidades de `scripts/huacas-de-moche/build_moche_highpoly.py` (heightfields, frisos, muros) y de Aypate (materiales procedurales).
 - Escala de escena en metros; `city.json` usa `scale: 0.03`.
 - El promontorio es una malla de 4 m aparte del terreno de 12 m para que la roca no se vea a manchas.
-- Murales: atlas procedural de cuatro registros (figuras, peces, plantas, olas); sin fotografías.
+- Murales: el atlas procedural de v0.1–v0.3 se retiró en la v0.4 porque la planimetría de 2020 no documenta motivos; no se usa iconografía de otras fuentes.
 
 ## Siguiente versión
 
-- Consultar el levantamiento con dron del Ministerio de Cultura (2020) y ajustar posiciones y dimensiones.
+- Contrastar el detalle de las trazas con nuevas planimetrías o alzados publicados; no inventar alturas ni elementos no medidos.
 - QA de hardware real (#71).
 
 ## Criterios de aceptación
@@ -105,3 +105,27 @@ blender --background blender/pachacamac/pachacamac_highpoly_v0.3.blend \
 ```
 
 La portada se guarda como JPEG 1600×900, calidad 86.
+
+## v0.4 (11 de diciembre de 2026)
+
+Script: `scripts/pachacamac/build_pachacamac_highpoly_v0_4.py` → `blender/pachacamac/pachacamac_highpoly_v0.4.blend`.
+
+- **Planimetría por edificio:** trazas simplificadas de las hojas impresas 17 (Templo del Sol), 21 (Templo Pintado), 55 y 59 (pirámides con rampa 1 y 2), 91 (Acllawasi) y 95 (Templo Viejo). Se conservan posición y orientación del plano general p. 105, georreferenciado sobre OSM.
+- **Leyenda:** el modelo separa muros definidos/expuestos, erosionados y proyectados siguiendo las clases de la fuente. Las trazas son una lectura simplificada, no una digitalización métrica exhaustiva ni una copia de las láminas.
+- **Límites verticales:** las hojas consultadas son planimetrías, no alzados muro por muro. La extrusión de las trazas (1,05 m / 0,55 m / 0,28 m según clase) es únicamente gráfica y se marca en los metadatos de los objetos. No se toma como altura arqueológica.
+- **Cambios de rigor:** se retiran las hornacinas repetidas, el recinto superior y la escalinata este no verificada del Templo del Sol; los motivos murales, pedestales, patios y rampas tipo del Templo Pintado; los patios, graderías, puquio y cisternas esquemáticos del Acllawasi; y los patios, postes y depósitos tipo de las pirámides con rampa. La descripción de la rampa y el recinto del Templo Viejo se conserva como evidencia textual, con geometría simplificada.
+- **Alturas:** los MDE publicados dan máximos de Sol 88 m, Pintado 48,1 m, Viejo 61 m, pirámide 1 35,8 m y pirámide 2 49,5 m. Las tres primeras informan el volumen general; para las pirámides se usa como apoyo la cota baja del MDE, sin reconstruir el desnivel ni la elevación de las plataformas.
+- **Resultado:** high-poly 159.942 triángulos (ciudad 62.252; terreno 86.808; props 10.450; escala 432). LOD0 159.942 tris / 2.498.296 bytes; LOD1 58.940 tris / 1.044.252 bytes; ambos GLB usan Draco y tienen 24 imágenes. El render de comprobación se generó en `/tmp/pachacamac_highpoly_v0.4.jpg`; la portada actualizada es `public/cities/pachacamac/hero.jpg`.
+- **Validación:** `npm run validate`, `npm run build` y `npm test` correctos (34 tests). Benchmark `npm run bench -- --city pachacamac --qa` completo: LOD0 17 calls / 159.942 tris / 4,7 fps y LOD1 16 calls / 58.940 tris / 6,0 fps en SwiftShader, móvil automático 14 calls / 58.940 tris / 16,5 fps, más las seis paradas, luces, fallback sin LOD0, offline, panel móvil y kiosco; sin errores de consola salvo el 404 esperado al bloquear LOD0. QA Playwright Chromium 1600×900: 126/126 pruebas. Informe en `docs/qa/resultados/pachacamac-v04-desktop-2026-12-11/`. Las cifras son SwiftShader, no GPU física; QA de hardware real pendiente y no se declara `released`.
+
+```bash
+blender --background --python scripts/pachacamac/build_pachacamac_highpoly_v0_4.py
+blender --background blender/pachacamac/pachacamac_highpoly_v0.4.blend \
+  --python scripts/pachacamac/build_pachacamac_lod.py -- --lod 0 --out-blend blender/pachacamac/pachacamac_lod0_v0.4.blend
+blender --background blender/pachacamac/pachacamac_highpoly_v0.4.blend \
+  --python scripts/pachacamac/build_pachacamac_lod.py -- --lod 1 --out-blend blender/pachacamac/pachacamac_lod1_v0.4.blend
+blender --background blender/pachacamac/pachacamac_lod0_v0.4.blend \
+  --python scripts/pachacamac/export_pachacamac_lod.py -- --out public/cities/pachacamac/model_lod0.glb
+blender --background blender/pachacamac/pachacamac_lod1_v0.4.blend \
+  --python scripts/pachacamac/export_pachacamac_lod.py -- --out public/cities/pachacamac/model_lod1.glb --max-texture-size 1024
+```

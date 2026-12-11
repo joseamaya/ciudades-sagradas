@@ -1,7 +1,7 @@
 # Cobertura objetivo — Narihualá
 
 Fecha: 28 de octubre de 2026.
-Estado: **preview interpretativo v0.2; no estándar cerrado**.
+Estado: **preview interpretativo v0.3; no estándar cerrado**.
 Estándar: **conjunto representativo**.
 
 | Elemento | Evidencia | Nivel objetivo | Estado | Nota |
@@ -10,7 +10,7 @@ Estándar: **conjunto representativo**.
 | Montículo oeste | Documentado / inferido | Hero | High-poly | Lado oeste; cubierto por el museo; sin número de sector |
 | Zona media | Documentado / inferido | Hero | High-poly | Recintos, patios y corredores; sin número de sector |
 | Plaza de 60 × 40 m | Documentado / inferido | Hero | High-poly | Plataforma apoyada y recorte local; 2.400 m² |
-| Accesos y corredores | Documentado / inferido | Hero parcial | High-poly | Escalinatas apoyadas; rampas documentadas no modeladas |
+| Accesos y corredores | Documentado / inferido | Hero parcial | High-poly | Rampas documentadas en Sector II, pero omitidas al no existir trazado/cotas públicos; escalinatas esquemáticas de v0.2 retiradas |
 | Muros de adobe | Documentado | Base visual | High-poly | 1,10–1,20 m de ancho; adobe 60 × 30 × 10 cm; sector I reporta 1,60 m |
 | Rellenos de arena | Documentado / inferido | Fondo | High-poly | Volumetría de plataformas |
 | Capilla de la Inmaculada Concepción | Documentado | Capa posterior | High-poly | Republicana; `later`, fuera del hero |
@@ -34,8 +34,11 @@ Estándar: **conjunto representativo**.
 
 - [x] Ficha y fuentes.
 - [ ] Planta arqueológica de sectores; bloqueada: no hay plano público y la RVM solo aprueba el plano perimétrico. Envolvente legal en `planta-cotas.md`; falta solicitar el expediente.
-- [x] Blockout y high-poly v0.2 interpretativos.
+- [x] Blockout y high-poly v0.3 interpretativos.
 - [x] Dos montículos, plaza y accesos legibles; sectores I–III no asignados.
 - [x] Capilla documentada; `later` si se incluye.
 - [x] Sin techos ni recintos interiores inventados; alturas de conjunto desde DTM.
-- [x] LOD0/LOD1; QA de hardware pendiente.
+- [x] LOD0/LOD1 exportados.
+- [ ] LOD0 dentro del objetivo de 150.000–250.000 tris: v0.3 queda en 117.420 tras retirar geometría no sustentada. No añadir detalle especulativo solo para alcanzar el presupuesto.
+- [ ] QA de hardware.
+- [x] Rampas documentadas descritas; no se les asigna geometría ni posición sin planimetría.

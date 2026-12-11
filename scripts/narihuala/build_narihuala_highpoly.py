@@ -1,7 +1,7 @@
-"""Sube el blockout de Narihualá a un pase high-poly v0.2.
+"""Sube el blockout de Narihualá a un pase high-poly v0.3.
 
 Uso:
-  blender --background blender/narihuala/narihuala_blockout_v0.2.blend \
+  blender --background blender/narihuala/narihuala_blockout_v0.3.blend \
     --python scripts/narihuala/build_narihuala_highpoly.py
 
 Añade cursos de adobe, erosión, vegetación y texturas 2K. No inventa techos ni
@@ -23,8 +23,8 @@ sys.path.insert(0, os.path.join(ROOT, "scripts", "narihuala"))
 import build_aypate_blockout as base  # noqa: E402
 import build_narihuala_blockout as block  # noqa: E402
 
-OUT = os.path.join(ROOT, "blender", "narihuala", "narihuala_highpoly_v0.2.blend")
-HERO = "/tmp/narihuala_highpoly_v0.2.jpg"
+OUT = os.path.join(ROOT, "blender", "narihuala", "narihuala_highpoly_v0.3.blend")
+HERO = "/tmp/narihuala_highpoly_v0.3.jpg"
 SEED = 91357
 rng = random.Random(SEED)
 
@@ -180,7 +180,7 @@ def replace_textures():
 
 
 def main():
-    bpy.ops.wm.open_mainfile(filepath=os.path.join(ROOT, "blender", "narihuala", "narihuala_blockout_v0.2.blend"))
+    bpy.ops.wm.open_mainfile(filepath=os.path.join(ROOT, "blender", "narihuala", "narihuala_blockout_v0.3.blend"))
     replace_textures()
     mats = {name: bpy.data.materials[name] for name in ("MAT-Narihuala_Adobe", "MAT-Narihuala_Sand", "MAT-Narihuala_Stone", "MAT-Narihuala_Wood", "MAT-Narihuala_Leaf", "MAT-Narihuala_LeafDark")}
     # Adobe courses on architectural volumes.

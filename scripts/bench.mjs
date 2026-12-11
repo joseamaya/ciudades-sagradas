@@ -500,7 +500,7 @@ async function main() {
       });
       await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
       await cdp.send('Emulation.setUserAgentOverride', { userAgent: mobile.userAgent });
-      await navigate(cdp, `${BASE}?_=${Date.now()}${CITY_ROUTE}`);
+      await navigate(cdp, `${BASE}?qa=1&_=${Date.now()}${CITY_ROUTE}`);
       await evaluate(cdp, `document.querySelector('#info-toggle')?.click()`);
       await sleep(700);
       await capture(cdp, path.join(OUT_DIR, 'qa-mobile-panel.png'));
@@ -536,7 +536,7 @@ async function main() {
         deviceScaleFactor: 1,
         mobile: false,
       });
-      await navigate(cdp, `${BASE}?kiosk=1&_=${Date.now()}${CITY_ROUTE}`);
+      await navigate(cdp, `${BASE}?kiosk=1&qa=1&_=${Date.now()}${CITY_ROUTE}`);
       await capture(cdp, path.join(OUT_DIR, 'qa-kiosk.png'));
       await resetDevice(cdp);
 

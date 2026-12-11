@@ -18,7 +18,7 @@ Este documento separa tres cosas que no son equivalentes:
 | Caral v2 | Parcial: incidencia P2 de suelo | Pendiente | **Pass 1600×900**: LOD0/LOD1, flags, offline, standalone y 10 min | Pendiente | Congelado | `docs/qa/resultados/desktop-2026-10-30/` |
 | Chavín v0.7 | Pass de producto en v0.3; v0.7 pendiente en móvil | Pendiente | **Pass 1600×900**: LOD0/LOD1, 60 fps | Pendiente | Congelado | `docs/qa/resultados/chavin-v07-desktop-2026-10-31/` |
 | Aypate v0.4 | Pendiente | Pendiente | **Pass 1600×900**: LOD0/LOD1 | Pendiente | Congelado | `docs/qa/resultados/desktop-2026-10-30/` |
-| Narihualá v0.2 | Pendiente | Pendiente | **Pass 1600×900**: LOD0/LOD1 | Pendiente | Congelado | `docs/qa/resultados/desktop-2026-10-30/` |
+| Narihualá v0.3 | Pendiente | Pendiente | **Pass headless 1600×900 / SwiftShader**: LOD0/LOD1; hardware real de v0.3 pendiente | Pendiente | Congelado | `docs/qa/resultados/narihuala-v03-desktop-2026-12-11/` |
 | Chan Chan v0.1 | Pendiente | Pendiente | **Pass headless 1600×900 / 1080p emulado**: LOD0/LOD1; hardware real pendiente | Pendiente | Congelado | `docs/qa/resultados/desktop-review-2026-11-05/` |
 | Wari v0.1 | Pendiente | Pendiente | **Pass headless 1600×900 / 1080p emulado**: LOD0/LOD1; hardware real pendiente | Pendiente | Congelado | `docs/qa/resultados/desktop-review-2026-11-05/` |
 

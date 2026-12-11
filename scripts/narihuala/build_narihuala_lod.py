@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Narihualá desde el high-poly v0.2.
+"""Prepara LOD0/LOD1 de Narihualá desde el high-poly v0.3.
 
 Uso:
-  blender --background blender/narihuala/narihuala_highpoly_v0.2.blend \
+  blender --background blender/narihuala/narihuala_highpoly_v0.3.blend \
     --python scripts/narihuala/build_narihuala_lod.py -- --lod 0 \
     --out-blend blender/narihuala/narihuala_lod0.blend
 """
@@ -13,7 +13,7 @@ import sys
 import bpy
 
 LAYERS = ("city", "terrain", "props", "reference", "later")
-DECIMATE = {"city": 0.26, "terrain": 0.26, "props": 0.26, "reference": 1.0, "later": 0.5}
+DECIMATE = {"city": 0.28, "terrain": 0.28, "props": 0.28, "reference": 1.0, "later": 0.5}
 
 
 def parse_args():
@@ -59,7 +59,7 @@ def join_layer(name, objects, lod):
     joined["layer"] = name
     joined["lod"] = int(lod)
     joined["units"] = "meters"
-    joined["source"] = "narihuala_highpoly_v0.2"
+    joined["source"] = "narihuala_highpoly_v0.3"
     joined["evidence"] = "SIGRID 2018 + inferencia documentada"
     if lod == "1":
         ratio = DECIMATE[name]
@@ -69,6 +69,10 @@ def join_layer(name, objects, lod):
             mod.ratio = ratio
             activate(joined)
             bpy.ops.object.modifier_apply(modifier=mod.name)
+    repaired = joined.data.validate(verbose=True, clean_customdata=False)
+    joined.data.update()
+    if repaired:
+        print(f"NARIHUALA_LOD{lod}_{name.upper()} invalid geometry removed")
     print(f"NARIHUALA_LOD{lod}_{name.upper()} tris={triangles(joined)}")
     return joined
 

@@ -12,7 +12,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Chan Chan | Reino Chimú · Siglos IX–XV d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Wari | Cultura Wari · 600–1100 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Aypate | Imperio Inca · Qhapaq Ñan · Siglo XV d. C. | `available` | `preview` · v0.5 | Mixta | Parcial |
-| Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.2 | Interpretativa | Parcial |
+| Narihualá | Tallán · Chimú · Inca · Intermedio Tardío–Horizonte Tardío | `available` | `preview` · v0.3 | Interpretativa | Parcial |
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
@@ -125,7 +125,7 @@ Más detalles en [`docs/kiosco.md`](./docs/kiosco.md).
 - **Caral:** remaster v2 cerrado como ciudad representativa; LOD0/LOD1 con Draco y fallback v1. Queda una incidencia Android P2 de suelo y QA de hardware pendiente.
 - **Chavín de Huántar:** preview web v0.4 (pase v0.8) con la planta ajustada al plano PE-330 y a OpenStreetMap, relieve SRTM y ríos Mosna y Wacheqsa de OSM; Lanzón derivado de CyArk (CC BY-NC-SA 4.0) y Portada de las Falcónidas. No es una reconstrucción final.
 - **Aypate:** preview v0.5 con layout y escala contrastados con el plano de 2013, marco georreferenciado y entorno con relieve SRTM. No se reabren dimensiones; quedan cotas finas y QA móvil/1080p.
-- **Narihualá:** preview interpretativo v0.2. Montículo este y capilla desde SIGRID 2018; oeste, plaza y accesos inferidos. No es un plano arqueológico; quedan plano de sectores y QA móvil/1080p.
+- **Narihualá:** preview interpretativo v0.3. Montículo este y capilla desde SIGRID 2018; oeste, plaza y accesos inferidos. Se retiraron las escalinatas esquemáticas; las rampas documentadas no se dibujan hasta localizar su trazado en una planimetría. No es un plano arqueológico; quedan el plano de sectores y QA móvil/1080p.
 - **Chan Chan:** preview v0.4 de Nik An con su planta medida en un levantamiento fotogramétrico publicado (CC BY 4.0): 735 tramos de muro con su grosor y altura conservada, suelos de cada patio, plaza con frisos de aves y olas, audiencias, depósitos del anexo este, gran huachaque y plataforma funeraria; contornos de las ciudadelas vecinas sobre relieve SRTM. No modela el interior de las otras ciudadelas; QA de hardware pendiente.
 - **Wari:** preview v0.3 del núcleo monumental sobre el relieve real (SRTM); templo en D de Vegachayoc Moqo, Monqachayoc, murallas y áreas excavadas en sus posiciones de OpenStreetMap; plaza, conjuntos de patios, Cheqo Huasi y terrazas inferidos. No representa las 2.000 ha; QA de hardware pendiente.
 - **Huacas de Moche:** preview v0.3 sobre el relieve SRTM: fachada norte escalonada de la Huaca de la Luna con frisos propios, Plaza 1, patio superior, núcleo urbano y la Huaca del Sol en su estado conservado, sin reconstruir el volumen perdido. Orientación de la Luna, Plaza 1, conjuntos urbanos y avenidas según el plano general publicado por el proyecto (2015); plantas de recintos inferidas. QA de hardware pendiente.

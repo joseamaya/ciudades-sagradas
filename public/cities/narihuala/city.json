@@ -12,10 +12,10 @@
   "elevation": "22 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.2",
+  "version": "v0.3",
   "evidence": "interpretive",
   "qa": "partial",
-  "summary": "Centro político-ceremonial de barro en el valle bajo del Piura. Dos montículos, una plaza de 60 × 40 m, accesos y corredores organizan el conjunto tallán, después ocupado por chimúes e incas.",
+  "summary": "Centro político-ceremonial de barro en el valle bajo del Piura. Dos montículos, una plaza de 60 × 40 m y corredores organizan el conjunto tallán, después ocupado por chimúes e incas. Las rampas documentadas no se dibujan porque no hay una planta pública que fije su trazado.",
   "model": "cities/narihuala/model_lod0.glb",
   "lighting": {
     "fill": 0.8,
@@ -89,7 +89,7 @@
     },
     {
       "title": "La plaza central",
-      "text": "La plaza de 60 × 40 m se reconstruye como espacio de encuentro entre los montículos. Los muros bajos y los accesos son inferencias a partir de Mincetur y la RVM; no hay un borde arqueológico legible en la ortofoto. Las rampas documentadas no se modelan por falta de cotas y se sustituyen por escalinatas apoyadas.",
+      "text": "La plaza de 60 × 40 m se reconstruye como espacio de encuentro entre los montículos. Los muros bajos y los accesos son inferencias a partir de Mincetur y la RVM; no hay un borde arqueológico legible en la ortofoto. Las fuentes documentan rampas de acceso en el sector II, pero no publican su trazado ni cotas; esta escena las deja sin dibujar en vez de asignarles escalinatas.",
       "evidence": "mixed",
       "camera": {
         "position": [
@@ -112,7 +112,7 @@
     },
     {
       "title": "Accesos y corredores",
-      "text": "El sector intermedio se representa con tres hileras de muros paralelos, patios, corredores y escalinatas. La compartimentación es interpretativa y no sustituye la planta arqueológica pendiente.",
+      "text": "El sector intermedio se representa con tres hileras de muros paralelos, patios y corredores. La compartimentación es interpretativa y no sustituye la planta arqueológica pendiente. Las rampas documentadas no se dibujan porque no se conoce su trazado.",
       "evidence": "interpretive",
       "camera": {
         "position": [
@@ -233,8 +233,8 @@
       "id": "fernandez-villegas-la-huaca-narihuala-bifea-1990"
     }
   ],
-  "disclaimer": "Preview interpretativo v0.2. El montículo este y la capilla se apoyan en la ortofoto y el DTM libres de SIGRID 2018; el montículo oeste, la plaza de 60 × 40 m, los accesos y los recintos interiores son inferencias documentadas; las rampas documentadas no se modelan y se usan escalinatas apoyadas, no un levantamiento arqueológico. La sectorización I–III no se resuelve porque RVM y Mincetur no coinciden. La capilla republicana está en la capa later, desactivada por defecto. No es una reconstrucción histórica final.",
-  "credits": "Geometría, materiales y renders propios; sin imágenes oficiales ni texturas de IA. Referencias: SIGRID/CENEPRED 2018, RVM 000084-2023-VMPCIC/MC, Mincetur 364 y Fernández Villegas 1990. Fuentes en docs/fuentes/narihuala.md.",
+  "disclaimer": "Preview interpretativo v0.3. El montículo este y la capilla se apoyan en la ortofoto y el DTM libres de SIGRID 2018; el montículo oeste, la plaza, los accesos y los recintos interiores incluyen inferencias. Las rampas están documentadas en las fuentes, pero no se dibujan: no hay una planta pública que determine su ubicación, trazado o cotas; se retiraron las escalinatas esquemáticas de la versión anterior. La sectorización I–III no se resuelve porque RVM y Mincetur no coinciden. La capilla republicana está en la capa later, desactivada por defecto. No es una reconstrucción histórica final.",
+  "credits": "Geometría, materiales y renders propios; sin imágenes oficiales ni texturas de IA. La rampa documentada se omite hasta contar con planta o cotas fiables. Referencias: SIGRID/CENEPRED 2018, RVM 000084-2023-VMPCIC/MC, Mincetur 364 y Fernández Villegas 1990. Fuentes en docs/fuentes/narihuala.md.",
   "lod": {
     "default": "auto",
     "levels": {

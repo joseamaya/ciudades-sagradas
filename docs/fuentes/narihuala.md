@@ -1,6 +1,6 @@
 # Narihualá — dossier de fuentes
 
-**Estado:** preview interpretativo v0.2; envolvente legal y SIGRID documentados; búsqueda de plano de sectores (4 nov 2026) sin resultado público; cierre bloqueado.
+**Estado:** preview interpretativo v0.3; envolvente legal y SIGRID documentados; búsqueda de plano de sectores (4 nov 2026) sin resultado público; cierre bloqueado.
 **Fecha de consulta:** 29 de octubre de 2026.
 
 ## Ficha
@@ -52,7 +52,7 @@
 | Tema | Estado | Nota |
 |---|---|---|
 | Dos montículos y sectorización | Documentado / conflictivo | RVM y tríptico usan I = montículo mayor; Mincetur invierte I/III; Arnaldoa 2023 dice ocho sectores y PROMPERÚ cuatro. No hay plano público; no asignar I/II/III. |
-| Plaza de 60 × 40 m y rampas | Documentado | 2.400 m²; sector II en Mincetur. |
+| Plaza de 60 × 40 m y existencia de rampas | Documentado | 2.400 m²; sector II en Mincetur/RVM. Las fuentes consultadas no publican trazado, anchura ni cotas de las rampas. |
 | Adobe y dimensiones de muros | Documentado | 60 × 30 × 10 cm; muros 1,10–1,20 m; sector I reporta 1,60 m. |
 | Ocupación Tallán, Chimú e Inca | Documentado / parcial | Secuencia reportada por materiales y fuentes. |
 | Capital religiosa tallán | Interpretado | Tradición e etnohistoria; no un hecho cerrado. |
@@ -83,11 +83,11 @@
 - Evitar la imagen de pirámide mesoamericana: Narihualá es un conjunto de plataformas de adobe con patios, rampas y corredores.
 - No usar imágenes oficiales ni texturas de IA.
 
-## High-poly v0.2
+## High-poly v0.3
 
-- Fuente: `blender/narihuala/narihuala_highpoly_v0.2.blend`.
-- LOD0 de 162.432 tris y LOD1 de 29.682 tris; 14/13 draw calls; texturas 96/48 MB.
-- Montículo este y capilla desde SIGRID 2018; montículo oeste, plaza y accesos inferidos; rampas documentadas no modeladas.
+- Fuente: `blender/narihuala/narihuala_highpoly_v0.3.blend`.
+- Las escalinatas esquemáticas de la v0.2 se retiraron. No se asigna un trazado hipotético a las rampas documentadas en el sector II porque no hay una planta pública que las ubique o acote.
+- Montículo este y capilla desde SIGRID 2018; montículo oeste, plaza, accesos y recintos interiores inferidos.
 - Capilla en capa `later`, apagada por defecto. Sin techos ni recintos interiores inventados.
 - Preview interpretativo; no cierre de cotas.
 

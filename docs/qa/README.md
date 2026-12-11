@@ -79,8 +79,10 @@ Lectura: el equipo es una GPU integrada Intel, no dedicada. A 1600×900 las cuat
 | Chavín LOD1 v0.7 | `?debug=1&lod=1#/ciudad/chavin` | Hecho | [`JSON`](./resultados/chavin-v07-desktop-2026-10-31/desktop.json) |
 | Aypate LOD0 | `?debug=1&lod=0#/ciudad/aypate` | Hecho | [`JSON`](./resultados/desktop-2026-10-30/aypate-lod0.json) |
 | Aypate LOD1 | `?debug=1&lod=1#/ciudad/aypate` | Hecho | [`JSON`](./resultados/desktop-2026-10-30/aypate-lod1.json) |
-| Narihualá LOD0 | `?debug=1&lod=0#/ciudad/narihuala` | Hecho | [`JSON`](./resultados/desktop-2026-10-30/narihuala-lod0.json) |
-| Narihualá LOD1 | `?debug=1&lod=1#/ciudad/narihuala` | Hecho | [`JSON`](./resultados/desktop-2026-10-30/narihuala-lod1.json) |
+| Narihualá v0.2 LOD0 | `?debug=1&lod=0#/ciudad/narihuala` | Hecho en v0.2 | [`JSON`](./resultados/desktop-2026-10-30/narihuala-lod0.json) |
+| Narihualá v0.2 LOD1 | `?debug=1&lod=1#/ciudad/narihuala` | Hecho en v0.2 | [`JSON`](./resultados/desktop-2026-10-30/narihuala-lod1.json) |
+| Narihualá v0.3 LOD0 | Chromium headless / SwiftShader 1600×900 | Hecho; no hardware real | [`JSON`](./resultados/narihuala-v03-desktop-2026-12-11/chromium-desktop-1600_narihuala-lod0.json) |
+| Narihualá v0.3 LOD1 | Chromium headless / SwiftShader 1600×900 | Hecho; no hardware real | [`JSON`](./resultados/narihuala-v03-desktop-2026-12-11/chromium-desktop-1600_narihuala-lod1.json) |
 | Chan Chan LOD0 | `?debug=1&lod=0#/ciudad/chan-chan` | Hecho | [`JSON`](./resultados/chan-chan-v01-desktop-2026-11-04/chan-chan-lod0.json) |
 | Chan Chan LOD1 | `?debug=1&lod=1#/ciudad/chan-chan` | Hecho | [`JSON`](./resultados/chan-chan-v01-desktop-2026-11-04/chan-chan-lod1.json) |
 | Wari LOD0 | `?debug=1&lod=0#/ciudad/wari` | Hecho | [`JSON`](./resultados/wari-v01-desktop-2026-11-04/wari-lod0.json) |

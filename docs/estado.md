@@ -27,7 +27,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred`, 
 | Chan Chan | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Wari | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Aypate | `available` | `preview` · v0.5 | Mixta | `partial` |
-| Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` |
+| Narihualá | `available` | `preview` · v0.3 | Interpretativa | `partial` |
 | Huacas de Moche | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Pachacamac | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Kuélap | `available` | `preview` · v0.3 | Mixta | `partial` |
@@ -50,7 +50,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred`, 
 - **Chavín** recibió un pase de iluminación el 5 de noviembre de 2026: luces de galería para el Lanzón, luces de fachada y vano para la Portada y override de mañana. Sin cambios de GLB ni hashes. Informe en [`qa/revision-iluminacion-chavin-2026-11-05.md`](./qa/revision-iluminacion-chavin-2026-11-05.md).
 - **Aypate** tiene preview web v0.5 (9 dic 2026): mismo layout que la v0.4, marco georreferenciado con el plano de 2013 y OSM, entorno con relieve SRTM y cota ≈2.820 m; LOD0 de 219.160 tris y LOD1 de 33.342 tris; 15/15 draw calls; seis paradas; layout macro y escala contrastados con el plano de 2013. Cierre de cotas de conjunto documentado; cotas finas cerradas como no alcanzables con fuente pública. Desktop integrado 1600×900 con LOD0/LOD1 a ~58–60 fps (v0.4); QA headless v0.5 en [`qa/resultados/aypate-v05-desktop-2026-12-09/`](./qa/resultados/aypate-v05-desktop-2026-12-09/README.md); QA móvil/1080p pendiente.
 - **Aypate** recibió un pase de atmósfera el 5 de noviembre de 2026: reencuadre de la Plaza Inca, niebla `8–65` y override de mañana. Sin cambios de GLB ni hashes. Informe en [`qa/revision-atmosfera-aypate-2026-11-05.md`](./qa/revision-atmosfera-aypate-2026-11-05.md).
-- **Narihualá** tiene preview interpretativo v0.2: LOD0 de 162.432 tris y LOD1 de 29.682 tris; 14/13 draw calls; seis paradas. Montículo este y capilla desde SIGRID 2018; montículo oeste, plaza y accesos inferidos; rampas documentadas no modeladas. No se asigna la sectorización I–III. Desktop integrado 1600×900 con LOD0/LOD1 a ~58–60 fps; QA móvil/1080p y plano de sectores pendientes.
+- **Narihualá v0.3** retira las escalinatas esquemáticas de la v0.2. Las rampas se documentan en el sector II, pero no se dibujan mientras falte un plano que establezca su trazado y cotas. LOD0 queda bajo el umbral orientativo de 150.000 tris tras retirar geometría no sustentada; LOD1 permanece dentro de objetivo. La sectorización I–III no se asigna. QA móvil/1080p y plano de sectores pendientes.
 - LOD0/LOD1 con Draco, override `?lod=0/1` y fallback por dispositivo. Caral conserva el fallback v1.
 - Ciclo de sombras estático: la shadow map se actualiza al cargar, cambiar hora o capas, no en cada frame.
 - Materiales: culling en superficies sólidas; doble cara genérica para vegetación, textiles, fuego y agua; agua sin `KHR_materials_transmission`.
@@ -124,7 +124,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 | Chan Chan | 189.036 / 2.258.636 B | 66.117 / 863.548 B | 13 / 11 | 6 | hash |
 | Wari | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 17 / 13 | 6 | hash |
 | Aypate | 219.160 / 2.114.528 B | 33.342 / 394.772 B | 17 / 15 | 6 | hash |
-| Narihualá | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 | 6 | hash |
+| Narihualá | 117.420 / 1.352.368 B | 25.347 / 405.668 B | 14 / 13 | 6 | hash |
 | Huacas de Moche | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 18 / 15 | 6 | hash |
 | Pachacamac | 188.106 / 2.939.220 B | 56.651 / 1.189.852 B | 23 / 21 | 6 | hash |
 | Kuélap | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 13 / 12 | 6 | hash |
@@ -166,7 +166,7 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 2. **Caral Android P2:** `CARAL-ANDROID-GROUND-001`; falta aislar con `?noground=1`/`?noshadows=1` y datos del dispositivo. No bloquea el resto del atlas.
 3. **Chavín:** QA móvil/1080p del pase v0.8. Iluminación del Lanzón y la Portada resuelta el 5 de noviembre de 2026. Dintel/escalera y licencia del Lanzón documentados en `docs/remaster/chavin/decisiones.md`; no abrir kiosco comercial con el GLB actual.
 4. **Aypate:** cotas finas cerradas como no alcanzables con fuente pública (4 nov 2026); atmósfera de la Plaza Inca resuelta (5 nov 2026); recintos periféricos señalizados en la ficha y diferidos. No reabrir el layout de la v0.4. v0.5 (9 dic 2026): marco georreferenciado con el plano de 2013 y OSM, entorno SRTM y cota ≈2.820 m sin tocar el layout; queda diferido ajustar la meseta este y los andenes al SRTM.
-5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda del 4 de noviembre de 2026: sin plano público; la RVM solo aprueba el plano perimétrico y las fuentes discrepan entre 3, 4 y 8 sectores. Mantener el preview interpretativo y no etiquetar sectores; siguiente paso, solicitar el expediente técnico.
+5. **Narihualá:** plano arqueológico de sectores y cotas finas. Búsqueda del 4 de noviembre de 2026: sin plano público; la RVM solo aprueba el plano perimétrico y las fuentes discrepan entre 3, 4 y 8 sectores. Mantener el preview interpretativo y no etiquetar sectores; solicitar el expediente técnico. Las rampas documentadas se describen pero no se dibujan hasta resolver planta y cotas.
 6. **Chan Chan:** preview v0.4 de Nik An con planta medida; QA de hardware pendiente. Las ciudadelas vecinas solo aparecen como contornos de contexto.
 7. **Wari:** preview v0.3 del núcleo monumental construido; QA de hardware pendiente. No se amplía a los barrios periféricos ni a las 2.000 ha.
 8. **Huacas de Moche:** preview v0.3 sobre relieve SRTM, con la planta del plano general de 2015 (Luna, Plaza 1, conjuntos urbanos y avenidas); QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
@@ -198,10 +198,10 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 - Aypate no reconstruye techos, alturas perdidas ni todos los recintos periféricos.
 - Chan Chan v0.1 es un preview de Nik An; no representa las nueve ciudadelas ni la ciudad completa. Techos, alturas, policromía y relieves son inferidos o interpretativos.
 - Wari v0.1 es un preview del núcleo monumental; no representa las 2.000 ha ni los barrios periféricos. El corte de Monqachayoc es interpretativo.
-- Narihualá no tiene plano arqueológico de sectores; su sectorización I–III no se asigna.
+- Narihualá no tiene plano arqueológico de sectores; su sectorización I–III no se asigna. La v0.3 deja sin dibujar las rampas documentadas, al no haber una planta pública que fije su trazado.
 - Wari no está en la Lista del Patrimonio Mundial; su ficha se basa en Ministerio de Cultura y academia.
 - La caché del service worker no usa LRU: el catálogo actual carga hasta las nueve ciudades con modelo × LOD0/LOD1 más el fallback v1 de Caral (≈19 modelos). Se añadirá poda si crece el catálogo.
 
 ## Próximo paso recomendado
 
-Mantener la calidad desktop ya auditada y no declarar `released` mientras móvil/1080p/kiosco sigan sin evidencia. Chan Chan y Wari v0.1 ya están construidos. No reabrir geometría en Caral, Aypate ni Narihualá sin una fuente nueva; Chavín se reabrió en diciembre de 2026 para georreferenciar la planta y el relieve.
+Mantener la calidad desktop ya auditada y no declarar `released` mientras móvil/1080p/kiosco sigan sin evidencia. Chan Chan y Wari v0.1 ya están construidos. No reabrir geometría en Caral ni Aypate sin una fuente nueva; en Narihualá la v0.3 corrige escalinatas no sustentadas usando la evidencia existente y conserva las rampas sin ubicar hasta conseguir planimetría. Chavín se reabrió en diciembre de 2026 para georreferenciar la planta y el relieve.

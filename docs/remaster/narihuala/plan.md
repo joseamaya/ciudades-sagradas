@@ -3,6 +3,8 @@
 Fecha: 28 de octubre de 2026.
 Estado: **preview interpretativo v0.2; el plano arqueológico de sectores sigue pendiente y no se declara cierre de cotas**.
 
+> Plan original de la v0.2. La v0.3 corrige el elemento de circulación no sustentado: retira las escalinatas inferidas y no dibuja rampas hasta disponer de trazado y cotas.
+
 ## Objetivo
 
 Reconstruir el conjunto monumental de adobe de Narihualá como centro político-ceremonial tallán del valle bajo del Piura, con lectura clara de sus dos montículos, la plaza, las rampas y los corredores. No se modela el pueblo actual ni se inventan alturas perdidas.

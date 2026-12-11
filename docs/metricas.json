@@ -449,14 +449,43 @@
         "fishing-settlement"
       ],
       "period": "Ca. 3000–1800 a. C.",
-      "availability": "research",
-      "maturity": "research",
-      "version": null,
-      "evidence": "not-applicable",
-      "qa": "not-applicable",
-      "stops": 0,
-      "layers": 0,
-      "models": {},
+      "availability": "available",
+      "maturity": "preview",
+      "version": "v0.1",
+      "evidence": "mixed",
+      "qa": "partial",
+      "stops": 6,
+      "layers": 4,
+      "models": {
+        "0": {
+          "path": "cities/aspero/model_lod0.glb",
+          "triangles": 161934,
+          "bytes": 637556,
+          "images": 19,
+          "materials": 14,
+          "primitives": 17,
+          "sha256": "e148e02aa71cf7cc0312d8e7b2924b8380a7213542bfc4221dbdf450b33bd3f6",
+          "calls": 18,
+          "textureMB": 121.3,
+          "textureSource": "docs/qa/resultados/aspero-v01-desktop-2026-12-11/chromium-desktop-1080p_aspero-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/aspero-v01-desktop-2026-12-11/chromium-desktop-1080p_aspero-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-11T23:46:54.148Z"
+        },
+        "1": {
+          "path": "cities/aspero/model_lod1.glb",
+          "triangles": 49241,
+          "bytes": 330360,
+          "images": 19,
+          "materials": 10,
+          "primitives": 13,
+          "sha256": "843cbb0e8ba75a9f3ef4bb783ea152accbdf42b54f919f1453bdeac698cf003f",
+          "calls": 14,
+          "textureMB": 25.3,
+          "textureSource": "docs/qa/resultados/aspero-v01-desktop-2026-12-11/chromium-desktop-1080p_aspero-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/aspero-v01-desktop-2026-12-11/chromium-desktop-1080p_aspero-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-11T23:47:05.008Z"
+        }
+      },
       "fallback": null
     },
     {

@@ -1,6 +1,6 @@
 # Áspero — ficha de investigación
 
-**Estado:** candidato de alta relación valor/esfuerzo; ficha documental sin modelo 3D.
+**Estado:** preview 3D v0.1 desde el 11 de diciembre de 2026 (`available`, `preview`, `mixed`, QA `partial`); ver `docs/remaster/aspero/`.
 **Consulta:** 11 de diciembre de 2026.
 **Tipología:** asentamiento urbano litoral con economía pesquera; parte de la civilización Caral-Supe.
 
@@ -27,3 +27,21 @@ Zona Arqueológica Caral sitúa el centro urbano de Áspero entre ca. 3000 y 180
 ## Decisión pendiente
 
 Seleccionar un conjunto de edificios con planta publicada y definir cómo contrastar la relación entre pesca, agricultura e intercambio sin presentar una narración económica única como certeza.
+
+## Arquitectura y evidencia
+
+- Centro urbano de 18,75 ha (componente AS-01) con 22 sectores; siete edificios piramidales según la Zona Arqueológica Caral y la monografía, cuatro escalonados según el estudio de 2023 (que también cuenta 30 conjuntos arquitectónicos). Documentado.
+- Huaca Alta (sector A): 39,7 m N-S × 50,28 m E-O, 15 m de alto; escalera central con descanso y muros estructurales de piedra asentada en seco; plaza circular con muro de 2,60 m. Documentado (monografía 2008).
+- Huaca de los Ídolos (sector B): 40 m N-S × 45 m E-O, 13,5 m; plaza circular de 16 m con monolitos de 1,80 m; figuras de arcilla no cocida halladas en la cima. Documentado.
+- Huaca de los Sacrificios (sector L): 40,09 m N-S × 34,54 m E-O, 10,50 m; escalera principal, escaleras auxiliares y salón ceremonial con fogón. Documentado.
+- Almacenes (sector I): 814,39 m². Conjunto residencial (sector R): 28.946,83 m²; R1 250 m² y R2 200 m². Documentado.
+- Altitud ~30 m s. n. m. (el paper) o 35 m (monografía); a 500 m del litoral.
+- UTM central (PSAD56, zona 18): 8.804.117,86 N; 200.758,21 E. WGS84: 10°48′52″ S, 77°44′31″ O. Documentado.
+
+**Inferido:** la planta interna de las huacas, las alturas por plataforma, el diámetro de la plaza circular de Huaca Alta, la forma de la poligonal, los montículos y casas menores, la vegetación y la línea histórica de costa y humedal. **Interpretativo:** la relación económica con Caral (intercambio, no dependencia directa demostrada) y el uso ceremonial de cada edificio.
+
+## Preview v0.1
+
+Se modela el centro monumental sobre el SRTM de 30 m: las tres huacas mayores con sus medidas documentadas, las plazas circulares, la Plaza Central, los almacenes y el conjunto residencial. Las medidas totales salen de la monografía; la planta interna no está publicada y se declara inferida. El plano general es esquemático y no se digitaliza como planimetría. No se reconstruyen techos ni alturas originales no conservadas.
+
+Fuentes añadidas: monografía de Shady y Cáceda (2008), web de la Zona Arqueológica Caral y SRTM GL1 (NASA/USGS, dominio público).

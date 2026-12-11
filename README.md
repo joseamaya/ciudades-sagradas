@@ -16,7 +16,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
-| Áspero | Civilización Caral-Supe · Ca. 3000–1800 a. C. | `research` | `research` | Ficha documental | No aplica |
+| Áspero | Civilización Caral-Supe · Ca. 3000–1800 a. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
 | Chankillo | Tradición Casma · Horizonte Temprano · ca. 350–50 a. C.; las torres, ca. 250–200 a. C. | `research` | `research` | Ficha documental | No aplica |
 | El Brujo | Moche · ocupaciones anteriores y posteriores · Ocupaciones desde ca. 2500 a. C.; fase Moche, ca. 100–700 d. C. | `research` | `research` | Ficha documental | No aplica |
 | Túcume | Lambayeque/Sicán · Chimú · Inca · Ca. siglo X–1532 d. C. | `research` | `research` | Ficha documental | No aplica |

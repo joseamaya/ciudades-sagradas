@@ -1,6 +1,6 @@
 # Kuélap — dossier de fuentes
 
-**Estado:** preview 3D v0.3 desde el 9 de diciembre de 2026 (relieve SRTM; v0.1 y v0.2 el 8 de diciembre; `available`, `preview`); ver `docs/remaster/kuelap/`.
+**Estado:** preview 3D v0.4 desde el 11 de diciembre de 2026 (edificios del plano oficial; v0.3 el 9 con relieve SRTM; v0.1 y v0.2 el 8; `available`, `preview`); ver `docs/remaster/kuelap/`.
 **Fecha de consulta de fuentes:** 7 de diciembre de 2026.
 
 ## Ficha
@@ -35,6 +35,10 @@
 - **Accesos en embudo:** tres pasajes (dos al este y uno al oeste) que se estrechan hasta dejar pasar a una sola persona. Documentado.
 - **Pueblo Alto:** recinto elevado al noroeste con muralla propia de ~11,5 m. Documentado. "Pueblo Bajo" es un nombre descriptivo para la plataforma principal.
 - **Casas circulares**, algunas con frisos en rombo y zigzag. Documentado.
+- **Castillo:** planta rectangular de 27 × 9 m, con altar de tres plataformas superpuestas delante (1,80 / 1,20 / 0,70 m según fuentes secundarias). Documentado; el detalle por niveles es secundario.
+- **Kallanca:** recinto rectangular de época inca, el mayor edificio inca del sitio. Documentado.
+- **Plataforma Circular:** 23 m de diámetro y 1,80 m de alto, junto al Templo Mayor (a ~11 m), con osario central y ocho edificios circulares. Documentado ([Narváez 2013](https://www.fondoeditorialbcp.com/assets/pdf/Los-Chachapoyas.pdf)); la planta de las casas es inferida.
+- **Pueblo Alto:** tres sectores y dos accesos (uno al norte y centro; otro solo al sur). Documentado ([Wikipedia](https://es.wikipedia.org/wiki/Ku%C3%A9lap); MinCetur).
 - **Tintero o "Templo Mayor":** cono invertido de ~5,5 m al sur. La forma está documentada; la función se discute.
 - **Torreón** de ~7 m al norte. Documentado; su uso como puesto de vigilancia es una inferencia.
 - **Entierros** en muros y recintos. Documentado.
@@ -55,7 +59,13 @@
 4. DDC Amazonas — [protocolo de uso social](https://kuelap.cultura.pe/data/documentos/protocolo.pdf).
 5. El Peruano — [emergencia preventiva ante El Niño (noviembre de 2026)](https://elperuano.pe/noticia/309893-declaran-en-emergencia-el-complejo-arqueologico-kuelap-para-fortalecer-su-proteccion-ante-el-nino).
 6. Valqui Culqui et al. — [artículo en *Indiana* (IAI)](https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993) sobre el topónimo y el debate defensivo.
-7. OpenStreetMap — [muralla, muro del Pueblo Alto, accesos, Torreón, Templo Mayor y casas circulares](https://www.openstreetmap.org/#map=17/-6.4177/-77.9238) (© colaboradores de OpenStreetMap, ODbL; consulta Overpass del 8 de diciembre de 2026). Contornos y marcadores aproximados, no planimetría.
+7. Ministerio de Cultura — [plano del circuito cultural de la llaqta de Kuélap](https://kuelap.cultura.pe/data/documentos/circuitoculturalllaqta.pdf) (áreas de explicación 1–12; esquemático, sin escala gráfica).
+8. MinCetur — [ficha de inventario turístico 754](https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=754) (más de 550 estructuras; cinco con frisos; muro del Pueblo Alto de 11,5 m; dos entradas).
+9. Ponce (SDSU) — [descripción de Kuélap](https://ponce.sdsu.edu/cuelap_description.html), según Lerche (1996) (Castillo rectangular de tres plataformas; Torreón de 7 m).
+10. Bradley (2015) — [Reconsidering the Notion of Fortaleza Kuelap](https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=1023&context=art_fac) (Pueblo Alto: tres de las cuatro estructuras rectangulares, ~25 circulares al norte).
+11. Narváez (2013) — [*Los Chachapoyas*](https://www.fondoeditorialbcp.com/assets/pdf/Los-Chachapoyas.pdf), Fondo Editorial BCP.
+12. Wikipedia (es) — [Kuélap](https://es.wikipedia.org/wiki/Ku%C3%A9lap) (Kallanca como mayor edificio inca; sectores y accesos del Pueblo Alto).
+13. OpenStreetMap — [muralla, muro del Pueblo Alto, accesos, Torreón, Templo Mayor y casas circulares](https://www.openstreetmap.org/#map=17/-6.4177/-77.9238) (© colaboradores de OpenStreetMap, ODbL; consulta Overpass del 8 de diciembre de 2026). Contornos y marcadores aproximados, no planimetría.
 
 Fuentes secundarias de apoyo (coordenadas, altitud, medidas 584 × 110 m, recuento de estructuras): Wikipedia; Andina (reapertura de 2022 y muro sur de 2026). La página de la UNESCO devolvió 403 durante la consulta.
 
@@ -74,3 +84,16 @@ Desde la v0.3, el terreno fuera de la muralla es el SRTM GL1 de 30 m (NASA/USGS,
 ## Preview v0.2: contorno y posiciones
 
 Desde la v0.2, la escena sigue en OpenStreetMap el contorno de la muralla, el muro interior que delimita el Pueblo Alto, los muros de los corredores de acceso (dos al este, uno al oeste), el Torreón, el Templo Mayor (Tintero), 19 casas circulares y una cumbre a ~1 km al norte. El contorno mide ~584 m de norte a sur, como la cifra publicada. Los datos son coherentes con la descripción del sitio (Torreón al norte, Tintero al sur, accesos en los lados largos), pero no sustituyen una planimetría publicada. Las coordenadas de la ficha pasan al centroide del contorno OSM.
+
+## Preview v0.4: edificios del plano oficial
+
+Desde la v0.4 se modelan los edificios mayores que el [plano del circuito cultural](https://kuelap.cultura.pe/data/documentos/circuitoculturalllaqta.pdf) numera (1–12) y que las fuentes de texto describen. El plano no trae escala gráfica: las posiciones se leyeron ajustando una semejanza anclada en el Templo Mayor (n.º 2) y el Torreón (n.º 11), con ±10–20 m de incertidumbre. Son **inferidas** y se usan para el orden y la vecindad, no como planimetría.
+
+- **Castillo** (n.º 9): 27 × 9 m, altar de tres plataformas delante. Medidas y existencia **documentadas**; orientación y planta del altar **inferidas**.
+- **Kallanca** (n.º 10): recinto rectangular inca de 20 × 7 m, el mayor edificio inca del sitio. **Documentado**; planta esquemática.
+- **Plataforma Circular** (n.º 1): 23 m de diámetro, 1,80 m de alto, ocho casas y osario central; a ~11 m del Templo Mayor. Medidas **documentadas**; planta de las casas **inferida**.
+- **Cinco estructuras con frisos** (n.º 3–7) y la **estructura más grande** (n.º 8). El plano y MinCetur cuentan cinco con frisos; Lerche (1996) cuenta seis. Se modelan las cinco del plano.
+- **Casas:** 300 con diámetros de 7–12 m y muros de hasta 4 m (antes 5–8 m); los frisos solo van en las estructuras documentadas.
+- **Pueblo Alto:** tres sectores y dos accesos (existencia documentada; posición inferida).
+
+El plano dibuja huellas mayores que las medidas textuales (el Castillo ~47 × 17 m frente a 27 × 9 m): se usan las medidas textuales. No se reconstruyen techos cónicos ni alturas originales no conservadas.

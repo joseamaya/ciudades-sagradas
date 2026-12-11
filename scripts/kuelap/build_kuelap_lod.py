@@ -1,7 +1,7 @@
-"""Prepara LOD0/LOD1 de Kuélap desde el high-poly v0.3.
+"""Prepara LOD0/LOD1 de Kuélap desde el high-poly v0.4.
 
 Uso:
-  blender --background blender/kuelap/kuelap_highpoly_v0.3.blend \
+  blender --background blender/kuelap/kuelap_highpoly_v0.4.blend \
     --python scripts/kuelap/build_kuelap_lod.py -- --lod 0 \
     --out-blend blender/kuelap/kuelap_lod0.blend
 """
@@ -60,7 +60,7 @@ def join_layer(name, objects, lod):
     joined["layer"] = name
     joined["lod"] = int(lod)
     joined["units"] = "meters"
-    joined["source"] = "kuelap_highpoly_v0.3"
+    joined["source"] = "kuelap_highpoly_v0.4"
     joined["evidence"] = "Kuélap, llaqta amurallada: medidas documentadas, trazado inferido"
     if lod == "1":
         ratio = DECIMATE[name]

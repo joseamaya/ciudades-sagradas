@@ -20,7 +20,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Narihualá | `available` | `preview` · v0.3 | Interpretativa | `partial` | 117.420 / 1.352.368 B | 25.347 / 405.668 B | 14 / 13 |
 | Huacas de Moche | `available` | `preview` · v0.3 | Mixta | `partial` | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 18 / 15 |
 | Pachacamac | `available` | `preview` · v0.4 | Mixta | `partial` | 159.942 / 2.498.296 B | 58.940 / 1.044.252 B | 17 / 16 |
-| Kuélap | `available` | `preview` · v0.3 | Mixta | `partial` | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 13 / 12 |
+| Kuélap | `available` | `preview` · v0.4 | Mixta | `partial` | 205.538 / 1.600.392 B | 74.928 / 860.288 B | 13 / 12 |
 | Áspero | `research` | `research` | No aplica | No aplica | — | — | — |
 | Chankillo | `research` | `research` | No aplica | No aplica | — | — | — |
 | El Brujo | `research` | `research` | No aplica | No aplica | — | — | — |

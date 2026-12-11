@@ -44,7 +44,7 @@
       9.9
     ],
     "target": [
-      0.0,
+      0,
       -0.24,
       1.2
     ],
@@ -65,15 +65,20 @@
         "target": [
           0.3,
           -0.3,
-          0.0
+          0
         ],
         "fov": 37
-      }
+      },
+      "sourceIds": [
+        "openstreetmap-muralla-muro-del-pueblo-alto-accesos-tor",
+        "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda",
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi"
+      ]
     },
     {
       "title": "Accesos en embudo",
       "text": "Se entra por tres pasajes, dos en el lado este y uno en el oeste. Cada uno sube entre muros altos y se estrecha hasta dejar pasar a una sola persona. La existencia, el número y el estrechamiento son documentados; la posición de los corredores sigue OpenStreetMap, y su ancho y su pendiente son inferidos.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           2.97,
@@ -86,25 +91,35 @@
           4.34
         ],
         "fov": 37
-      }
+      },
+      "sourceIds": [
+        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces",
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
+        "ministerio-de-cultura-programa-de-investigacion-arqueo"
+      ]
     },
     {
       "title": "Pueblo Bajo y casas circulares",
       "text": "Dentro de la muralla hay unas 420 estructuras circulares; otras cuentas dan más de 400 o de 550. La escena muestra unas 210 como muros bajos: 19 en las posiciones de OpenStreetMap, casi todas al sur, y el resto inferidas. La casa con techo cónico es una hipótesis basada en las réplicas del sitio: los techos originales no se conservan.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           0.33,
           0.66,
-          6.0
+          6
         ],
         "target": [
           -0.02,
           0.24,
-          3.0
+          3
         ],
         "fov": 31
-      }
+      },
+      "sourceIds": [
+        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces",
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
+        "ddc-amazonas-protocolo-de-uso-social-de-kuelap"
+      ]
     },
     {
       "title": "Frisos de rombos y zigzag",
@@ -122,12 +137,16 @@
           1.24
         ],
         "fov": 33
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
+        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces"
+      ]
     },
     {
       "title": "Pueblo Alto y Torreón",
       "text": "Al norte, el Pueblo Alto queda sobre un nivel más alto, separado del resto por un muro propio de unos 11,5 m. En el extremo norte se alza el Torreón, de unos 7 m de alto. Ambos son documentados; el trazado del muro y la posición del Torreón siguen OpenStreetMap, y el desnivel y la escalinata de la escena son inferidos. La función defensiva del Torreón es interpretativa.",
-      "evidence": "inferred",
+      "evidence": "mixed",
       "camera": {
         "position": [
           0.57,
@@ -140,12 +159,17 @@
           -6.78
         ],
         "fov": 33
-      }
+      },
+      "sourceIds": [
+        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces",
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
+        "ministerio-de-cultura-programa-de-investigacion-arqueo"
+      ]
     },
     {
       "title": "El Tintero",
       "text": "Al sur está el Tintero, también llamado Templo Mayor: un cono truncado invertido de unos 5,5 m de alto y unos 13,5 m de diámetro superior. La forma y las medidas son documentadas; su uso ceremonial es interpretativo.",
-      "evidence": "documented",
+      "evidence": "mixed",
       "camera": {
         "position": [
           -0.07,
@@ -158,7 +182,11 @@
           7.28
         ],
         "fov": 30
-      }
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
+        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces"
+      ]
     }
   ],
   "layers": [
@@ -186,35 +214,43 @@
   "sources": [
     {
       "label": "Ministerio de Cultura (DDC Amazonas) — Complejo Arqueológico Monumental Kuélap",
-      "url": "https://kuelap.cultura.pe/"
+      "url": "https://kuelap.cultura.pe/",
+      "id": "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi"
     },
     {
       "label": "Ministerio de Cultura — recuperación del muro sur de Kuélap (2026)",
-      "url": "https://www.gob.pe/institucion/cultura/noticias/1342676-muro-sur-del-complejo-arqueologico-monumental-kuelap-registra-un-93-de-avance-en-su-recuperacion"
+      "url": "https://www.gob.pe/institucion/cultura/noticias/1342676-muro-sur-del-complejo-arqueologico-monumental-kuelap-registra-un-93-de-avance-en-su-recuperacion",
+      "id": "ministerio-de-cultura-recuperacion-del-muro-sur-de-kue"
     },
     {
       "label": "Ministerio de Cultura — Programa de Investigación Arqueológica de Kuélap (2022)",
-      "url": "https://www.gob.pe/institucion/cultura/noticias/644342-ministerio-de-cultura-aprueba-el-programa-de-investigacion-arqueologica-pria-para-kuelap"
+      "url": "https://www.gob.pe/institucion/cultura/noticias/644342-ministerio-de-cultura-aprueba-el-programa-de-investigacion-arqueologica-pria-para-kuelap",
+      "id": "ministerio-de-cultura-programa-de-investigacion-arqueo"
     },
     {
       "label": "DDC Amazonas — protocolo de uso social de Kuélap",
-      "url": "https://kuelap.cultura.pe/data/documentos/protocolo.pdf"
+      "url": "https://kuelap.cultura.pe/data/documentos/protocolo.pdf",
+      "id": "ddc-amazonas-protocolo-de-uso-social-de-kuelap"
     },
     {
       "label": "El Peruano — emergencia preventiva de Kuélap ante El Niño (2026)",
-      "url": "https://elperuano.pe/noticia/309893-declaran-en-emergencia-el-complejo-arqueologico-kuelap-para-fortalecer-su-proteccion-ante-el-nino"
+      "url": "https://elperuano.pe/noticia/309893-declaran-en-emergencia-el-complejo-arqueologico-kuelap-para-fortalecer-su-proteccion-ante-el-nino",
+      "id": "el-peruano-emergencia-preventiva-de-kuelap-ante-el-nin"
     },
     {
       "label": "Revista Indiana (IAI) — topónimo y función de Kuélap (acceso abierto)",
-      "url": "https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993"
+      "url": "https://journals.iai.spk-berlin.de/index.php/indiana/article/download/3033/2520/6993",
+      "id": "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces"
     },
     {
       "label": "OpenStreetMap — muralla, muro del Pueblo Alto, accesos, Torreón, Tintero y casas circulares (ODbL, consulta 8 dic 2026)",
-      "url": "https://www.openstreetmap.org/#map=17/-6.4177/-77.9238"
+      "url": "https://www.openstreetmap.org/#map=17/-6.4177/-77.9238",
+      "id": "openstreetmap-muralla-muro-del-pueblo-alto-accesos-tor"
     },
     {
       "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
-      "url": "https://www.opentopodata.org/datasets/srtm/"
+      "url": "https://www.opentopodata.org/datasets/srtm/",
+      "id": "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
     }
   ],
   "disclaimer": "Preview v0.3 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la muralla, el muro del Pueblo Alto, los accesos, el Torreón, el Tintero y 19 casas siguen OpenStreetMap, con posiciones aproximadas. El desnivel del Pueblo Alto, la altura de los muros, el ancho y la pendiente de los corredores, y las demás casas son inferidos. Fuera de la muralla el relieve es el SRTM de 30 m (la cresta, el escarpe hacia el Utcubamba y la loma del norte); junto a la muralla se conserva el terreno modelado, porque el SRTM no resuelve muros ni plataforma. El número de casas es menor que el real. Los frisos son dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
@@ -223,5 +259,8 @@
     "fill": 0.42,
     "hemiIntensity": 0.26,
     "envIntensity": 0.7
-  }
+  },
+  "siteTypes": [
+    "fortified-settlement"
+  ]
 }

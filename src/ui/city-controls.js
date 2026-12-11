@@ -1,12 +1,27 @@
+import { escapeAttr, escapeHtml, safeHttpsUrl } from './escape.js';
 import { evidenceBadge } from './status.js';
 import { toast } from './feedback.js';
 
-function renderTourStop(refs, tour, tourIndex) {
+function renderTourStop(refs, tour, tourIndex, sources) {
   const stop = tour[tourIndex];
   refs.tourCount.textContent = `${String(tourIndex + 1).padStart(2, '0')} / ${String(tour.length).padStart(2, '0')}`;
   refs.tourTitle.textContent = stop.title;
   refs.tourText.textContent = stop.text;
   if (refs.tourEvidence) refs.tourEvidence.innerHTML = evidenceBadge(stop.evidence, true);
+  if (refs.tourSources) {
+    const sourceById = new Map(sources.map((source) => [source.id, source]));
+    const links = (stop.sourceIds || [])
+      .map((id) => sourceById.get(id))
+      .filter(Boolean)
+      .map((source) => {
+        const url = safeHttpsUrl(source.url);
+        return url
+          ? `<a href="${escapeAttr(url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label)}<span aria-hidden="true">↗</span></a>`
+          : '';
+      })
+      .join('');
+    refs.tourSources.innerHTML = links ? `<span class="tour-sources__label">Fuentes:</span>${links}` : '';
+  }
   refs.tourList.querySelectorAll('button').forEach((button, i) => {
     const active = i === tourIndex;
     button.classList.toggle('is-active', active);
@@ -56,7 +71,7 @@ export function bindCity(refs, city, { getViewer, audio }) {
   const updateTour = (index, fly = false) => {
     if (!tour.length) return;
     tourIndex = (index + tour.length) % tour.length;
-    renderTourStop(refs, tour, tourIndex);
+    renderTourStop(refs, tour, tourIndex, city.sources || []);
     const stop = tour[tourIndex];
     if (fly && stop.camera) getViewer()?.setCamera(stop.camera, false);
   };

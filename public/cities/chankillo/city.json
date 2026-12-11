@@ -1,0 +1,61 @@
+{
+  "id": "chankillo",
+  "name": "Chankillo",
+  "subtitle": "El observatorio del horizonte solar",
+  "culture": "Tradición Casma · Horizonte Temprano",
+  "period": "ca. 350–50 a. C.; las torres, ca. 250–200 a. C.",
+  "region": "Valle de Casma, Casma, Áncash",
+  "siteTypes": [
+    "observatory",
+    "ceremonial-center"
+  ],
+  "coordinates": {
+    "lat": -9.557,
+    "lon": -78.236
+  },
+  "elevation": "Aprox. 330 m s. n. m.",
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "summary": "Complejo arqueoastronómico y ceremonial del valle de Casma. Sus Trece Torres y dos puntos de observación forman un horizonte solar documentado; todavía no hay modelo 3D en el atlas.",
+  "sources": [
+    {
+      "id": "unesco-chankillo",
+      "label": "UNESCO — Complejo Arqueoastronómico de Chankillo (n.º 1624)",
+      "url": "https://whc.unesco.org/en/list/1624/"
+    },
+    {
+      "id": "unesco-nomination-chankillo",
+      "label": "Estado Peruano / UNESCO — expediente de nominación y levantamientos",
+      "url": "https://whc.unesco.org/document/172302"
+    },
+    {
+      "id": "unesco-chankillo-maps",
+      "label": "UNESCO — mapas del bien inscrito",
+      "url": "https://whc.unesco.org/en/list/1624/maps/"
+    },
+    {
+      "id": "ghezzi-ruggles-2007",
+      "label": "Ghezzi y Ruggles — Chankillo: A 2300-Year-Old Solar Observatory in Coastal Peru (Science, 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17332405/"
+    },
+    {
+      "id": "cyark-chankillo",
+      "label": "CyArk / World Monuments Fund — documentación 3D de Chankillo",
+      "url": "https://cyark.org/projects/chankillo"
+    },
+    {
+      "id": "cyark-data-use-policy",
+      "label": "CyArk — política de uso de datos",
+      "url": "https://cyark.org/data-use-policy"
+    },
+    {
+      "id": "mincul-chankillo-2025",
+      "label": "Ministerio de Cultura — hallazgo de una estructura orientada al sol (2025)",
+      "url": "https://www.gob.pe/institucion/chankillo/noticias/1303479-ministerio-de-cultura-historico-hallazgo-en-chankillo-redefine-los-origenes-de-la-astronomia-andina"
+    }
+  ],
+  "disclaimer": "Ficha de investigación, no reconstrucción 3D. Las cronologías del complejo y de las torres se presentan por separado porque las fuentes publican rangos distintos. La licencia, disponibilidad y alcance de cada archivo de CyArk deben verificarse antes de incorporar geometría; la política de datos puede excluir usos comerciales.",
+  "credits": "Referencias consultadas el 11 de diciembre de 2026. No se reutilizan fotografías, nubes de puntos ni mallas en esta ficha."
+}

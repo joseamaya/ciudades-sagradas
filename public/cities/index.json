@@ -24,7 +24,11 @@
       "lat": -10.8917,
       "lon": -77.5214
     },
-    "zone": "costa"
+    "zone": "costa",
+    "siteTypes": [
+      "city",
+      "ceremonial-center"
+    ]
   },
   {
     "id": "chavin",
@@ -51,7 +55,11 @@
       "lat": -9.5942,
       "lon": -77.1783
     },
-    "zone": "sierra"
+    "zone": "sierra",
+    "siteTypes": [
+      "ceremonial-center",
+      "sanctuary"
+    ]
   },
   {
     "id": "chan-chan",
@@ -78,7 +86,11 @@
       "lat": -8.11,
       "lon": -79.0746
     },
-    "zone": "costa"
+    "zone": "costa",
+    "siteTypes": [
+      "city",
+      "administrative-center"
+    ]
   },
   {
     "id": "wari",
@@ -105,7 +117,11 @@
       "lat": -13.06,
       "lon": -74.1995
     },
-    "zone": "sierra"
+    "zone": "sierra",
+    "siteTypes": [
+      "city",
+      "administrative-center"
+    ]
   },
   {
     "id": "aypate",
@@ -132,7 +148,11 @@
       "lat": -4.7084,
       "lon": -79.575
     },
-    "zone": "sierra"
+    "zone": "sierra",
+    "siteTypes": [
+      "administrative-center",
+      "ceremonial-center"
+    ]
   },
   {
     "id": "narihuala",
@@ -159,7 +179,11 @@
       "lat": -5.294477,
       "lon": -80.687059
     },
-    "zone": "costa"
+    "zone": "costa",
+    "siteTypes": [
+      "political-center",
+      "ceremonial-center"
+    ]
   },
   {
     "id": "huacas-de-moche",
@@ -186,7 +210,11 @@
       "lat": -8.132,
       "lon": -78.994
     },
-    "zone": "costa"
+    "zone": "costa",
+    "siteTypes": [
+      "urban-settlement",
+      "ceremonial-center"
+    ]
   },
   {
     "id": "pachacamac",
@@ -213,7 +241,11 @@
       "lat": -12.252,
       "lon": -76.906
     },
-    "zone": "costa"
+    "zone": "costa",
+    "siteTypes": [
+      "sanctuary",
+      "ceremonial-center"
+    ]
   },
   {
     "id": "kuelap",
@@ -240,6 +272,154 @@
       "lat": -6.4177,
       "lon": -77.9238
     },
-    "zone": "ceja-de-selva"
+    "zone": "ceja-de-selva",
+    "siteTypes": [
+      "fortified-settlement"
+    ]
+  },
+  {
+    "id": "aspero",
+    "name": "Áspero",
+    "subtitle": "El asentamiento pesquero de Supe",
+    "culture": "Civilización Caral-Supe",
+    "period": "Ca. 3000–1800 a. C.",
+    "yearsAgo": 5000,
+    "region": "Supe Puerto, Barranca, Lima",
+    "siteTypes": [
+      "urban-settlement",
+      "fishing-settlement"
+    ],
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#8faaa1",
+    "summary": "Asentamiento urbano litoral de la civilización Caral-Supe, junto a humedales, playa y desembocadura del Supe. Su arquitectura y economía pesquera permiten comparar dos modos de vida dentro de una misma red regional.",
+    "monogram": "Á",
+    "timeline": {
+      "start": -3000,
+      "end": -1800
+    },
+    "coordinates": {
+      "lat": -10.814444,
+      "lon": -77.741944
+    },
+    "zone": "costa"
+  },
+  {
+    "id": "chankillo",
+    "name": "Chankillo",
+    "subtitle": "El observatorio del horizonte solar",
+    "culture": "Tradición Casma · Horizonte Temprano",
+    "period": "ca. 350–50 a. C.; las torres, ca. 250–200 a. C.",
+    "yearsAgo": 2400,
+    "region": "Valle de Casma, Casma, Áncash",
+    "siteTypes": [
+      "observatory",
+      "ceremonial-center"
+    ],
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#d2a15c",
+    "summary": "Complejo arqueoastronómico y ceremonial del valle de Casma. Sus Trece Torres y dos puntos de observación forman un horizonte solar documentado; todavía no hay modelo 3D en el atlas.",
+    "monogram": "Ch",
+    "timeline": {
+      "start": -350,
+      "end": -50
+    },
+    "coordinates": {
+      "lat": -9.557,
+      "lon": -78.236
+    },
+    "zone": "costa"
+  },
+  {
+    "id": "el-brujo",
+    "name": "El Brujo",
+    "subtitle": "Un complejo ceremonial de larga ocupación",
+    "culture": "Moche · ocupaciones anteriores y posteriores",
+    "period": "Ocupaciones desde ca. 2500 a. C.; fase Moche, ca. 100–700 d. C.",
+    "yearsAgo": 4500,
+    "region": "Magdalena de Cao, Ascope, La Libertad",
+    "siteTypes": [
+      "ceremonial-center",
+      "funerary-complex"
+    ],
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#b95e4a",
+    "summary": "Complejo arqueológico del valle de Chicama con ocupaciones de distintas épocas. Cao Viejo conserva arquitectura y relieves Moche; allí se halló el contexto funerario de la Señora de Cao.",
+    "monogram": "EB",
+    "timeline": {
+      "start": -2500,
+      "end": 700
+    },
+    "coordinates": {
+      "lat": -7.9167,
+      "lon": -79.3056
+    },
+    "zone": "costa"
+  },
+  {
+    "id": "tucume",
+    "name": "Túcume",
+    "subtitle": "El complejo de las pirámides de Lambayeque",
+    "culture": "Lambayeque/Sicán · Chimú · Inca",
+    "period": "Ca. siglo X–1532 d. C.",
+    "yearsAgo": 1100,
+    "region": "Valle de La Leche, Lambayeque",
+    "siteTypes": [
+      "monumental-complex",
+      "urban-settlement"
+    ],
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#bd8b55",
+    "summary": "Complejo urbano y monumental de Lambayeque/Sicán organizado alrededor del Cerro La Raya o Purgatorio. Huaca Larga y Huaca Las Balsas permiten estudiar escalas y programas arquitectónicos distintos.",
+    "monogram": "T",
+    "timeline": {
+      "start": 900,
+      "end": 1532
+    },
+    "coordinates": {
+      "lat": -6.51559,
+      "lon": -79.84487
+    },
+    "zone": "costa"
+  },
+  {
+    "id": "marcahuamachuco",
+    "name": "Marcahuamachuco",
+    "subtitle": "Santuario de piedra sobre la meseta",
+    "culture": "Tradición Huamachuco",
+    "period": "Ca. 400–1200 d. C. (rango de la Lista Indicativa UNESCO)",
+    "yearsAgo": 1600,
+    "region": "Huamachuco, Sánchez Carrión, La Libertad",
+    "siteTypes": [
+      "sanctuary",
+      "monumental-complex"
+    ],
+    "availability": "research",
+    "maturity": "research",
+    "evidence": "not-applicable",
+    "qa": "not-applicable",
+    "accent": "#8f9885",
+    "summary": "Complejo monumental de la tradición Huamachuco en una meseta altoandina. Sus recintos de piedra, galerías y espacios ceremoniales ofrecen un contraste arquitectónico con los centros de adobe de la costa.",
+    "monogram": "Mh",
+    "timeline": {
+      "start": 400,
+      "end": 1200
+    },
+    "coordinates": {
+      "lat": -7.783756,
+      "lon": -78.080094
+    },
+    "zone": "sierra"
   }
 ]

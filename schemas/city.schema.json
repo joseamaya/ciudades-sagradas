@@ -5,7 +5,7 @@
   "description": "Estructura de cada ciudad. Las comprobaciones que cruzan archivos (index.json, GLB, registro de assets) viven en scripts/validate.mjs.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "subtitle", "culture", "period", "region", "availability", "maturity", "evidence", "qa", "summary", "sources"],
+  "required": ["id", "name", "subtitle", "culture", "period", "region", "siteTypes", "availability", "maturity", "evidence", "qa", "summary", "sources"],
   "properties": {
     "id": { "$ref": "#/$defs/cityId" },
     "name": { "$ref": "#/$defs/text" },
@@ -13,6 +13,12 @@
     "culture": { "$ref": "#/$defs/text" },
     "period": { "$ref": "#/$defs/text" },
     "region": { "$ref": "#/$defs/text" },
+    "siteTypes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["city", "urban-settlement", "ceremonial-center", "sanctuary", "administrative-center", "political-center", "fortified-settlement", "observatory", "funerary-complex", "monumental-complex", "fishing-settlement"] }
+    },
     "summary": { "$ref": "#/$defs/text" },
     "elevation": { "$ref": "#/$defs/text" },
     "accent": { "$ref": "#/$defs/hexColor" },
@@ -133,8 +139,9 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["label", "url"],
+        "required": ["id", "label", "url"],
         "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "label": { "$ref": "#/$defs/text" },
           "url": { "type": "string", "pattern": "^https://\\S+$" }
         }
@@ -186,11 +193,17 @@
     "stop": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["title", "text", "evidence", "camera"],
+      "required": ["title", "text", "evidence", "sourceIds", "camera"],
       "properties": {
         "title": { "$ref": "#/$defs/text" },
         "text": { "$ref": "#/$defs/text" },
-        "evidence": { "enum": ["documented", "inferred", "interpretive"] },
+        "evidence": { "enum": ["documented", "inferred", "interpretive", "mixed"] },
+        "sourceIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+        },
         "camera": {
           "type": "object",
           "additionalProperties": false,

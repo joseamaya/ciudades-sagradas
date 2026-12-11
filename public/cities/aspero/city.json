@@ -1,0 +1,46 @@
+{
+  "id": "aspero",
+  "name": "Áspero",
+  "subtitle": "El asentamiento pesquero de Supe",
+  "culture": "Civilización Caral-Supe",
+  "period": "Ca. 3000–1800 a. C.",
+  "region": "Supe Puerto, Barranca, Lima",
+  "siteTypes": [
+    "urban-settlement",
+    "fishing-settlement"
+  ],
+  "coordinates": {
+    "lat": -10.814444,
+    "lon": -77.741944
+  },
+  "elevation": "Aprox. 30–35 m s. n. m.",
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "summary": "Asentamiento urbano litoral de la civilización Caral-Supe, junto a humedales, playa y desembocadura del Supe. Su arquitectura y economía pesquera permiten comparar dos modos de vida dentro de una misma red regional.",
+  "sources": [
+    {
+      "id": "zona-caral-aspero",
+      "label": "Zona Arqueológica Caral — Áspero, ciudad pesquera",
+      "url": "https://zonacaral.gob.pe/es/ruta-caral/zona-arqueologica-aspero"
+    },
+    {
+      "id": "shady-caceda-aspero-2008",
+      "label": "Shady y Cáceda — Áspero, la Ciudad Pesquera de la Civilización Caral (2008)",
+      "url": "https://www.zonacaral.gob.pe/downloads/publicaciones/libro-aspero-ciudad-pesquera-de-la-civilizacion-caral-2008.pdf"
+    },
+    {
+      "id": "aspero-scientific-reports-2023",
+      "label": "Yseki et al. — Analysis of starch grains in Áspero (Scientific Reports, 2023)",
+      "url": "https://www.nature.com/articles/s41598-023-41015-6"
+    },
+    {
+      "id": "zona-caral-sites",
+      "label": "Zona Arqueológica Caral — sitios arqueológicos del valle de Supe",
+      "url": "https://zonacaral.gob.pe/es/sitios-arqueologicos"
+    }
+  ],
+  "disclaimer": "Ficha de investigación, no reconstrucción 3D. Áspero es un asentamiento litoral con arquitectura monumental y sectores residenciales; no reducirlo a un puerto moderno ni afirmar que abastecía directamente a Caral sin precisar la evidencia de intercambio. Las fechas y el número de edificios deben conservar el rango publicado por cada fuente.",
+  "credits": "Referencias consultadas el 11 de diciembre de 2026. No se reutilizan fotografías, planos ni materiales gráficos."
+}

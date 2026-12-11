@@ -16,6 +16,11 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Huacas de Moche | Cultura Moche · 100–850 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
 | Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.3 | Mixta | Parcial |
+| Áspero | Civilización Caral-Supe · Ca. 3000–1800 a. C. | `research` | `research` | Ficha documental | No aplica |
+| Chankillo | Tradición Casma · Horizonte Temprano · ca. 350–50 a. C.; las torres, ca. 250–200 a. C. | `research` | `research` | Ficha documental | No aplica |
+| El Brujo | Moche · ocupaciones anteriores y posteriores · Ocupaciones desde ca. 2500 a. C.; fase Moche, ca. 100–700 d. C. | `research` | `research` | Ficha documental | No aplica |
+| Túcume | Lambayeque/Sicán · Chimú · Inca · Ca. siglo X–1532 d. C. | `research` | `research` | Ficha documental | No aplica |
+| Marcahuamachuco | Tradición Huamachuco · Ca. 400–1200 d. C. (rango de la Lista Indicativa UNESCO) | `research` | `research` | Ficha documental | No aplica |
 <!-- metrics:readme-status:end -->
 
 Las tablas de estado y métricas se generan con `npm run docs:metrics`; no editar a mano.
@@ -24,7 +29,7 @@ La matriz completa de QA, el protocolo y el registro de resultados están en [`d
 
 ## Qué es
 
-Un proyecto independiente, pensado para museos, aulas y público general. No es un videojuego ni un visor técnico. Cada ciudad publicada incluye:
+Un proyecto independiente, pensado para museos, aulas y público general. No es un videojuego ni un visor técnico. Los sitios con modelo publicado incluyen:
 
 - Una reconstrucción 3D navegable con LOD por capacidad de dispositivo y fallback entre modelos.
 - Un recorrido guiado en español, con el nivel de evidencia de cada parada.
@@ -33,13 +38,15 @@ Un proyecto independiente, pensado para museos, aulas y público general. No es 
 - Ficha con cronología, arquitectura, materiales y fuentes.
 - Aviso explícito: reconstrucción artística, no fotografía histórica.
 
+Las entradas en estado `research` son fichas documentales sin modelo 3D. Su inclusión en el atlas no significa que exista una reconstrucción ni que se haya aprobado producirla.
+
 ## Estado, madurez y evidencia
 
 El atlas separa cuatro conceptos que antes se mezclaban en `status` y `stage`:
 
 - **Disponibilidad** (`availability`): `available` si hay modelo navegable; `research` si solo hay ficha documental.
 - **Madurez** (`maturity`): `research`, `blockout`, `preview` o `released`. `version` indica la entrega publicada.
-- **Evidencia** (`evidence`): `documented`, `mixed`, `interpretive` o `not-applicable`. Cada parada añade `documented`, `inferred` o `interpretive`.
+- **Evidencia** (`evidence`): `documented`, `mixed`, `interpretive` o `not-applicable`. Cada parada distingue `documented`, `inferred`, `interpretive` o `mixed` cuando combina niveles.
 - **QA** (`qa`): `passed`, `partial`, `pending`, `waived` o `not-applicable`.
 
 Una ciudad `available` no es automáticamente una ciudad terminada. El estándar obligatorio está en [`docs/estandares/ciudad.md`](./docs/estandares/ciudad.md) y la auditoría en [`docs/estandares/auditoria-ciudades.md`](./docs/estandares/auditoria-ciudades.md).

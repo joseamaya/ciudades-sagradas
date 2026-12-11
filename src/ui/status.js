@@ -39,13 +39,33 @@ const STOP_EVIDENCE_LABELS = {
   documented: 'Documentado',
   inferred: 'Inferido',
   interpretive: 'Interpretativo',
+  mixed: 'Mixto',
 };
 
 const STOP_EVIDENCE_HINTS = {
   documented: 'La parada se apoya en evidencia publicada.',
   inferred: 'La parada deriva de evidencia parcial; los vacíos no se presentan como hechos.',
   interpretive: 'La parada es una propuesta visual para comprender el conjunto.',
+  mixed: 'Combina geometría documentada con detalles inferidos o interpretativos; consulta el texto y sus fuentes.',
 };
+
+export const SITE_TYPE_LABELS = {
+  city: 'Ciudad',
+  'urban-settlement': 'Asentamiento urbano',
+  'ceremonial-center': 'Centro ceremonial',
+  sanctuary: 'Santuario',
+  'administrative-center': 'Centro administrativo',
+  'political-center': 'Centro político',
+  'fortified-settlement': 'Asentamiento amurallado',
+  observatory: 'Observatorio',
+  'funerary-complex': 'Complejo funerario',
+  'monumental-complex': 'Complejo monumental',
+  'fishing-settlement': 'Asentamiento pesquero',
+};
+
+export function siteTypeLabels(siteTypes = []) {
+  return siteTypes.map((type) => SITE_TYPE_LABELS[type] || type);
+}
 
 export function maturityLabel(city) {
   const label = MATURITY_LABELS[city.maturity] || 'Estado';

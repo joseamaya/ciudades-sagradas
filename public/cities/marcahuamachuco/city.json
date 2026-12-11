@@ -1,0 +1,51 @@
+{
+  "id": "marcahuamachuco",
+  "name": "Marcahuamachuco",
+  "subtitle": "Santuario de piedra sobre la meseta",
+  "culture": "Tradición Huamachuco",
+  "period": "Ca. 400–1200 d. C. (rango de la Lista Indicativa UNESCO)",
+  "region": "Huamachuco, Sánchez Carrión, La Libertad",
+  "siteTypes": [
+    "sanctuary",
+    "monumental-complex"
+  ],
+  "coordinates": {
+    "lat": -7.783756,
+    "lon": -78.080094
+  },
+  "elevation": "Aprox. 3600 m s. n. m.",
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "summary": "Complejo monumental de la tradición Huamachuco en una meseta altoandina. Sus recintos de piedra, galerías y espacios ceremoniales ofrecen un contraste arquitectónico con los centros de adobe de la costa.",
+  "sources": [
+    {
+      "id": "unesco-tentative-marcahuamachuco",
+      "label": "UNESCO — Complejo Arqueológico Marcahuamachuco, Lista Indicativa",
+      "url": "https://whc.unesco.org/en/tentativelists/6409/"
+    },
+    {
+      "id": "mincul-marcahuamachuco",
+      "label": "Ministerio de Cultura — Complejo Arqueológico Marcahuamachuco",
+      "url": "https://patrimoniomundial.cultura.pe/listaindicativa/complejo-arqueol%C3%B3gico-marcahuamachuco"
+    },
+    {
+      "id": "mincul-delimitacion-marcahuamachuco",
+      "label": "Ministerio de Cultura — ficha técnica de delimitación y plano de referencia",
+      "url": "https://consultaprevia.cultura.gob.pe/sites/default/files/procesos/archivos/Expediente%20T%C3%A9cnico%20de%20delimitaci%C3%B3n%20BIP%20Marcahuamachuco.pdf"
+    },
+    {
+      "id": "mincetur-marcahuamachuco",
+      "label": "Mincetur — Complejo Arqueológico Marcahuamachuco (ficha 128)",
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=128"
+    },
+    {
+      "id": "topic-huamachuco-monumental-architecture",
+      "label": "Topic y Topic — A Sequence of Monumental Architecture from Huamachuco",
+      "url": "https://www.academia.edu/24779847/A_Sequence_of_Monumental_Architecture_from_Huamachuco"
+    }
+  ],
+  "disclaimer": "Ficha de investigación, no reconstrucción 3D. El expediente UNESCO es una Lista Indicativa, no una inscripción en la Lista del Patrimonio Mundial. La escala total (aprox. 260 ha) exige acotar un sector; las alturas reconstruidas de galerías y niveles superiores deben señalarse como inferidas cuando no estén conservadas.",
+  "credits": "Referencias consultadas el 11 de diciembre de 2026. No se reutilizan fotografías, planos ni materiales gráficos."
+}

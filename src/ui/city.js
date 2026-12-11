@@ -1,9 +1,10 @@
 import { escapeAttr, escapeHtml, safeAccent, safeHttpsUrl } from './escape.js';
-import { evidenceBadge, statusBadges } from './status.js';
+import { evidenceBadge, siteTypeLabels, statusBadges } from './status.js';
 
 function facts(city) {
   const rows = [
     ['Cultura', city.culture],
+    ['Tipología', siteTypeLabels(city.siteTypes).join(' · ')],
     ['Período', city.period],
     ['Región', city.region],
     ['Altitud', city.elevation],
@@ -28,11 +29,27 @@ function sources(city) {
     .join('');
 }
 
+function stopSources(city, stop) {
+  const sourceById = new Map((city.sources || []).map((source) => [source.id, source]));
+  const links = (stop.sourceIds || [])
+    .map((id) => sourceById.get(id))
+    .filter(Boolean)
+    .map((source) => {
+      const url = safeHttpsUrl(source.url);
+      if (!url) return '';
+      return `<a href="${escapeAttr(url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label)}<span aria-hidden="true">↗</span></a>`;
+    })
+    .filter(Boolean)
+    .join('');
+  return links ? `<span class="tour-sources__label">Fuentes:</span>${links}` : '';
+}
+
 export function renderCity(root, city) {
   const isAvailable = city.availability === 'available';
   const tour = city.tour || [];
   const layers = city.layers || [];
   const accent = escapeAttr(safeAccent(city.accent));
+  const activeStop = tour[0];
 
   if (!isAvailable) {
     root.innerHTML = `
@@ -134,6 +151,7 @@ export function renderCity(root, city) {
               ${evidenceBadge('documented', true)}
               ${evidenceBadge('inferred', true)}
               ${evidenceBadge('interpretive', true)}
+              ${evidenceBadge('mixed', true)}
             </div>
           </section>
 
@@ -181,6 +199,7 @@ export function renderCity(root, city) {
             <span id="tour-evidence">${evidenceBadge(tour[0]?.evidence, true)}</span>
           </div>
           <p id="tour-text">${escapeHtml(tour[0]?.text || city.summary)}</p>
+          <nav class="tour-sources" id="tour-sources" aria-label="Fuentes de esta parada">${activeStop ? stopSources(city, activeStop) : ''}</nav>
         </div>
         <button id="tour-next" class="tour-arrow" type="button" aria-label="Parada siguiente">→</button>
       </div>
@@ -202,6 +221,7 @@ export function renderCity(root, city) {
     tourTitle: root.querySelector('#tour-title'),
     tourText: root.querySelector('#tour-text'),
     tourEvidence: root.querySelector('#tour-evidence'),
+    tourSources: root.querySelector('#tour-sources'),
     tourList: root.querySelector('#tour-list'),
     timeButtons: [...root.querySelectorAll('[data-time]')],
     layerInputs: [...root.querySelectorAll('[data-layer]')],

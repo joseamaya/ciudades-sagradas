@@ -1,0 +1,61 @@
+{
+  "id": "el-brujo",
+  "name": "El Brujo",
+  "subtitle": "Un complejo ceremonial de larga ocupación",
+  "culture": "Moche · ocupaciones anteriores y posteriores",
+  "period": "Ocupaciones desde ca. 2500 a. C.; fase Moche, ca. 100–700 d. C.",
+  "region": "Magdalena de Cao, Ascope, La Libertad",
+  "siteTypes": [
+    "ceremonial-center",
+    "funerary-complex"
+  ],
+  "coordinates": {
+    "lat": -7.9167,
+    "lon": -79.3056
+  },
+  "elevation": "Aprox. 28 m s. n. m.",
+  "availability": "research",
+  "maturity": "research",
+  "evidence": "not-applicable",
+  "qa": "not-applicable",
+  "summary": "Complejo arqueológico del valle de Chicama con ocupaciones de distintas épocas. Cao Viejo conserva arquitectura y relieves Moche; allí se halló el contexto funerario de la Señora de Cao.",
+  "sources": [
+    {
+      "id": "el-brujo-oficial",
+      "label": "Complejo Arqueológico El Brujo — sitio oficial",
+      "url": "https://elbrujo.pe/"
+    },
+    {
+      "id": "mincetur-el-brujo",
+      "label": "Mincetur — Complejo Arqueológico El Brujo (ficha 109)",
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=109"
+    },
+    {
+      "id": "cyark-cao-viejo",
+      "label": "CyArk — Huaca Cao Viejo",
+      "url": "https://cyark.org/projects/huaca-cao-viejo"
+    },
+    {
+      "id": "oh3d-paredones",
+      "label": "Open Heritage 3D — Sector Paredones (dataset dmyn-c471)",
+      "url": "https://openheritage3d.org/project.php?id=dmyn-c471"
+    },
+    {
+      "id": "oh3d-mausoleum",
+      "label": "Open Heritage 3D — recinto funerario de la Señora de Cao (dataset 4vtk-ee68)",
+      "url": "https://openheritage3d.org/project.php?id=4vtk-ee68"
+    },
+    {
+      "id": "oh3d-plaza-cao-viejo",
+      "label": "Open Heritage 3D — plaza ceremonial de Cao Viejo (dataset 3bev-wa81)",
+      "url": "https://openheritage3d.org/project.php?id=3bev-wa81"
+    },
+    {
+      "id": "fundacion-wiese-documentacion-3d",
+      "label": "Fundación Wiese — documentación 3D del patrimonio de El Brujo",
+      "url": "https://elbrujo.pe/blog/documentacion-3d-patrimonio-cultural-el-brujo-peru"
+    }
+  ],
+  "disclaimer": "Ficha de investigación, no reconstrucción 3D. El complejo reúne ocupaciones de varias épocas; no deben fundirse en una sola escena. Los datasets abiertos citados cubren sectores concretos, no todo el sitio, y sus licencias incluyen restricciones no comerciales. La Señora de Cao debe explicarse desde el contexto funerario excavado, sin inventar su apariencia o el espacio original de exhibición.",
+  "credits": "Referencias consultadas el 11 de diciembre de 2026. La coordenada del catálogo es aproximada. No se reutilizan fotografías, nubes de puntos ni mallas en esta ficha."
+}

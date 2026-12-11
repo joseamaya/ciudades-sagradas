@@ -7,7 +7,7 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "name", "subtitle", "culture", "period", "yearsAgo", "region", "availability", "maturity", "evidence", "qa", "summary", "timeline", "coordinates", "zone"],
+    "required": ["id", "name", "subtitle", "culture", "period", "yearsAgo", "region", "siteTypes", "availability", "maturity", "evidence", "qa", "summary", "timeline", "coordinates", "zone"],
     "properties": {
       "id": { "$ref": "city.schema.json#/$defs/cityId" },
       "name": { "$ref": "city.schema.json#/$defs/text" },
@@ -16,6 +16,7 @@
       "period": { "$ref": "city.schema.json#/$defs/text" },
       "yearsAgo": { "type": "integer", "exclusiveMinimum": 0 },
       "region": { "$ref": "city.schema.json#/$defs/text" },
+      "siteTypes": { "$ref": "city.schema.json#/properties/siteTypes" },
       "availability": { "$ref": "city.schema.json#/$defs/availability" },
       "maturity": { "$ref": "city.schema.json#/$defs/maturity" },
       "version": { "$ref": "city.schema.json#/$defs/text" },

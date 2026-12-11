@@ -277,6 +277,30 @@ dt {
   border-top: 1px solid var(--line);
 }
 
+.atlas-filters__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.atlas-filters__type {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+
+.atlas-filters__type select {
+  min-height: 32px;
+  padding: 0 28px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #102124;
+  color: var(--sand-2);
+  font: 600 0.74rem/1 var(--sans);
+}
+
 .atlas-filters button {
   min-height: 32px;
   padding: 0 14px;
@@ -454,6 +478,12 @@ dt {
   font-family: var(--display);
   font-style: italic;
   font-size: 0.95rem;
+}
+
+.city-card__type {
+  color: var(--muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
 }
 
 .city-card__period {
@@ -1132,6 +1162,32 @@ dt {
   color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.4;
+}
+
+.tour-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  max-height: 2.4em;
+  overflow: auto;
+  margin-top: 4px;
+  font-size: 0.68rem;
+  line-height: 1.2;
+}
+
+.tour-sources a {
+  color: var(--gold-2);
+  text-decoration: underline;
+  text-decoration-color: rgba(242, 200, 120, 0.35);
+}
+
+.tour-sources__label {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.tour-sources a span {
+  margin-left: 3px;
 }
 
 .city-error {

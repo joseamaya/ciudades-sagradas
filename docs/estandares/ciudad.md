@@ -1,6 +1,6 @@
 # Estándar de ciudad publicada
 
-Versión: **1.2**, 5 de noviembre de 2026.
+Versión: **1.3**, 11 de diciembre de 2026.
 Ámbito: **todas las ciudades del atlas**, desde su publicación como `available` y durante cualquier preview público.
 Referencia visual: **Chavín de Huántar high-poly v0.7**. Referencia técnica y de cierre: **Caral Remaster v2**.
 
@@ -23,7 +23,7 @@ Cada entrada de `public/cities/index.json` y cada `city.json` usa cuatro ejes in
 
 Una ciudad `available` no equivale a ciudad terminada. `preview` puede publicarse con QA pendiente documentada; `released` exige contenido y QA cerrados, o una excepción P2 explícita.
 
-Cada parada del recorrido declara `evidence`: `documented`, `inferred` o `interpretive`. La UI debe mostrar esa distinción sin convertir la ficha en un ensayo.
+Cada parada del recorrido declara `evidence`: `documented`, `inferred`, `interpretive` o `mixed`. `mixed` indica que la forma principal tiene respaldo publicado, pero incluye detalles representados que son inferidos o interpretativos. La UI debe mostrar esa distinción sin convertir la ficha en un ensayo.
 
 ## 3. Gate visual
 
@@ -75,8 +75,10 @@ Los FPS de SwiftShader no certifican hardware real; sirven para regresiones.
 Cada ciudad debe tener:
 
 - `docs/fuentes/<id>.md` con ficha, cronología, arquitectura, evidencia y fuentes.
+- Una o más `siteTypes` explícitas (p. ej. ciudad, centro ceremonial, observatorio o complejo funerario); no llamar “ciudad” a todos los sitios por defecto.
 - `docs/remaster/<id>/cobertura.md` con elemento → evidencia → nivel de detalle → estado.
 - Etiquetas explícitas: **documentado**, **inferido** o **interpretativo**, tanto en datos como en UI.
+- Cada parada enlaza mediante `sourceIds` a fuentes concretas de `city.sources`; las referencias globales sin vínculo a las afirmaciones no bastan.
 - Política de licencias: imágenes oficiales citadas, no copiadas; assets de terceros con autor, licencia y atribución.
 - Registro en `docs/fuentes/registro-assets.csv` para todo GLB, render o asset de terceros.
 - Aviso visible de reconstrucción artística y, si aplica, restricción de uso comercial.

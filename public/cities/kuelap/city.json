@@ -12,11 +12,11 @@
   "elevation": "c. 3000 m s. n. m.",
   "availability": "available",
   "maturity": "preview",
-  "version": "v0.3",
+  "version": "v0.4",
   "evidence": "mixed",
   "qa": "partial",
   "accent": "#7d8f6a",
-  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Este preview v0.3 sigue el contorno de la muralla, el muro del Pueblo Alto y los accesos según OpenStreetMap, sobre el relieve SRTM de la cresta: una plataforma amurallada de unos 584 m de largo y hasta 20 m de alto, con tres accesos en embudo, el Pueblo Bajo con casas circulares y frisos de rombos y zigzag, el Pueblo Alto con el Torreón al norte y el Tintero al sur.",
+  "summary": "Kuélap es un gran asentamiento chachapoya construido sobre una cresta caliza del valle del Utcubamba, en Amazonas. Este preview v0.4 sigue el contorno de la muralla, el muro del Pueblo Alto y los accesos según OpenStreetMap, sobre el relieve SRTM de la cresta, y añade los edificios mayores del plano oficial del circuito cultural: el Castillo con su altar, la Kallanca, la Plataforma Circular junto al Templo Mayor, cinco estructuras con frisos y la estructura más grande, además de 300 casas circulares de 7 a 12 m de diámetro.",
   "model": "cities/kuelap/model_lod0.glb",
   "lod": {
     "default": "auto",
@@ -40,15 +40,15 @@
   "camera": {
     "position": [
       9.9,
-      2.7,
+      2.85,
       9.9
     ],
     "target": [
       0,
-      -0.24,
-      1.2
+      -0.18,
+      0.3
     ],
-    "fov": 37,
+    "fov": 37.3,
     "far": 260
   },
   "tour": [
@@ -67,7 +67,7 @@
           -0.3,
           0
         ],
-        "fov": 37
+        "fov": 37.3
       },
       "sourceIds": [
         "openstreetmap-muralla-muro-del-pueblo-alto-accesos-tor",
@@ -87,10 +87,10 @@
         ],
         "target": [
           1.95,
-          -0.3,
-          4.34
+          -0.297,
+          4.341
         ],
-        "fov": 37
+        "fov": 37.3
       },
       "sourceIds": [
         "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces",
@@ -100,92 +100,98 @@
     },
     {
       "title": "Pueblo Bajo y casas circulares",
-      "text": "Dentro de la muralla hay unas 420 estructuras circulares; otras cuentas dan más de 400 o de 550. La escena muestra unas 210 como muros bajos: 19 en las posiciones de OpenStreetMap, casi todas al sur, y el resto inferidas. La casa con techo cónico es una hipótesis basada en las réplicas del sitio: los techos originales no se conservan.",
+      "text": "MinCetur registra más de 550 estructuras, casi todas circulares; otras fuentes dan unas 420 o más de 400. Las casas documentadas miden 7 a 12 m de diámetro, con muros de hasta 4 m y basamentos de hasta 2 m. La escena muestra 300 como muros bajos: 19 en las posiciones de OpenStreetMap, casi todas al sur, y el resto inferidas. La casa con techo cónico es una hipótesis basada en las réplicas del sitio: los techos originales no se conservan.",
       "evidence": "mixed",
       "camera": {
         "position": [
-          0.33,
+          0.331,
           0.66,
-          6
+          6.0
         ],
         "target": [
-          -0.02,
+          -0.019,
           0.24,
-          3
+          3.0
         ],
-        "fov": 31
+        "fov": 31.4
       },
       "sourceIds": [
+        "mincetur-ficha-de-inventario-turistico-kuelap-754",
         "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces",
-        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
-        "ddc-amazonas-protocolo-de-uso-social-de-kuelap"
+        "openstreetmap-muralla-muro-del-pueblo-alto-accesos-tor",
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi"
       ]
     },
     {
       "title": "Frisos de rombos y zigzag",
-      "text": "Algunas casas llevan frisos de piedra en relieve con rombos y zigzag, un rasgo propio de la arquitectura chachapoya. Los motivos son documentados; su dibujo, el número de casas decoradas y su altura en el muro son propios de la escena.",
-      "evidence": "interpretive",
-      "camera": {
-        "position": [
-          0.67,
-          0.31,
-          1.68
-        ],
-        "target": [
-          0.43,
-          0.29,
-          1.24
-        ],
-        "fov": 33
-      },
-      "sourceIds": [
-        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
-        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces"
-      ]
-    },
-    {
-      "title": "Pueblo Alto y Torreón",
-      "text": "Al norte, el Pueblo Alto queda sobre un nivel más alto, separado del resto por un muro propio de unos 11,5 m. En el extremo norte se alza el Torreón, de unos 7 m de alto. Ambos son documentados; el trazado del muro y la posición del Torreón siguen OpenStreetMap, y el desnivel y la escalinata de la escena son inferidos. La función defensiva del Torreón es interpretativa.",
+      "text": "El plano del circuito cultural numera cinco estructuras con frisos (3 a 7) y MinCetur registra cinco edificios decorados; Lerche (1996) cuenta seis. Los motivos de rombos y zigzag son documentados; en la escena solo estas estructuras llevan friso, y el dibujo, la altura de la banda y su reparto son propios.",
       "evidence": "mixed",
       "camera": {
         "position": [
-          0.57,
-          1.29,
+          0.411,
+          0.87,
+          -1.497
+        ],
+        "target": [
+          0.951,
+          0.588,
+          -2.037
+        ],
+        "fov": 39.8
+      },
+      "sourceIds": [
+        "ministerio-de-cultura-plano-del-circuito-cultural-de-la-llaq",
+        "mincetur-ficha-de-inventario-turistico-kuelap-754",
+        "ponce-sdsu-descripcion-de-kuelap-segun-lerche"
+      ]
+    },
+    {
+      "title": "Pueblo Alto, Castillo y Torreón",
+      "text": "El Pueblo Alto se alza sobre un muro propio de 11,5 m, con tres sectores y dos accesos: uno al norte y centro y otro solo al sur. Dentro están el Castillo, de planta rectangular y 27 × 9 m con un altar de tres plataformas delante, la Kallanca, el mayor edificio inca del sitio, y al norte el Torreón, de unos 7 m. La existencia y las medidas son documentadas; la posición sigue el plano del circuito cultural, que es esquemático, y la orientación es inferida. La función defensiva del Torreón es interpretativa.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -0.15,
+          1.26,
           -1.8
         ],
         "target": [
-          1.02,
-          0.57,
-          -6.78
+          0.24,
+          0.51,
+          -6.0
         ],
-        "fov": 33
+        "fov": 37.3
       },
       "sourceIds": [
-        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces",
-        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
-        "ministerio-de-cultura-programa-de-investigacion-arqueo"
+        "ministerio-de-cultura-plano-del-circuito-cultural-de-la-llaq",
+        "wikipedia-es-kuelap",
+        "ponce-sdsu-descripcion-de-kuelap-segun-lerche",
+        "bradley-2015-reconsiderando-la-fortaleza-kuelap",
+        "mincetur-ficha-de-inventario-turistico-kuelap-754"
       ]
     },
     {
-      "title": "El Tintero",
-      "text": "Al sur está el Tintero, también llamado Templo Mayor: un cono truncado invertido de unos 5,5 m de alto y unos 13,5 m de diámetro superior. La forma y las medidas son documentadas; su uso ceremonial es interpretativo.",
+      "title": "Templo Mayor y Plataforma Circular",
+      "text": "Al sur, el Tintero o Templo Mayor es un cono truncado invertido de unos 5,5 m de alto y 13,5 m de diámetro superior. A su lado, sobre la muralla sur, la Plataforma Circular mide 23 m de diámetro y 1,80 m de alto, con ocho edificios circulares y un osario central, y queda a unos 11 m del Templo Mayor. Las medidas son documentadas; la posición viene del plano esquemático y la planta de las casas de la plataforma es inferida. El uso ceremonial de ambos es interpretativo.",
       "evidence": "mixed",
       "camera": {
         "position": [
-          -0.07,
-          0.53,
-          6.68
+          -0.06,
+          0.714,
+          9.06
         ],
         "target": [
-          -0.73,
-          0.32,
-          7.28
+          -0.7875,
+          0.354,
+          7.4853
         ],
-        "fov": 30
+        "fov": 35.1
       },
       "sourceIds": [
-        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi",
-        "revista-indiana-iai-toponimo-y-funcion-de-kuelap-acces"
+        "ministerio-de-cultura-plano-del-circuito-cultural-de-la-llaq",
+        "narvaez-2013-los-chachapoyas-fondo-editorial-bcp",
+        "andina-kuelap-joya-turistica-de-la-region-amazonas",
+        "ministerio-de-cultura-ddc-amazonas-complejo-arqueologi"
       ]
     }
   ],
@@ -251,10 +257,45 @@
       "label": "SRTM GL1 30 m (NASA/USGS, dominio público), vía OpenTopoData",
       "url": "https://www.opentopodata.org/datasets/srtm/",
       "id": "srtm-gl1-30-m-nasa-usgs-dominio-publico-via-opentopoda"
+    },
+    {
+      "label": "Ministerio de Cultura — plano del circuito cultural de la llaqta de Kuélap",
+      "url": "https://kuelap.cultura.pe/data/documentos/circuitoculturalllaqta.pdf",
+      "id": "ministerio-de-cultura-plano-del-circuito-cultural-de-la-llaq"
+    },
+    {
+      "label": "MinCetur — ficha de inventario turístico de Kuélap (754)",
+      "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=754",
+      "id": "mincetur-ficha-de-inventario-turistico-kuelap-754"
+    },
+    {
+      "label": "Ponce (SDSU) — descripción de Kuélap, según Lerche 1996",
+      "url": "https://ponce.sdsu.edu/cuelap_description.html",
+      "id": "ponce-sdsu-descripcion-de-kuelap-segun-lerche"
+    },
+    {
+      "label": "Bradley (2015) — Reconsidering the Notion of Fortaleza Kuelap",
+      "url": "https://scholarworks.utrgv.edu/cgi/viewcontent.cgi?article=1023&context=art_fac",
+      "id": "bradley-2015-reconsiderando-la-fortaleza-kuelap"
+    },
+    {
+      "label": "Narváez (2013) — Los Chachapoyas, Fondo Editorial BCP",
+      "url": "https://www.fondoeditorialbcp.com/assets/pdf/Los-Chachapoyas.pdf",
+      "id": "narvaez-2013-los-chachapoyas-fondo-editorial-bcp"
+    },
+    {
+      "label": "Andina — Kuélap, joya turística de la región Amazonas",
+      "url": "https://andina.pe/ingles/noticia-kuelap-conoce-joya-turistica-de-region-amazonas-hoy-abre-sus-puertas-al-turismo-821234.aspx",
+      "id": "andina-kuelap-joya-turistica-de-la-region-amazonas"
+    },
+    {
+      "label": "Wikipedia (es) — Kuélap",
+      "url": "https://es.wikipedia.org/wiki/Ku%C3%A9lap",
+      "id": "wikipedia-es-kuelap"
     }
   ],
-  "disclaimer": "Preview v0.3 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la muralla, el muro del Pueblo Alto, los accesos, el Torreón, el Tintero y 19 casas siguen OpenStreetMap, con posiciones aproximadas. El desnivel del Pueblo Alto, la altura de los muros, el ancho y la pendiente de los corredores, y las demás casas son inferidos. Fuera de la muralla el relieve es el SRTM de 30 m (la cresta, el escarpe hacia el Utcubamba y la loma del norte); junto a la muralla se conserva el terreno modelado, porque el SRTM no resuelve muros ni plataforma. El número de casas es menor que el real. Los frisos son dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
-  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura y DDC Amazonas, El Peruano, revista Indiana (IAI) y Andina. Contorno y posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM (NASA/USGS, dominio público). Sin imágenes oficiales ni texturas de IA.",
+  "disclaimer": "Preview v0.4 de la plataforma amurallada; no representa las ~136 ha del complejo. Reconstrucción artística, no un levantamiento. El contorno de la muralla, el muro del Pueblo Alto, los accesos, el Torreón, el Tintero y 19 casas siguen OpenStreetMap, con posiciones aproximadas. La posición de los edificios mayores se lee del plano del circuito cultural del Ministerio de Cultura, que es esquemático y no trae escala: se usó para el orden y la vecindad, no como planimetría métrica, con una incertidumbre de ±10–20 m. El desnivel del Pueblo Alto, la altura de los muros, el ancho y la pendiente de los corredores, la orientación del Castillo y de la Kallanca, y la planta de la Plataforma Circular son inferidos. Fuera de la muralla el relieve es el SRTM de 30 m; junto a la muralla se conserva el terreno modelado, porque el SRTM no resuelve muros ni plataforma. Se muestran cinco estructuras con frisos (el plano numera cinco; Lerche cuenta seis), con dibujo propio. El techo cónico es una hipótesis basada en las réplicas del sitio. Se muestra la muralla completa, sin el colapso del muro sur de 2022 ni los trabajos de recuperación. Sin imágenes oficiales ni texturas de IA.",
+  "credits": "Geometría, materiales procedurales y renders propios. Fuentes: Ministerio de Cultura y DDC Amazonas, MinCetur, El Peruano, revista Indiana (IAI), Andina, Ponce (SDSU), Bradley y Narváez (Fondo Editorial BCP). Contorno y posiciones aproximadas: © colaboradores de OpenStreetMap (ODbL). Relieve: SRTM (NASA/USGS, dominio público). Sin imágenes oficiales ni texturas de IA.",
   "lighting": {
     "fill": 0.42,
     "hemiIntensity": 0.26,

@@ -1,5 +1,7 @@
 # Narihualá — planta interpretativa v0.2
 
+> Registro histórico de la v0.2. La v0.3 retira las escalinatas esquemáticas y omite las rampas documentadas porque no hay una planimetría pública que establezca su trazado.
+
 Fecha: 29 de octubre de 2026.
 Estado: **preview interpretativo; no es un plano arqueológico ni un cierre de cotas**.
 Modelo: `narihuala_highpoly_v0.2.blend`.

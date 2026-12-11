@@ -5,7 +5,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 - [Caral](./caral/README.md): remaster v2 desplegado y contenido cerrado como ciudad representativa; LOD0/LOD1 con Draco y fallback v1. Es la plantilla técnica del proyecto. Incidencia Android P2 documentada.
 - [Chavín de Huántar](./chavin/README.md): preview web v0.4 con pase v0.8; planta ajustada a PE-330 y OpenStreetMap, relieve SRTM, ríos de OSM, Lanzón derivado del escaneo CyArk (CC BY-NC-SA 4.0) y Portada con fustes acanalados. Dintel y escalera cerrados en `chavin/decisiones.md`; QA móvil/1080p pendiente y kiosco comercial bloqueado por la licencia del Lanzón.
 - [Aypate](./aypate/README.md): preview web v0.5 con high-poly navegable y entorno con relieve SRTM; núcleo inca, Qhapaq Ñan y bosque de neblina, con layout macro y escala contrastados con el plano de 2013. Cotas de conjunto cerradas en `aypate/cotas.md`; cotas finas cerradas como no alcanzables con fuente pública. QA móvil/1080p pendiente.
-- [Narihualá](./narihuala/README.md): preview web v0.2 interpretativo; montículo este y capilla desde SIGRID 2018; montículo oeste, plaza y accesos inferidos; rampas documentadas no modeladas. Capilla en capa `later`; plano de sectores y QA móvil/1080p pendientes.
+- [Narihualá](./narihuala/README.md): preview web v0.3 interpretativo; montículo este y capilla desde SIGRID 2018; montículo oeste, plaza y accesos inferidos. Se retiraron las escalinatas esquemáticas de v0.2; las rampas documentadas se omiten hasta contar con planimetría que las ubique. Plano de sectores y QA móvil/1080p pendientes.
 - [Chan Chan](./chan-chan/README.md): preview web v0.3 de Nik An sobre su contorno de OpenStreetMap, con huachaque, sector sur y contornos de las ciudadelas vecinas; LOD0/LOD1, seis paradas, cuatro capas y QA desktop headless. QA de hardware real pendiente.
 - [Wari](./wari/README.md): preview web v0.3 del núcleo monumental sobre relieve SRTM y posiciones de OpenStreetMap; LOD0/LOD1, seis paradas, cuatro capas y QA desktop headless. No representa las 2.000 ha; QA de hardware real pendiente.
 
@@ -17,7 +17,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Chan Chan | `available` | `preview` · v0.4 | Mixta | `partial` | 189.036 / 2.258.636 B | 66.117 / 863.548 B | 13 / 11 |
 | Wari | `available` | `preview` · v0.3 | Mixta | `partial` | 153.516 / 1.754.036 B | 56.474 / 1.070.008 B | 17 / 13 |
 | Aypate | `available` | `preview` · v0.5 | Mixta | `partial` | 219.160 / 2.114.528 B | 33.342 / 394.772 B | 17 / 15 |
-| Narihualá | `available` | `preview` · v0.2 | Interpretativa | `partial` | 162.432 / 1.599.008 B | 29.682 / 441.800 B | 14 / 13 |
+| Narihualá | `available` | `preview` · v0.3 | Interpretativa | `partial` | 117.420 / 1.352.368 B | 25.347 / 405.668 B | 14 / 13 |
 | Huacas de Moche | `available` | `preview` · v0.3 | Mixta | `partial` | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 18 / 15 |
 | Pachacamac | `available` | `preview` · v0.3 | Mixta | `partial` | 188.106 / 2.939.220 B | 56.651 / 1.189.852 B | 23 / 21 |
 | Kuélap | `available` | `preview` · v0.3 | Mixta | `partial` | 188.658 / 1.458.248 B | 70.169 / 788.596 B | 13 / 12 |

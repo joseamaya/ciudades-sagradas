@@ -1,13 +1,13 @@
-"""Genera el blockout interpretativo v0.2 de Narihualá.
+"""Genera el blockout interpretativo v0.3 de Narihualá.
 
 Uso:
   blender --background --python scripts/narihuala/build_narihuala_blockout.py
 
 El montículo este y la capilla se apoyan en la lectura libre de SIGRID 2018
-(ortofoto 3,8 cm y DTM 0,19 m). El montículo oeste, la plaza de 60 x 40 m y
-las rampas son inferencias explícitas a partir de RVM 2023, Mincetur 364 y
-Fernández Villegas 1990. No se copia la ortofoto ni se presenta esto como un
-levantamiento arqueológico.
+(ortofoto 3,8 cm y DTM 0,19 m). La plaza de 60 x 40 m y la existencia de rampas
+están documentadas; como no hay una planta pública que fije su ubicación, trazado
+o cotas, no se dibujan. El montículo oeste y los recintos también son inferidos.
+No se copia la ortofoto ni se presenta esto como un levantamiento arqueológico.
 """
 
 import json
@@ -24,8 +24,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(ROOT, "scripts", "aypate"))
 import build_aypate_blockout as base  # noqa: E402
 
-OUT_BLEND = os.path.join(ROOT, "blender", "narihuala", "narihuala_blockout_v0.2.blend")
-HERO = "/tmp/narihuala_blockout_v0.2.jpg"
+OUT_BLEND = os.path.join(ROOT, "blender", "narihuala", "narihuala_blockout_v0.3.blend")
+HERO = "/tmp/narihuala_blockout_v0.3.jpg"
 SEED = 8451
 TERRAIN_SIZE = 600
 TERRAIN_N = 180
@@ -213,14 +213,14 @@ def main():
     terrace("GEO-Narihuala_West_Base", west_base, 30.0, 3.0, mats["adobe"], base_z=terrain_min(west_base) - 0.35)
     terrace("GEO-Narihuala_West_Mid", west_mid, 33.0, 3.0, mats["adobe"], base_z=30.0 - 0.6, pad=1.0)
     terrace("GEO-Narihuala_West_Top", west_top, 37.0, 3.0, mats["adobe"], base_z=33.0 - 0.6, pad=1.0)
-    base.stairs("GEO-Narihuala_West_Stairs", (-95, 5, 30.0), 4.0, 0.8, 0.28, 25, "x", mats["adobe"])
+    # La existencia de rampas está documentada, pero su trazado no se ubica
+    # en el plano público. Se omite la geometría en vez de inventar una subida.
     base.wall_y("GEO-Narihuala_West_Front", -75, -25, 30, 37.0, 1.8, 0.9, mats["adobe"], [(5, 4.0)], "city")
 
     # Montículo este: tres plataformas de contorno irregular y terraza superior.
     terrace("GEO-Narihuala_East_Base", east_base, 31.0, 3.0, mats["adobe"], base_z=terrain_min(east_base) - 0.35)
     terrace("GEO-Narihuala_East_Mid", east_mid, 37.0, 4.0, mats["adobe"], base_z=31.0 - 0.6, pad=1.0)
     terrace("GEO-Narihuala_East_Top", east_top, 44.0, 4.0, mats["adobe"], base_z=37.0 - 0.6, pad=1.0)
-    base.stairs("GEO-Narihuala_East_Stairs", (-15, 5, 31.0), 5.0, 0.9, (44.0 - 31.0) / 20, 20, "x", mats["adobe"])
     base.wall_y("GEO-Narihuala_East_Front", 5, -25, 35, 44.0, 1.8, 1.0, mats["adobe"], [(5, 5.0)], "city")
     base.wall_y("GEO-Narihuala_East_Back", 60, -25, 35, 44.0, 1.8, 1.0, mats["adobe"], layer="city")
     base.wall_x("GEO-Narihuala_East_N", 5, 60, 35, 44.0, 1.8, 1.0, mats["adobe"], layer="city")

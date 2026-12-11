@@ -1,8 +1,8 @@
 # Narihualá — planta y cotas de control
 
 Fecha: 29 de octubre de 2026; búsqueda de plano actualizada el 4 de noviembre de 2026.
-Estado: **preview interpretativo v0.2; envolvente legal y SIGRID documentados; búsqueda de plano de sectores sin resultado público; cierre bloqueado**.
-Modelo: v0.2 interpretativo; no es cierre de cotas ni plano arqueológico.
+Estado: **preview interpretativo v0.3; envolvente legal y SIGRID documentados; búsqueda de plano de sectores sin resultado público; cierre bloqueado**.
+Modelo: v0.3 interpretativo; no es cierre de cotas ni plano arqueológico.
 
 ## Lo que sí está documentado
 
@@ -51,7 +51,7 @@ Se revisaron las fuentes públicas disponibles:
 
 **Siguiente acción:** solicitar copia certificada del Expediente Técnico y, si existe, el plano arqueológico de detalle al Ministerio de Cultura (DDC Piura) o al Proyecto Integral Narihualá. Mientras no se obtenga, no se cambia la geometría ni se etiquetan sectores.
 
-## Lo que falta para abrir Blender
+## Límites para una geometría arqueológicamente cerrada
 
 1. **Plano arqueológico de sectores**, no solo el plano perimétrico. La RVM aprueba el plano `PP-021-MC-DGPA-DSFL-2023`, pero el expediente técnico y el plano de detalle no están publicados.
 2. Huellas y cotas de los dos montículos.
@@ -64,12 +64,12 @@ Se revisaron las fuentes públicas disponibles:
 - **Capilla:** se documenta como añadido republicano. No se modela en el núcleo prehispánico; si se incluye, va en capa `later`, desactivada por defecto.
 - **Museo:** fuera de alcance.
 - **Licencias:** se citan las fuentes oficiales y no se copian fotografías ni planos. Renders y geometría propios; sin texturas de IA.
-- **Presupuesto y recorrido:** se mantienen; el blockout v0.2 se ejecutó como preview interpretativo, no como cierre de planta.
-- **Modelo:** no se inicia.
+- **Presupuesto y recorrido:** se mantienen; el blockout v0.2 y el pase v0.3 son previews interpretativos, no un cierre de planta.
+- **Rampas:** se reconoce su existencia en el sector II según las fuentes, pero no se dibujan mientras falte su trazado y cotas. Las escalinatas de la v0.2 se retiraron en la v0.3.
 
 ## Próxima acción
 
-No se solicitó el expediente. Se usó la ortofoto/DTM libres de SIGRID y se construyó un preview interpretativo v0.2; el cierre de cotas finas sigue pendiente.
+No se solicitó el expediente. Se usó la ortofoto/DTM libres de SIGRID; el preview v0.3 sigue siendo interpretativo y el cierre de cotas finas continúa pendiente. Las rampas documentadas quedan descritas, no ubicadas en la escena.
 
 ## SIGRID 2018 — ortofoto y DTM
 
@@ -106,4 +106,4 @@ La diferencia entre la base y la cima es de unos **19 m**; el dato de “40 m”
 
 ### Consecuencia
 
-La ortofoto libre **no cierra la planta arqueológica**. Permite localizar los montículos y medir alturas, pero no separar los sectores I–III ni reconstruir la plaza, las rampas y los recintos con la precisión del estándar. El cierre de cotas sigue bloqueado; el preview v0.2 se construyó como interpretación explícita, no como plano arqueológico.
+La ortofoto libre **no cierra la planta arqueológica**. Permite localizar los montículos y medir alturas, pero no separar los sectores I–III ni ubicar la plaza, las rampas y los recintos con la precisión del estándar. El cierre de cotas sigue bloqueado; el preview v0.3 se mantiene como interpretación explícita, no como plano arqueológico.

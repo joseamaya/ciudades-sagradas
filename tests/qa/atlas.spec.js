@@ -161,3 +161,14 @@ test('recorrido: las fuentes enlazadas corresponden a la parada activa', async (
   const nextSources = await page.locator('#tour-sources a').evaluateAll((links) => links.map((link) => link.href));
   expect(nextSources).not.toContain(firstSource);
 });
+
+test('Narihualá v0.3: conserva la rampa documentada sin inventar su trazado', async ({ page }) => {
+  await page.goto('/?qa=1&lod=1#/ciudad/narihuala');
+  await page.waitForFunction(() => Boolean(window.__ciudadesSagradas?.viewer?.model));
+  await page.locator('#tour-next').click();
+  await page.locator('#tour-next').click();
+  await expect(page.locator('#tour-title')).toContainText('La plaza central');
+  await expect(page.locator('#tour-text')).toContainText('rampas de acceso en el sector II');
+  await expect(page.locator('#tour-text')).toContainText('las deja sin dibujar');
+  await expect(page.locator('#tour-sources')).toContainText('Mincetur');
+});

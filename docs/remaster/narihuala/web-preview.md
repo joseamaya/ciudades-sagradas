@@ -1,41 +1,32 @@
-# Narihualá — preview web v0.2
+# Narihualá — preview web v0.3
 
-Fecha: 29 de octubre de 2026.
+Fecha: 11 de diciembre de 2026.
 Estado: **preview interpretativo; no reconstrucción final**.
 Modelo: `public/cities/narihuala/model_lod0.glb` y `model_lod1.glb`.
-Fuente: `blender/narihuala/narihuala_highpoly_v0.2.blend`.
+Fuente: `blender/narihuala/narihuala_highpoly_v0.3.blend`.
 
 ## Qué se integró
 
-- LOD0: **162.432 tris / 1.599.008 B**; LOD1: **29.682 tris / 441.800 B**.
-- 14/13 draw calls; 96/48 MB de texturas; 2K/1K.
+- LOD0: **117.420 tris**; LOD1: **25.347 tris**. LOD0 queda bajo el umbral orientativo de 150.000 tris tras retirar detalle geométrico no documentado.
+- Tamaños, texturas y draw calls: `docs/metricas.json`; verificar después de cada export.
+- QA headless Chromium 1600×900, ambos LOD: [`resultados v0.3`](../../qa/resultados/narihuala-v03-desktop-2026-12-11/README.md). No certifica GPU real.
 - Seis paradas: valle, montículo oeste, plaza, accesos, montículo este y mirador.
 - Capas: arquitectura tallán, valle y bosque seco, detalles, escala humana y capilla republicana (`later`, apagada).
 - `scale: 0.08`; caché por hash generada en build.
 - `lighting` es un override opcional de `fill`, `hemiIntensity` y `envIntensity`; solo se aplica a esta ciudad y no cambia el preset global.
 
-## Vistas
+## Vista actual v0.3
 
 ### Hero
 
-![Hero](web-preview-hero.webp)
+![Hero v0.3](../../../public/cities/narihuala/hero.jpg)
 
-### Montículo oeste
-
-![Montículo oeste](web-preview-west.webp)
-
-### Plaza central
-
-![Plaza](web-preview-plaza.webp)
-
-### Montículo este
-
-![Montículo este](web-preview-east.webp)
+Las capturas de montículo oeste, plaza y montículo este de este directorio corresponden a v0.2; se conservan como registro histórico y muestran las escalinatas que v0.3 retiró.
 
 ## Lectura
 
 - El montículo este y la capilla se apoyan en SIGRID 2018.
-- El montículo oeste, la plaza y los accesos son inferencias explícitas; el terreno se recorta localmente para exponer el oeste; las rampas documentadas no se modelan y se sustituyen por escalinatas apoyadas.
+- El montículo oeste, la plaza y los accesos son inferencias explícitas; el terreno se recorta localmente para exponer el oeste. La v0.3 retira las escalinatas esquemáticas; las rampas documentadas no se dibujan porque su trazado no está publicado.
 - La capilla no se muestra en el hero; está en `later`.
 - No se asigna la numeración I–III.
 

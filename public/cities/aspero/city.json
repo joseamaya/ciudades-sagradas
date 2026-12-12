@@ -14,21 +14,216 @@
     "lon": -77.741944
   },
   "elevation": "Aprox. 30–35 m s. n. m.",
-  "availability": "research",
-  "maturity": "research",
-  "evidence": "not-applicable",
-  "qa": "not-applicable",
-  "summary": "Asentamiento urbano litoral de la civilización Caral-Supe, junto a humedales, playa y desembocadura del Supe. Su arquitectura y economía pesquera permiten comparar dos modos de vida dentro de una misma red regional.",
-  "sources": [
+  "accent": "#8faaa1",
+  "availability": "available",
+  "maturity": "preview",
+  "version": "v0.1",
+  "evidence": "mixed",
+  "qa": "partial",
+  "summary": "Asentamiento urbano litoral de la civilización Caral-Supe, junto a humedales, playa y desembocadura del Supe. Preview de su centro monumental: Huaca Alta, Huaca de los Ídolos y Huaca de los Sacrificios, plazas circulares, almacenes y sectores residenciales. Su arquitectura pesquera permite comparar dos modos de vida de una misma red regional.",
+  "model": "cities/aspero/model_lod0.glb",
+  "fallbackModel": "cities/aspero/model_lod1.glb",
+  "lod": {
+    "default": "auto",
+    "levels": {
+      "0": "cities/aspero/model_lod0.glb",
+      "1": "cities/aspero/model_lod1.glb"
+    }
+  },
+  "scale": 0.03,
+  "verticalScale": 1,
+  "ground": {
+    "enabled": false
+  },
+  "fog": {
+    "near": 40,
+    "far": 220
+  },
+  "minDistance": 0.2,
+  "maxDistance": 90,
+  "camera": {
+    "position": [
+      4.2,
+      2.7,
+      7.8
+    ],
+    "target": [
+      -0.9,
+      0.3,
+      0.6
+    ],
+    "fov": 35.1,
+    "far": 300
+  },
+  "tour": [
     {
-      "id": "zona-caral-aspero",
-      "label": "Zona Arqueológica Caral — Áspero, ciudad pesquera",
-      "url": "https://zonacaral.gob.pe/es/ruta-caral/zona-arqueologica-aspero"
+      "title": "El litoral de Supe",
+      "text": "Áspero está a unos 500 m del Pacífico, en el litoral del valle de Supe, junto a playa, humedal y campos de cultivo. El relieve del entorno es el SRTM de 30 m; la línea de costa y el humedal son una lectura de ese relieve, no una cartografía histórica. La ciudad ocupó unas 18,75 ha y participó en la red regional de la civilización Caral-Supe.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          2.4,
+          1.8,
+          9.9
+        ],
+        "target": [
+          -0.9,
+          0.3,
+          1.2
+        ],
+        "fov": 37.3
+      },
+      "sourceIds": [
+        "zona-caral-aspero",
+        "aspero-scientific-reports-2023",
+        "srtm-srtm30m"
+      ]
     },
+    {
+      "title": "Huaca Alta",
+      "text": "Sector A y edificio principal de la mitad alta: 50,28 m de este a oeste por 39,7 m de norte a sur, y 15 m de altura. Se conservan la escalera central con descanso y muros estructurales de piedra asentada en seco. La plaza circular anexa tuvo un muro perimetral de 2,60 m. Las medidas son documentadas; la disposición de plataformas y recintos es inferida.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -0.45,
+          0.78,
+          3.15
+        ],
+        "target": [
+          -1.2,
+          0.36,
+          1.5
+        ],
+        "fov": 37.3
+      },
+      "sourceIds": [
+        "shady-caceda-aspero-2008"
+      ]
+    },
+    {
+      "title": "Huaca de los Ídolos",
+      "text": "Sector B, al norte de Huaca Alta: 45 m de este a oeste por 40 m de norte a sur, y 13,5 m de altura. Su plaza circular mide 16 m de diámetro y tuvo monolitos de 1,80 m como portales. Debe su nombre a las figuras de arcilla no cocida halladas en la cima en los años setenta. Las dimensiones y la plaza son documentadas; la planta interna y el muro son inferidas.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -1.5,
+          0.72,
+          -0.54
+        ],
+        "target": [
+          -2.4,
+          0.36,
+          -1.5
+        ],
+        "fov": 37.3
+      },
+      "sourceIds": [
+        "shady-caceda-aspero-2008"
+      ]
+    },
+    {
+      "title": "Huaca de los Sacrificios",
+      "text": "Sector L, en el extremo sur de la mitad alta: 34,54 m de este a oeste por 40,09 m de norte a sur, y 10,5 m de altura. Tiene una escalera principal flanqueada por plataformas, escaleras auxiliares y un salón ceremonial con fogón central. Al sureste hay una explanada con geoglifos lineales. Las medidas son documentadas; el trazado de las plataformas es inferido.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -4.5,
+          0.6,
+          2.1
+        ],
+        "target": [
+          -5.55,
+          0.27,
+          0.75
+        ],
+        "fov": 37.3
+      },
+      "sourceIds": [
+        "shady-caceda-aspero-2008"
+      ]
+    },
+    {
+      "title": "Plaza Central y conjunto residencial",
+      "text": "La Plaza Central (sector U) articula los edificios públicos. Al noreste, el conjunto residencial (sector R) ocupa 28.946 m², con unidades como R1 (250 m²) y R2 (200 m²), muros de piedra y conchales domésticos. Las ubicaciones de los sectores son documentadas; los montículos, recintos y casas menores son inferidos.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          2.55,
+          0.48,
+          0.6
+        ],
+        "target": [
+          1.05,
+          0.09,
+          1.8
+        ],
+        "fov": 37.3
+      },
+      "sourceIds": [
+        "shady-caceda-aspero-2008"
+      ]
+    },
+    {
+      "title": "Una ciudad pesquera en la red Caral-Supe",
+      "text": "Áspero y Caral comparten tradición arquitectónica y redes de intercambio, pero no son la misma ciudad: Áspero es litoral y Caral interior. Sus habitantes aportaron recursos marinos a la red del valle, mientras incorporaban plantas cultivadas: yuca, camote, zapallo, papa, ají, frijol y maíz aparecen en el cálculo dental de sus entierros. La relación económica es interpretativa: no hubo una dependencia directa demostrada.",
+      "evidence": "interpretive",
+      "camera": {
+        "position": [
+          3.6,
+          1.65,
+          5.4
+        ],
+        "target": [
+          0.0,
+          0.36,
+          -0.6
+        ],
+        "fov": 37.3
+      },
+      "sourceIds": [
+        "aspero-scientific-reports-2023",
+        "zona-caral-aspero",
+        "shady-caceda-aspero-2008"
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "city",
+      "label": "Huacas, plazas y recintos",
+      "default": true
+    },
+    {
+      "id": "terrain",
+      "label": "Litoral, humedal y cerros",
+      "default": true
+    },
+    {
+      "id": "props",
+      "label": "Conchales, juncos y algarrobos",
+      "default": true
+    },
+    {
+      "id": "reference",
+      "label": "Geoglifos (interpretación) y escala humana",
+      "default": true
+    }
+  ],
+  "lighting": {
+    "fill": 0.5,
+    "hemiIntensity": 0.35,
+    "envIntensity": 0.8
+  },
+  "sources": [
     {
       "id": "shady-caceda-aspero-2008",
       "label": "Shady y Cáceda — Áspero, la Ciudad Pesquera de la Civilización Caral (2008)",
       "url": "https://www.zonacaral.gob.pe/downloads/publicaciones/libro-aspero-ciudad-pesquera-de-la-civilizacion-caral-2008.pdf"
+    },
+    {
+      "id": "zona-caral-aspero",
+      "label": "Zona Arqueológica Caral — Áspero, ciudad pesquera",
+      "url": "https://zonacaral.gob.pe/es/ruta-caral/zona-arqueologica-aspero"
     },
     {
       "id": "aspero-scientific-reports-2023",
@@ -36,11 +231,11 @@
       "url": "https://www.nature.com/articles/s41598-023-41015-6"
     },
     {
-      "id": "zona-caral-sites",
-      "label": "Zona Arqueológica Caral — sitios arqueológicos del valle de Supe",
-      "url": "https://zonacaral.gob.pe/es/sitios-arqueologicos"
+      "id": "srtm-srtm30m",
+      "label": "SRTM GL1 de 30 m (NASA/USGS, dominio público) vía OpenTopoData",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
     }
   ],
-  "disclaimer": "Ficha de investigación, no reconstrucción 3D. Áspero es un asentamiento litoral con arquitectura monumental y sectores residenciales; no reducirlo a un puerto moderno ni afirmar que abastecía directamente a Caral sin precisar la evidencia de intercambio. Las fechas y el número de edificios deben conservar el rango publicado por cada fuente.",
-  "credits": "Referencias consultadas el 11 de diciembre de 2026. No se reutilizan fotografías, planos ni materiales gráficos."
+  "disclaimer": "Reconstrucción artística de la Zona Arqueológica Áspero (Supe Puerto, Lima), componente AS-01 de 18,75 ha. Las medidas de las huacas, la plaza circular y los sectores provienen de la monografía de 2008; la planta interna, los montículos, las casas menores y la vegetación son inferidos. El plano general es esquemático y la poligonal se aproxima. No se reconstruyen techos ni alturas originales no conservadas. No se usan imágenes oficiales.",
+  "credits": "José Amaya. Datos: Zona Arqueológica Caral y monografía de Shady y Cáceda (2008); SRTM 30 m (NASA/USGS, dominio público) vía OpenTopoData. Consulta: 11 de diciembre de 2026."
 }

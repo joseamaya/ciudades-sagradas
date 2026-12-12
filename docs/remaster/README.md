@@ -21,7 +21,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Huacas de Moche | `available` | `preview` · v0.3 | Mixta | `partial` | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 18 / 15 |
 | Pachacamac | `available` | `preview` · v0.4 | Mixta | `partial` | 159.942 / 2.498.296 B | 58.940 / 1.044.252 B | 17 / 16 |
 | Kuélap | `available` | `preview` · v0.4 | Mixta | `partial` | 205.538 / 1.600.392 B | 74.928 / 860.288 B | 13 / 12 |
-| Áspero | `research` | `research` | No aplica | No aplica | — | — | — |
+| Áspero | `available` | `preview` · v0.1 | Mixta | `partial` | 161.934 / 637.556 B | 49.241 / 330.360 B | 18 / 14 |
 | Chankillo | `research` | `research` | No aplica | No aplica | — | — | — |
 | El Brujo | `research` | `research` | No aplica | No aplica | — | — | — |
 | Túcume | `research` | `research` | No aplica | No aplica | — | — | — |

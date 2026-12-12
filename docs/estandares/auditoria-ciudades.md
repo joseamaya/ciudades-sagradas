@@ -34,6 +34,7 @@ Las cifras de LOD, draw calls y paradas se generan en `docs/metricas.json`; esta
 | Huacas de Moche | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 314,7 / 90,7 MB VRAM estimada | hash | `npm run validate` + QA |
 | Pachacamac | 159.942 / 2.498.296 B | 58.940 / 1.044.252 B | 320 / 128 MB VRAM estimada | hash | `npm run validate` + QA |
 | Kuélap | 205.538 / 1.600.392 B | 74.928 / 860.288 B | 192 / 80 MB VRAM estimada | hash | `npm run validate` + QA |
+| Áspero | 161.934 / 637.556 B | 49.241 / 330.360 B | 121,3 / 25,3 MB VRAM estimada | hash | `npm run validate` + QA |
 <!-- metrics:auditoria-metricas:end -->
 
 - Triángulos, bytes y tablas: `npm run docs:metrics` genera `docs/metricas.json` desde los GLB y los informes QA. No editar las tablas a mano.

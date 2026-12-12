@@ -31,7 +31,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred`, 
 | Huacas de Moche | `available` | `preview` · v0.3 | Mixta | `partial` |
 | Pachacamac | `available` | `preview` · v0.4 | Mixta | `partial` |
 | Kuélap | `available` | `preview` · v0.4 | Mixta | `partial` |
-| Áspero | `research` | `research` | No aplica | No aplica |
+| Áspero | `available` | `preview` · v0.1 | Mixta | `partial` |
 | Chankillo | `research` | `research` | No aplica | No aplica |
 | El Brujo | `research` | `research` | No aplica | No aplica |
 | Túcume | `research` | `research` | No aplica | No aplica |
@@ -41,7 +41,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred`, 
 ## Hecho
 
 - El catálogo distingue tipologías de sitio (ciudad, asentamiento urbano, centro ceremonial, santuario, observatorio, complejo funerario, entre otras) y combina filtros por tipo y región; ya no presenta todas las entradas como ciudades.
-- Las nueve escenas navegables enlazan cada parada a fuentes concretas mediante `sourceIds`. La evidencia de parada admite `mixed` cuando una forma documentada incluye detalles inferidos o interpretativos. Cinco candidaturas (Áspero, Chankillo, El Brujo, Túcume y Marcahuamachuco) entran como fichas `research`, sin modelos.
+- Las diez escenas navegables enlazan cada parada a fuentes concretas mediante `sourceIds`. La evidencia de parada admite `mixed` cuando una forma documentada incluye detalles inferidos o interpretativos. Cuatro candidaturas (Chankillo, El Brujo, Túcume y Marcahuamachuco) siguen como fichas `research`, sin modelos.
 - Repositorio independiente con Vite + Three.js.
 - OpenCode configurado con MCP de Blender y skills MIT en `.agents/skills/`.
 - **Caral Remaster v2** es la referencia técnica. Contenido cerrado como ciudad representativa: volúmenes y sectores principales, high-poly en Pirámide Mayor, Plaza Mayor, Anfiteatro y Altar Circular. No es un inventario 1:1 de los 32 edificios públicos.
@@ -83,6 +83,7 @@ Cada parada del recorrido declara además `evidence`: `documented`, `inferred`, 
 - **Huacas de Moche** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): `available`, `maturity: preview`, `qa: partial`; LOD0/LOD1, seis paradas, cuatro capas y QA desktop headless. Fachada norte del Templo Viejo con frisos procedurales propios, plaza, patio superior, núcleo urbano y Huaca del Sol conservada, sin reconstruir el volumen perdido. El atlas queda con nueve ciudades, siete con modelo. Informe en [`remaster/huacas-de-moche/`](./remaster/huacas-de-moche/README.md).
 - **Pachacamac** pasa de ficha a preview 3D v0.1 (7 de diciembre de 2026): núcleo monumental con Templo del Sol, Templo Viejo, Templo Pintado, Plaza de los Peregrinos, Acllawasi, murallas y una pirámide con rampa; seis paradas, cuatro capas, LOD0/LOD1 y QA desktop headless. Posiciones relativas inferidas. El atlas queda con nueve ciudades, ocho con modelo. Informe en [`remaster/pachacamac/`](./remaster/pachacamac/README.md).
 - **Kuélap** pasa de ficha a preview 3D v0.1 (8 de diciembre de 2026): plataforma amurallada con muralla, tres accesos en embudo, Pueblo Bajo con casas circulares y frisos, Pueblo Alto, Torreón y Tintero; seis paradas, cuatro capas, LOD0/LOD1 y QA desktop headless. Contorno, accesos y casas inferidos; muralla completa, sin el colapso de 2022. Las nueve ciudades del atlas tienen modelo. Informe en [`remaster/kuelap/`](./remaster/kuelap/README.md).
+- **Áspero v0.1** (11 de diciembre de 2026): pasa de ficha a preview 3D del centro monumental de la ciudad pesquera de la civilización Caral-Supe, sobre el SRTM de 30 m del litoral de Supe Puerto. Modela las tres huacas mayores con sus medidas documentadas (Huaca Alta 50,28 × 39,7 m y 15 m; Ídolos 45 × 40 m y 13,5 m; Sacrificios 34,54 × 40,09 m y 10,5 m), las plazas circulares, la Plaza Central, los almacenes y el conjunto residencial. La monografía de 2008 aporta el plano general con escala, la UTM central y las medidas totales; la planta interna, las casas y los montículos son inferidos. LOD0 161.934 tris, LOD1 49.241. QA en [`qa/resultados/aspero-v01-desktop-2026-12-11/`](./qa/resultados/aspero-v01-desktop-2026-12-11/README.md).
 - **Kuélap v0.4** (11 de diciembre de 2026): se añaden los edificios mayores del plano oficial del circuito cultural —Castillo (27 × 9 m, altar de tres plataformas), Kallanca, Plataforma Circular junto al Templo Mayor, cinco estructuras con frisos y la estructura más grande—, se corrige el campo de casas a 300 con diámetros de 7–12 m y muros de hasta 4 m, y los frisos dejan de repartirse al azar. Posiciones leídas del plano (esquemático, sin escala) con ±10–20 m; orientaciones y plantas inferidas. LOD0 205.538 tris, LOD1 74.928. QA en [`qa/resultados/kuelap-v04-desktop-2026-12-11/`](./qa/resultados/kuelap-v04-desktop-2026-12-11/README.md).
 - **Kuélap v0.3** (9 de diciembre de 2026): el terreno fuera de la muralla pasa al SRTM de 30 m; la cresta real queda bajo el contorno OSM, la loma norte baja ~70 m frente a la v0.2 y la ladera oeste cae ~350 m hacia el Utcubamba. Planta y cámaras sin cambios; LOD0 188.658 tris, LOD1 70.169. QA en [`qa/resultados/kuelap-v03-desktop-2026-12-09/`](./qa/resultados/kuelap-v03-desktop-2026-12-09/README.md).
 - **Kuélap v0.2** (8 de diciembre de 2026): contorno de la muralla, muro del Pueblo Alto, corredores de los tres accesos, Torreón, Tintero, 19 casas circulares y la cumbre al norte desde OpenStreetMap (ODbL). La plataforma deja el huso simétrico de la v0.1 y gana el ensanche oeste; los accesos entran en perpendicular a la muralla en sus posiciones de OSM; el Pueblo Alto sigue el muro interior; la cresta sube al norte y hay más árboles. Corrige las coordenadas de la ficha (−6,4177, −77,9238), que caían a ~1 km del sitio. Informe en [`remaster/kuelap/plan-3d.md`](./remaster/kuelap/plan-3d.md).
@@ -130,6 +131,7 @@ El antiguo chunk único de 664 kB se separa en tres piezas:
 | Huacas de Moche | 153.532 / 2.550.088 B | 45.883 / 768.560 B | 18 / 15 | 6 | hash |
 | Pachacamac | 159.942 / 2.498.296 B | 58.940 / 1.044.252 B | 17 / 16 | 6 | hash |
 | Kuélap | 205.538 / 1.600.392 B | 74.928 / 860.288 B | 13 / 12 | 6 | hash |
+| Áspero | 161.934 / 637.556 B | 49.241 / 330.360 B | 18 / 14 | 6 | hash |
 <!-- metrics:estado-metricas:end -->
 
 - Tablas y cifras: `npm run docs:metrics` genera `docs/metricas.json` desde `index.json`, `city.json`, los GLB y los informes QA. No editar las tablas a mano.
@@ -174,7 +176,8 @@ Apéndice específico de Caral. Las métricas comparables y el resto de tablas s
 8. **Huacas de Moche:** preview v0.3 sobre relieve SRTM, con la planta del plano general de 2015 (Luna, Plaza 1, conjuntos urbanos y avenidas); QA de hardware pendiente. No se reconstruye el volumen perdido del Sol ni la iconografía real de los frisos.
 9. **Pachacamac:** preview v0.4 sobre relieve SRTM, con planta general y trazas simplificadas por edificio del levantamiento con dron de 2020 (georreferenciado sobre OSM); QA de hardware pendiente.
 10. **Kuélap:** preview v0.4 sobre relieve SRTM, con contorno y accesos de OpenStreetMap y los edificios del plano esquemático del circuito cultural; QA de hardware pendiente.
-11. **Kiosco y narración:** congelados hasta cerrar QA de hardware.
+11. **Áspero:** preview v0.1 del centro monumental sobre el litoral de Supe Puerto, con las tres huacas mayores, plazas circulares, almacenes y sectores residenciales; QA de hardware pendiente. La planta interna de las huacas es inferida.
+12. **Kiosco y narración:** congelados hasta cerrar QA de hardware.
 
 ### Decisión sobre Chan Chan y Wari 3D (actualizada el 4 de noviembre de 2026)
 

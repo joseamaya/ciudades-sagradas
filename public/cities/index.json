@@ -289,12 +289,12 @@
       "urban-settlement",
       "fishing-settlement"
     ],
-    "availability": "research",
-    "maturity": "research",
-    "evidence": "not-applicable",
-    "qa": "not-applicable",
+    "availability": "available",
+    "maturity": "preview",
+    "evidence": "mixed",
+    "qa": "partial",
     "accent": "#8faaa1",
-    "summary": "Asentamiento urbano litoral de la civilización Caral-Supe, junto a humedales, playa y desembocadura del Supe. Su arquitectura y economía pesquera permiten comparar dos modos de vida dentro de una misma red regional.",
+    "summary": "Asentamiento urbano litoral de la civilización Caral-Supe, junto a humedales, playa y desembocadura del Supe. Preview de su centro monumental: Huaca Alta, Ídolos y Sacrificios, plazas circulares, almacenes y sectores residenciales.",
     "monogram": "Á",
     "timeline": {
       "start": -3000,
@@ -304,7 +304,9 @@
       "lat": -10.814444,
       "lon": -77.741944
     },
-    "zone": "costa"
+    "zone": "costa",
+    "thumb": "cities/aspero/hero.jpg",
+    "version": "v0.1"
   },
   {
     "id": "chankillo",

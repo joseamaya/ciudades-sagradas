@@ -17,7 +17,7 @@ Atlas interactivo de los grandes centros ceremoniales y ciudades del Perú antig
 | Pachacamac | Lima, Wari, Ychsma e Inca · 200 a. C.–1533 d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Kuélap | Cultura Chachapoya · 600–1570 d. C. | `available` | `preview` · v0.4 | Mixta | Parcial |
 | Áspero | Civilización Caral-Supe · Ca. 3000–1800 a. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
-| Chankillo | Tradición Casma · Horizonte Temprano · ca. 350–50 a. C.; las torres, ca. 250–200 a. C. | `research` | `research` | Ficha documental | No aplica |
+| Chankillo | Tradición Casma · Horizonte Temprano · Ca. 350–100 a. C. (ocupación); el observatorio solar, ca. 250–200 a. C. | `available` | `preview` · v0.1 | Mixta | Parcial |
 | El Brujo | Moche · ocupaciones anteriores y posteriores · Ocupaciones desde ca. 2500 a. C.; fase Moche, ca. 100–700 d. C. | `research` | `research` | Ficha documental | No aplica |
 | Túcume | Lambayeque/Sicán · Chimú · Inca · Ca. siglo X–1532 d. C. | `research` | `research` | Ficha documental | No aplica |
 | Marcahuamachuco | Tradición Huamachuco · Ca. 400–1200 d. C. (rango de la Lista Indicativa UNESCO) | `research` | `research` | Ficha documental | No aplica |

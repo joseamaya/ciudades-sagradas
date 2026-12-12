@@ -3,22 +3,221 @@
   "name": "Chankillo",
   "subtitle": "El observatorio del horizonte solar",
   "culture": "Tradición Casma · Horizonte Temprano",
-  "period": "ca. 350–50 a. C.; las torres, ca. 250–200 a. C.",
+  "period": "Ca. 350–100 a. C. (ocupación); el observatorio solar, ca. 250–200 a. C.",
   "region": "Valle de Casma, Casma, Áncash",
   "siteTypes": [
     "observatory",
     "ceremonial-center"
   ],
   "coordinates": {
-    "lat": -9.557,
-    "lon": -78.236
+    "lat": -9.55667,
+    "lon": -78.23583
   },
-  "elevation": "Aprox. 330 m s. n. m.",
-  "availability": "research",
-  "maturity": "research",
-  "evidence": "not-applicable",
-  "qa": "not-applicable",
-  "summary": "Complejo arqueoastronómico y ceremonial del valle de Casma. Sus Trece Torres y dos puntos de observación forman un horizonte solar documentado; todavía no hay modelo 3D en el atlas.",
+  "elevation": "Aprox. 300 m s. n. m. (UTM 17S, 803325 E / 8942566 N)",
+  "accent": "#d2a15c",
+  "availability": "available",
+  "maturity": "preview",
+  "version": "v0.1",
+  "evidence": "mixed",
+  "qa": "partial",
+  "summary": "Complejo arqueoastronómico y ceremonial del valle de Casma. Preview de las Trece Torres, del Edificio del Observatorio con su punto oeste, del punto este, del Templo Fortificado y del Centro Administrativo. La hilera de torres cubre el arco solar anual: un calendario de horizonte documentado.",
+  "model": "cities/chankillo/model_lod0.glb",
+  "fallbackModel": "cities/chankillo/model_lod1.glb",
+  "lod": {
+    "default": "auto",
+    "levels": {
+      "0": "cities/chankillo/model_lod0.glb",
+      "1": "cities/chankillo/model_lod1.glb"
+    }
+  },
+  "scale": 0.02,
+  "verticalScale": 1,
+  "ground": {
+    "enabled": false
+  },
+  "fog": {
+    "near": 50,
+    "far": 260
+  },
+  "minDistance": 0.2,
+  "maxDistance": 90,
+  "camera": {
+    "position": [
+      6.6,
+      4.7,
+      10.4
+    ],
+    "target": [
+      -2.4,
+      0.1,
+      -1.2
+    ],
+    "fov": 33.16,
+    "far": 600
+  },
+  "tour": [
+    {
+      "title": "El valle de Casma y el conjunto",
+      "text": "Chankillo se alza en el valle de Casma, a 15 km del Pacífico y 365 km al norte de Lima, entre pampas desérticas, dunas y bosques de algarrobo. El bien inscrito en 2021 ocupa 4.480 ha dentro de una zona monumental de 17,41 km²; este preview modela el núcleo de los grandes monumentos, no el conjunto completo. El relieve del entorno es el SRTM de 30 m; la vegetación y los sectores menores son inferidos.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          5.0,
+          8.4,
+          16.0
+        ],
+        "target": [
+          -2.0,
+          -0.7,
+          -1.0
+        ],
+        "fov": 39.75
+      },
+      "sourceIds": [
+        "unesco-chankillo",
+        "unesco-nomination-chankillo",
+        "srtm-srtm30m"
+      ]
+    },
+    {
+      "title": "Las Trece Torres",
+      "text": "Trece construcciones cúbicas de piedra y mortero se alinean de norte a sur sobre la cresta de una colina baja. Sus plantas van de rectangulares a romboidales, con 75–125 m² y 2–6 m de altura: las del norte son más altas para compensar el descenso de la colina. La separación es regular, de 4,7 a 5,1 m, y cada torre tiene escalinatas embutidas de 1,3–1,5 m en los lados norte y sur. Las torres 11–13 giran hacia el suroeste. Planta y altura están documentadas; aquí se distribuyen dentro de esos rangos.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -0.96,
+          0.1,
+          0.0
+        ],
+        "target": [
+          0.0374,
+          -0.04,
+          0.0166
+        ],
+        "fov": 32.27
+      },
+      "sourceIds": [
+        "unesco-nomination-chankillo",
+        "ghezzi-ruggles-2007"
+      ]
+    },
+    {
+      "title": "El Punto de Observación Oeste",
+      "text": "El Edificio del Observatorio mide 53,6 m de largo por 36 m de ancho, con dos patios adyacentes. Un corredor exterior de 40 m y 2,5 m de ancho recorre su lado sur: enlucido en blanco, une un acceso restringido con una abertura sin puerta que mira directamente a las Trece Torres, a 235 m. El expediente destaca que es la única abertura de Chankillo sin las muescas donde se ataban las puertas. La planta es documentada; las alturas conservadas y los recintos internos son inferidos.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -2.2,
+          0.3692,
+          -0.4
+        ],
+        "target": [
+          -4.112,
+          0.0892,
+          -2.28
+        ],
+        "fov": 32.27
+      },
+      "sourceIds": [
+        "unesco-nomination-chankillo",
+        "ghezzi-ruggles-2007"
+      ]
+    },
+    {
+      "title": "El Punto de Observación Este",
+      "text": "Al este de las torres, en el Sector 3, se conserva el contorno incompleto de un recinto rectangular de 6 m de ancho. Su posición es casi el espejo del punto oeste: la misma línea este-oeste, una elevación similar según el expediente y la misma distancia a las torres. Desde aquí, la torre 13 no era visible y la 12 apenas: el sol de junio se ponía a la derecha de la torre 1 y el de diciembre tras la 12. La existencia del punto se hipotetiza; su forma exacta no se conserva.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          4.7,
+          -1.4578,
+          2.7
+        ],
+        "target": [
+          4.112,
+          -1.5978,
+          2.28
+        ],
+        "fov": 32.27
+      },
+      "sourceIds": [
+        "unesco-nomination-chankillo",
+        "ghezzi-ruggles-2007"
+      ]
+    },
+    {
+      "title": "El Templo Fortificado",
+      "text": "En el extremo oeste, sobre una colina 180 m por encima del fondo del valle, se alza el Templo Fortificado: 55.134 m², 851 m de perímetro y tres murallas ovoides concéntricas de 5,5–6,5 m de espesor, hasta 8 m de alto. Cinco puertas en la muralla exterior y cuatro en la interior forman corredores trabados de 7–9 m por 1,8 m y 2,7 m de alto con dinteles de madera. En el centro, la plataforma de 2.915 m² rodea el Templo de los Pilares (51,6 × 38,7 m) y dos recintos circulares gemelos. Su función defensiva se debate; también se ha propuesto como templo fortificado.",
+      "evidence": "mixed",
+      "camera": {
+        "position": [
+          -7.2,
+          2.3216,
+          -1.6
+        ],
+        "target": [
+          -12.0,
+          0.0816,
+          -6.64
+        ],
+        "fov": 35.12
+      },
+      "sourceIds": [
+        "unesco-nomination-chankillo",
+        "ghezzi-ruggles-2006-pucp"
+      ]
+    },
+    {
+      "title": "El horizonte solar",
+      "text": "Desde los dos puntos de observación, la hilera de torres cubre casi exactamente el arco anual de salida y puesta del Sol: los solsticios se marcan en los extremos y cada hueco permite seguir la fecha con una precisión de uno a dos días. Es un calendario solar de paisaje, no un reloj de sombras. Las líneas doradas del suelo son un cálculo propio para la latitud del sitio (salida del Sol 66,2°/90°/113,8°). El uso ritual concreto de cada torre es interpretación académica: la evidencia material muestra el dispositivo astronómico, no su ceremonia.",
+      "evidence": "interpretive",
+      "camera": {
+        "position": [
+          -5.2,
+          0.4092,
+          -1.0
+        ],
+        "target": [
+          0.2,
+          -0.06,
+          0.1
+        ],
+        "fov": 32.27
+      },
+      "sourceIds": [
+        "ghezzi-ruggles-2007",
+        "ghezzi-ruggles-2011",
+        "unesco-chankillo"
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "city",
+      "label": "Torres, templo y observatorios",
+      "default": true
+    },
+    {
+      "id": "terrain",
+      "label": "Valle de Casma, colinas y cerros",
+      "default": true
+    },
+    {
+      "id": "props",
+      "label": "Algarrobos y arbustos del desierto",
+      "default": true
+    },
+    {
+      "id": "reference",
+      "label": "Líneas solares (cálculo) y escala humana",
+      "default": true
+    }
+  ],
+  "lighting": {
+    "fill": 0.5,
+    "hemiIntensity": 0.35,
+    "envIntensity": 0.8
+  },
   "sources": [
     {
       "id": "unesco-chankillo",
@@ -27,7 +226,7 @@
     },
     {
       "id": "unesco-nomination-chankillo",
-      "label": "Estado Peruano / UNESCO — expediente de nominación y levantamientos",
+      "label": "Estado Peruano / UNESCO — expediente de nominación y levantamientos (2019)",
       "url": "https://whc.unesco.org/document/172302"
     },
     {
@@ -41,8 +240,23 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/17332405/"
     },
     {
+      "id": "ghezzi-ruggles-2006-pucp",
+      "label": "Ghezzi y Ruggles — Las Trece Torres de Chankillo (Boletín de Arqueología PUCP n.º 10, 2006)",
+      "url": "https://revistas.pucp.edu.pe/index.php/boletindearqueologia/en/article/download/1654/1598"
+    },
+    {
+      "id": "ghezzi-ruggles-2011",
+      "label": "Ghezzi y Ruggles — The social and ritual context of horizon astronomical observations at Chankillo (IAU, 2011)",
+      "url": "https://doi.org/10.1017/s1743921311012567"
+    },
+    {
+      "id": "srtm-srtm30m",
+      "label": "SRTM GL1 de 30 m (NASA/USGS, dominio público) vía OpenTopoData",
+      "url": "https://www.opentopodata.org/datasets/srtm/"
+    },
+    {
       "id": "cyark-chankillo",
-      "label": "CyArk / World Monuments Fund — documentación 3D de Chankillo",
+      "label": "CyArk / World Monuments Fund — documentación 3D de Chankillo (no reutilizada)",
       "url": "https://cyark.org/projects/chankillo"
     },
     {
@@ -56,6 +270,6 @@
       "url": "https://www.gob.pe/institucion/chankillo/noticias/1303479-ministerio-de-cultura-historico-hallazgo-en-chankillo-redefine-los-origenes-de-la-astronomia-andina"
     }
   ],
-  "disclaimer": "Ficha de investigación, no reconstrucción 3D. Las cronologías del complejo y de las torres se presentan por separado porque las fuentes publican rangos distintos. La licencia, disponibilidad y alcance de cada archivo de CyArk deben verificarse antes de incorporar geometría; la política de datos puede excluir usos comerciales.",
-  "credits": "Referencias consultadas el 11 de diciembre de 2026. No se reutilizan fotografías, nubes de puntos ni mallas en esta ficha."
+  "disclaimer": "Reconstrucción artística del conjunto arqueoastronómico de Chankillo (valle de Casma, Áncash). Las dimensiones de las torres, de los observatorios, del Templo Fortificado y del Templo de los Pilares provienen del expediente de nominación y de las publicaciones de Ghezzi y Ruggles; las alturas conservadas, las plantas internas, la posición de las puertas y el trazado de los sectores son inferidos. No se reconstruyen techos ni alturas originales no conservadas. No se usan imágenes oficiales ni mallas de CyArk.",
+  "credits": "José Amaya. Datos: expediente de nominación de Chankillo (UNESCO, 2019), Ghezzi y Ruggles (2006, 2007, 2011) y UNESCO; SRTM 30 m (NASA/USGS, dominio público) vía OpenTopoData. Consulta: 11 de diciembre de 2026."
 }

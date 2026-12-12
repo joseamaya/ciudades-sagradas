@@ -313,29 +313,31 @@
     "name": "Chankillo",
     "subtitle": "El observatorio del horizonte solar",
     "culture": "Tradición Casma · Horizonte Temprano",
-    "period": "ca. 350–50 a. C.; las torres, ca. 250–200 a. C.",
+    "period": "Ca. 350–100 a. C. (ocupación); el observatorio solar, ca. 250–200 a. C.",
     "yearsAgo": 2400,
     "region": "Valle de Casma, Casma, Áncash",
     "siteTypes": [
       "observatory",
       "ceremonial-center"
     ],
-    "availability": "research",
-    "maturity": "research",
-    "evidence": "not-applicable",
-    "qa": "not-applicable",
+    "availability": "available",
+    "maturity": "preview",
+    "evidence": "mixed",
+    "qa": "partial",
     "accent": "#d2a15c",
-    "summary": "Complejo arqueoastronómico y ceremonial del valle de Casma. Sus Trece Torres y dos puntos de observación forman un horizonte solar documentado; todavía no hay modelo 3D en el atlas.",
+    "summary": "Complejo arqueoastronómico y ceremonial del valle de Casma. Preview de las Trece Torres, del Edificio del Observatorio con su punto oeste, del punto este, del Templo Fortificado y del Centro Administrativo. La hilera de torres cubre el arco solar anual: un calendario de horizonte documentado.",
     "monogram": "Ch",
     "timeline": {
       "start": -350,
-      "end": -50
+      "end": -100
     },
     "coordinates": {
-      "lat": -9.557,
-      "lon": -78.236
+      "lat": -9.55667,
+      "lon": -78.23583
     },
-    "zone": "costa"
+    "zone": "costa",
+    "version": "v0.1",
+    "thumb": "cities/chankillo/hero.jpg"
   },
   {
     "id": "el-brujo",

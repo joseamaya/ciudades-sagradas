@@ -496,15 +496,44 @@
         "observatory",
         "ceremonial-center"
       ],
-      "period": "ca. 350–50 a. C.; las torres, ca. 250–200 a. C.",
-      "availability": "research",
-      "maturity": "research",
-      "version": null,
-      "evidence": "not-applicable",
-      "qa": "not-applicable",
-      "stops": 0,
-      "layers": 0,
-      "models": {},
+      "period": "Ca. 350–100 a. C. (ocupación); el observatorio solar, ca. 250–200 a. C.",
+      "availability": "available",
+      "maturity": "preview",
+      "version": "v0.1",
+      "evidence": "mixed",
+      "qa": "partial",
+      "stops": 6,
+      "layers": 4,
+      "models": {
+        "0": {
+          "path": "cities/chankillo/model_lod0.glb",
+          "triangles": 185152,
+          "bytes": 1524060,
+          "images": 16,
+          "materials": 10,
+          "primitives": 14,
+          "sha256": "57ecd453943eee334979bef61b9f838f045f33b4e6a0cbd598ecdf39d17c8514",
+          "calls": 14,
+          "textureMB": 117.3,
+          "textureSource": "docs/qa/resultados/chankillo-v01-desktop-2026-12-11/chromium-desktop-1080p_chankillo-desktop-1080-lod0.json",
+          "qaSource": "docs/qa/resultados/chankillo-v01-desktop-2026-12-11/chromium-desktop-1080p_chankillo-desktop-1080-lod0.json",
+          "qaGeneratedAt": "2026-12-12T03:14:27.351Z"
+        },
+        "1": {
+          "path": "cities/chankillo/model_lod1.glb",
+          "triangles": 55569,
+          "bytes": 532036,
+          "images": 16,
+          "materials": 10,
+          "primitives": 13,
+          "sha256": "7a03cf20bb27f9f891498f9b3237c4da0335e9ed25a920057bc54a4e92a1e1db",
+          "calls": 13,
+          "textureMB": 21.3,
+          "textureSource": "docs/qa/resultados/chankillo-v01-desktop-2026-12-11/chromium-desktop-1080p_chankillo-desktop-1080-lod1.json",
+          "qaSource": "docs/qa/resultados/chankillo-v01-desktop-2026-12-11/chromium-desktop-1080p_chankillo-desktop-1080-lod1.json",
+          "qaGeneratedAt": "2026-12-12T03:14:32.934Z"
+        }
+      },
       "fallback": null
     },
     {

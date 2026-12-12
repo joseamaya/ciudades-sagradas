@@ -22,7 +22,7 @@ El estándar de calidad es [`../estandares/ciudad.md`](../estandares/ciudad.md).
 | Pachacamac | `available` | `preview` · v0.4 | Mixta | `partial` | 159.942 / 2.498.296 B | 58.940 / 1.044.252 B | 17 / 16 |
 | Kuélap | `available` | `preview` · v0.4 | Mixta | `partial` | 205.538 / 1.600.392 B | 74.928 / 860.288 B | 13 / 12 |
 | Áspero | `available` | `preview` · v0.1 | Mixta | `partial` | 161.934 / 637.556 B | 49.241 / 330.360 B | 18 / 14 |
-| Chankillo | `research` | `research` | No aplica | No aplica | — | — | — |
+| Chankillo | `available` | `preview` · v0.1 | Mixta | `partial` | 185.152 / 1.524.060 B | 55.569 / 532.036 B | 14 / 13 |
 | El Brujo | `research` | `research` | No aplica | No aplica | — | — | — |
 | Túcume | `research` | `research` | No aplica | No aplica | — | — | — |
 | Marcahuamachuco | `research` | `research` | No aplica | No aplica | — | — | — |

@@ -28,7 +28,7 @@
     "qa:playwright:desktop-review:1080": "npm run build && playwright test tests/qa/desktop-review.spec.js --project=chromium-desktop-1080p --grep \"1920\""
   },
   "dependencies": {
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
